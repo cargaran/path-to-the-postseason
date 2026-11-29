@@ -1,8 +1,9 @@
-// cargaran-path-to-the-postseason-v3 — app-shell service worker.
+// cargaran-path-to-the-postseason-v4 — app-shell service worker.
 // Cache-first shell; ESPN cross-origin GETs: network-first, fall back to cache.
 // sports-search-fix-v1
 // how-it-works-link-v1
-const CACHE = 'cargaran-path-to-the-postseason-v3';
+// team-logos-v1
+const CACHE = 'cargaran-path-to-the-postseason-v4';
 const SHELL = ['./', './index.html', './data.js', './manifest.json', './icon-192.png', './icon-512.png', './icon-512-maskable.png'];
 
 self.addEventListener('install', (event) => {

@@ -41,6 +41,14 @@
   details.conf{border:1px solid var(--border);background:var(--surface);border-radius:var(--radius)}
   details.conf summary{cursor:pointer;padding:8px 12px;font-family:"Oswald",sans-serif;font-size:14px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
   .team-row{display:flex;width:100%;align-items:center;gap:10px;padding:8px 12px;text-align:left;background:none;border:0;border-top:1px solid var(--border);color:var(--text);font-size:15px}
+  /* team-logos-v1: .teamlogo component (style guide §6.10) */
+  .teamlogo{position:relative;display:inline-flex;flex:none;width:24px;height:24px;border-radius:6px;background:#fff;border:1px solid var(--border);overflow:hidden;align-items:center;justify-content:center;vertical-align:-6px;margin-right:6px}
+  .teamlogo .tl-ini{font-size:9px;font-weight:800;letter-spacing:.02em;color:#5B6B82}
+  .teamlogo img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:1px;background:#fff}
+  .teamlogo.sm{width:20px;height:20px;vertical-align:-5px}
+  .teamlogo.sm .tl-ini{font-size:8.5px}
+  .teamlogo.lg{width:32px;height:32px;vertical-align:0;margin-right:0}
+  .teamlogo.lg .tl-ini{font-size:11px}
   .team-row:hover{background:var(--surface2)}
   .star{flex:none;background:none;border:0;font-size:18px;color:var(--dim);padding:2px 4px;min-height:0;line-height:1}
   .star.on{color:#f5b921}
@@ -147,11 +155,25 @@ function mergeLive(snapshot, liveMap, cfpMap){
 function shouldShowAd(ad, now){ return ad && ad.opens>=2 && (now-(ad.lastAd||0))>=3600000; }
 
 /* ---------- Render helpers (string builders; harness-countable) ---------- */
+/* team-logos-v1: hotlinked ESPN logo with initials-chip fallback (§6.10) */
+var LOGO_BASE="https://a.espncdn.com/i/teamlogos/ncaa/500/";
+function initialsOf(name){ var w=String(name||"").split(/\s+/).filter(Boolean); if(!w.length) return "?"; if(w.length===1) return w[0].slice(0,2).toUpperCase(); return (w[0].charAt(0)+w[1].charAt(0)).toUpperCase(); }
+function teamLogoHTML(id, label, cls){
+  var ini=(label&&String(label).length<=4)?String(label).toUpperCase():initialsOf(label);
+  var h='<span class="teamlogo '+(cls||"")+'" aria-hidden="true"><span class="tl-ini">'+esc(ini)+'</span>';
+  if(id) h+='<img src="'+LOGO_BASE+id+'.png" alt="" loading="lazy" onerror="this.remove()">';
+  return h+'</span>';
+}
+var TEAM_BY_NAME={}, TEAM_BY_SHORT={};
+function indexTeams(teams){ (teams||[]).forEach(function(t){ TEAM_BY_NAME[t.name]=t; TEAM_BY_SHORT[t.short]=t; }); }
+if(window.CARGARAN_SNAPSHOT) indexTeams(window.CARGARAN_SNAPSHOT.teams);
+function logoForName(name, cls){ var t=TEAM_BY_NAME[name]||TEAM_BY_SHORT[name]; if(!t) return ""; return teamLogoHTML(t.id, t.abbr, cls||"sm"); }
 function teamRowHTML(t, selectedId, followed){
   var isSel=t.id===selectedId;
   return '<div class="team-row" data-team-row="'+esc(t.id)+'">'
     +'<button type="button" class="star'+(followed?' on':'')+'" data-follow="'+esc(t.id)+'" aria-label="Follow '+esc(t.name)+'">'+(followed?"★":"☆")+'</button>'
     +'<button type="button" data-pick="'+esc(t.id)+'" style="flex:1;display:flex;align-items:center;gap:10px;background:none;border:0;text-align:left;color:inherit;padding:0;min-height:0">'
+    +teamLogoHTML(t.id, t.abbr)
     +'<span style="flex:1"><span'+(isSel?' style="font-weight:700"':'')+'>'+esc(t.short)+'</span>'
     +'<span style="display:block;font-size:12px;color:var(--dim)">'+t.wins+'-'+t.losses+' · '+t.confWins+'-'+t.confLosses+' conf'+(t.cfpRank!=null?' · CFP No. '+t.cfpRank:'')+'</span></span>'
     +dots(t)+'</button></div>';
@@ -218,6 +240,7 @@ function ladderFor(conf){ var ref=data.reference; for(var i=0;i<ref.ladders.leng
 function titleGameFor(conf){ var gs=data.overview.titleGames; for(var i=0;i<gs.length;i++) if(gs[i].conference===conf) return gs[i]; return null; }
 
 function render(){
+  indexTeams(data.teams);
   var ov=data.overview, ref=data.reference;
   var weekParts=(ov.weekLabel||"Championship Week").split("·");
   var h="";
@@ -238,7 +261,7 @@ function render(){
   if(t){
     var p=t.path||{titleStatus:t.titleStatus,bowlStatus:t.bowlStatus,playoffStatus:t.playoffStatus};
     var tg=titleGameFor(t.conference), lad=ladderFor(t.conference);
-    h+='<div id="board" style="margin-top:28px"><div class="hero"><div style="display:flex;flex-wrap:wrap;gap:12px;align-items:baseline"><h2 class="font-display" style="margin:0;font-size:30px;text-transform:uppercase;line-height:1">'+esc(t.name)+'</h2>'
+    h+='<div id="board" style="margin-top:28px"><div class="hero"><div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center">'+teamLogoHTML(t.id, t.abbr, "lg")+'<h2 class="font-display" style="margin:0;font-size:30px;text-transform:uppercase;line-height:1">'+esc(t.name)+'</h2>'
       +(t.cfpRank!=null?'<span class="pill pill-cfp">CFP No. '+t.cfpRank+'</span>':"")
       +'<button type="button" class="star'+(followSet[t.id]?' on':'')+'" data-follow="'+esc(t.id)+'" aria-label="Follow '+esc(t.name)+'" style="font-size:22px">'+(followSet[t.id]?"★":"☆")+'</button></div>'
       +'<p class="sub">'+esc(t.conference)+(t.division?' · '+esc(t.division):"")+' · '+t.wins+'-'+t.losses+' overall · '+t.confWins+'-'+t.confLosses+' in conference'+(p.playoffSeed!=null?' · Projected playoff seed No. '+p.playoffSeed:"")+'</p></div>';
@@ -263,7 +286,7 @@ function render(){
   if(ov.titleGames&&ov.titleGames.length){
     h+='<section aria-label="Conference championship games"><h2 class="sec">Championship weekend</h2><p class="small dim" style="margin-top:4px;line-height:1.6">All ten FBS title games, Fri Dec 4 – Sat Dec 5. Win probabilities are Cargaran model estimates from the Cargaran Ratings. The Mountain West visitor is decided by the league&rsquo;s computer-rankings tiebreaker, announced Sunday, Nov 29.</p><div class="grid2" style="margin-top:12px">'
       +ov.titleGames.map(function(g){
-        var s='<article class="card"><p class="font-display" style="margin:0;font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)">'+esc(g.conference)+'</p><p style="margin:4px 0 0;font-size:17px;font-weight:600">'+esc(g.teamA||"TBD")+' vs. '+esc(g.teamB||"TBD")+'</p><p class="small dim" style="margin:4px 0 0">'+esc(g.dateLabel)+' · '+esc(g.site)+' · '+esc(g.tv)+'</p><p class="small" style="line-height:1.6;margin:8px 0 0">'+esc(g.note)+'</p>';
+        var s='<article class="card"><p class="font-display" style="margin:0;font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)">'+esc(g.conference)+'</p><p style="margin:4px 0 0;font-size:17px;font-weight:600">'+(g.teamA?logoForName(g.teamA)+esc(g.teamA):"TBD")+' vs. '+(g.teamB?logoForName(g.teamB)+esc(g.teamB):"TBD")+'</p><p class="small dim" style="margin:4px 0 0">'+esc(g.dateLabel)+' · '+esc(g.site)+' · '+esc(g.tv)+'</p><p class="small" style="line-height:1.6;margin:8px 0 0">'+esc(g.note)+'</p>';
         if(g.cargaranEstimate&&g.teamA&&g.teamB){ s+='<div style="border-top:1px solid var(--border);margin-top:12px;padding-top:12px"><p class="font-display xs" style="margin:0 0 6px;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--dim)">Cargaran model estimate</p>'+probBar(g.teamA,g.cargaranEstimate.winProbA,g.teamB,g.cargaranEstimate.winProbB)+'<p class="xs dim" style="margin-top:6px">Projected margin: '+esc(g.teamA)+' '+(g.cargaranEstimate.projectedMargin>0?"+":"")+g.cargaranEstimate.projectedMargin+' · from the Cargaran Ratings, our house power rating</p></div>'; }
         else if(g.cargaranPendingNote){ s+='<p class="xs dim" style="border-top:1px solid var(--border);margin-top:12px;padding-top:8px;line-height:1.6">'+esc(g.cargaranPendingNote)+'</p>'; }
         else if(!g.teamA||!g.teamB){ s+='<p class="xs dim" style="border-top:1px solid var(--border);margin-top:12px;padding-top:8px">Model estimate waits on the matchup — the visitor is set by the league&rsquo;s tiebreaker on Sunday, Nov 29.</p>'; }
@@ -274,15 +297,15 @@ function render(){
   /* Projected field */
   if(ov.projectedField&&ov.projectedField.length){
     h+='<section aria-label="Projected playoff field"><h2 class="sec">The playoff picture</h2><p class="small dim" style="margin-top:4px;line-height:1.6">Projected field off the Nov 24 rankings, straight seeding 1-12 — seeds 1-4 get first-round byes; seeds 5-8 host first-round games Dec 18-19 — before the Dec 1 release and the title games reshuffle it.</p><ol class="grid3" style="list-style:none;margin:12px 0 0;padding:0">'
-      +ov.projectedField.map(function(f){return '<li class="card" style="display:flex;gap:12px;padding:12px"><span class="font-display" style="font-size:30px;font-weight:600;line-height:1;color:var(--accent)">'+f.seed+'</span><span><span style="display:block;font-weight:600;line-height:1.3">'+esc(f.team)+'</span><span class="xs dim" style="display:block;margin-top:2px;line-height:1.5">'+esc(f.note)+(f.seed<=4?' · First-round bye':"")+'</span></span></li>';}).join("")+'</ol>';
+      +ov.projectedField.map(function(f){return '<li class="card" style="display:flex;gap:12px;padding:12px"><span class="font-display" style="font-size:30px;font-weight:600;line-height:1;color:var(--accent)">'+f.seed+'</span><span><span style="display:block;font-weight:600;line-height:1.3">'+logoForName(f.team)+esc(f.team)+'</span><span class="xs dim" style="display:block;margin-top:2px;line-height:1.5">'+esc(f.note)+(f.seed<=4?' · First-round bye':"")+'</span></span></li>';}).join("")+'</ol>';
     if(ov.playoffMatchups&&ov.playoffMatchups.length){
       h+='<div class="card" style="margin-top:16px"><h3 class="font-display" style="margin:0;font-size:13px;letter-spacing:.15em;text-transform:uppercase;color:var(--dim)">First round, Dec 18-19 — Cargaran model estimates</h3><div class="grid2" style="margin-top:12px">'
-        +ov.playoffMatchups.map(function(m){ var s='<div><p class="small" style="font-weight:600;margin:0">No. '+m.visitorSeed+' '+esc(m.visitorTeam)+' at No. '+m.hostSeed+' '+esc(m.hostTeam)+'</p>';
+        +ov.playoffMatchups.map(function(m){ var s='<div><p class="small" style="font-weight:600;margin:0">No. '+m.visitorSeed+' '+logoForName(m.visitorTeam)+esc(m.visitorTeam)+' at No. '+m.hostSeed+' '+logoForName(m.hostTeam)+esc(m.hostTeam)+'</p>';
           if(m.cargaranEstimate){ s+='<div style="margin-top:6px">'+probBar(m.hostTeam,m.cargaranEstimate.winProbA,m.visitorTeam,m.cargaranEstimate.winProbB)+'</div><p class="xs dim" style="margin-top:4px">Cargaran model estimate · projected margin '+esc(m.hostTeam)+' '+(m.cargaranEstimate.projectedMargin>0?"+":"")+m.cargaranEstimate.projectedMargin+'</p>'; } else { s+='<p class="xs dim">No estimate — a Cargaran Rating is missing for one of these teams.</p>'; }
           return s+'</div>'; }).join("")+'</div></div>';
     }
     if(ov.firstOut&&ov.firstOut.length){
-      h+='<div class="card" style="margin-top:16px"><h3 class="font-display" style="margin:0;font-size:13px;letter-spacing:.15em;text-transform:uppercase;color:var(--dim)">First teams out</h3><ul style="list-style:none;margin:8px 0 0;padding:0">'+ov.firstOut.map(function(f){return '<li class="small" style="margin:8px 0;line-height:1.6"><strong>'+esc(f.team)+'.</strong> <span class="dim">'+esc(f.note)+'</span></li>';}).join("")+'</ul></div>';
+      h+='<div class="card" style="margin-top:16px"><h3 class="font-display" style="margin:0;font-size:13px;letter-spacing:.15em;text-transform:uppercase;color:var(--dim)">First teams out</h3><ul style="list-style:none;margin:8px 0 0;padding:0">'+ov.firstOut.map(function(f){return '<li class="small" style="margin:8px 0;line-height:1.6"><strong>'+logoForName(f.team)+esc(f.team)+'.</strong> <span class="dim">'+esc(f.note)+'</span></li>';}).join("")+'</ul></div>';
     }
     h+='</section>';
   }
@@ -290,13 +313,13 @@ function render(){
   /* Cargaran Top 25 */
   if(ov.cargaranTop25&&ov.cargaranTop25.length){
     h+='<section aria-label="Cargaran Ratings top 25"><h2 class="sec">Cargaran Ratings · Top 25</h2><p class="small dim" style="margin-top:4px;line-height:1.6">Our own power rating, published under the Cargaran name — points vs. an average FBS team on a neutral field. This is a <strong style="color:var(--text)">power rating, not a poll</strong>: it weighs performance against schedule and is deliberately resume-blind. Full weekly publication under the Cargaran name starts with the 2027 season.</p><ol class="grid3" style="list-style:none;margin:12px 0 0;padding:0">'
-      +ov.cargaranTop25.map(function(r){return '<li class="rankrow"><span class="ranknum">'+r.rank+'</span><span style="flex:1;font-weight:500">'+esc(r.team)+'</span><span style="text-align:right"><span class="font-display" style="font-weight:600">'+fmtRating(r.rating)+'</span><span class="xs dim" style="display:block">'+esc(r.record)+'</span></span></li>';}).join("")+'</ol></section>';
+      +ov.cargaranTop25.map(function(r){return '<li class="rankrow"><span class="ranknum">'+r.rank+'</span><span style="flex:1;font-weight:500">'+logoForName(r.team)+esc(r.team)+'</span><span style="text-align:right"><span class="font-display" style="font-weight:600">'+fmtRating(r.rating)+'</span><span class="xs dim" style="display:block">'+esc(r.record)+'</span></span></li>';}).join("")+'</ol></section>';
   }
 
   /* CFP Top 25 */
   if(ov.rankings&&ov.rankings.length){
     h+='<section aria-label="CFP top 25"><h2 class="sec">CFP Top 25</h2><p class="small dim" style="margin-top:4px">Committee rankings of Tuesday, Nov 24 — records as of that release. Next release: Tuesday, Dec 1, 7 p.m. ET.</p><ol class="grid3" style="list-style:none;margin:12px 0 0;padding:0">'
-      +ov.rankings.map(function(r){return '<li class="rankrow"><span class="ranknum">'+r.rank+'</span><span style="flex:1;font-weight:500">'+esc(r.team)+'</span><span class="dim">'+esc(r.record)+'</span></li>';}).join("")+'</ol></section>';
+      +ov.rankings.map(function(r){return '<li class="rankrow"><span class="ranknum">'+r.rank+'</span><span style="flex:1;font-weight:500">'+logoForName(r.team)+esc(r.team)+'</span><span class="dim">'+esc(r.record)+'</span></li>';}).join("")+'</ol></section>';
   }
 
   /* Bowl tie-ins */
