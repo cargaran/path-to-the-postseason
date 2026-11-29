@@ -45,6 +45,7 @@
   .star{flex:none;background:none;border:0;font-size:18px;color:var(--dim);padding:2px 4px;min-height:0;line-height:1}
   .star.on{color:#f5b921}
   input[type=search]{width:100%;border:1px solid var(--border);background:var(--surface);color:var(--text);border-radius:var(--radius);padding:10px 12px;font-size:16px;margin-top:8px}
+  .search-actions{display:flex;gap:8px;margin-top:8px}
   .hero{background:var(--accent-deep);color:#f4f1e8;border-radius:var(--radius);padding:16px}
   .hero .sub{color:#cfe3d4;font-size:14px;margin-top:8px}
   .paths{display:grid;gap:12px;margin-top:12px} @media(min-width:1024px){.paths{grid-template-columns:1fr 1fr 1fr}}
@@ -202,6 +203,17 @@ try{ var cached=localStorage.getItem(LS_CACHE); if(cached) data=JSON.parse(cache
 if(!data) data=window.CARGARAN_SNAPSHOT;
 if(!data.teams.some(function(t){return t.id===selectedId;})) selectedId=data.teams[0].id;
 
+/* sports-search-fix-v1: Search button / Enter jump to the matched team's board, via the same destination a row tap produces. Typing still filters live; the conference browse flow is untouched. */
+function applySearch(){
+  var inp=document.getElementById("team-search");
+  if(inp) searchQuery=inp.value;
+  var q=searchQuery.trim().toLowerCase(); if(!q) return;
+  var res=data.teams.filter(function(t){return t.name.toLowerCase().indexOf(q)>=0||t.short.toLowerCase().indexOf(q)>=0||t.abbr.toLowerCase().indexOf(q)>=0;});
+  var pick=null;
+  for(var i=0;i<res.length;i++){ if(res[i].name.toLowerCase()===q||res[i].short.toLowerCase()===q||res[i].abbr.toLowerCase()===q){ pick=res[i]; break; } }
+  if(!pick&&res.length===1) pick=res[0];
+  if(pick){ selectedId=pick.id; render(); var bd=document.getElementById("board"); if(bd&&bd.scrollIntoView) bd.scrollIntoView({behavior:"smooth",block:"start"}); }
+}
 function ladderFor(conf){ var ref=data.reference; for(var i=0;i<ref.ladders.length;i++) if(ref.ladders[i].conference===conf) return ref.ladders[i]; return null; }
 function titleGameFor(conf){ var gs=data.overview.titleGames; for(var i=0;i<gs.length;i++) if(gs[i].conference===conf) return gs[i]; return null; }
 
@@ -217,6 +229,7 @@ function render(){
   /* Team picker — search at TOP */
   h+='<section aria-label="Pick a team" style="margin-top:28px"><label for="team-search" class="font-display" style="font-size:13px;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--dim)">Pick your team</label>'
     +'<input id="team-search" type="search" placeholder="Search 138 FBS teams — try &ldquo;BYU&rdquo;, &ldquo;Boise&rdquo;, &ldquo;Liberty&rdquo;&hellip;" value="'+esc(searchQuery)+'" />'
+    +'<div class="search-actions"><button type="button" class="btn primary" id="team-search-btn">Search</button><button type="button" class="btn" id="team-clear-btn">Clear</button></div>'
     +'<p class="xs dim" style="display:flex;gap:14px;flex-wrap:wrap;margin:8px 0 12px"><span><span class="dot dot-good"></span> Alive / in</span><span><span class="dot dot-warn"></span> Bubble / pending</span><span><span class="dot dot-bad"></span> Out</span><span>Dots: title · bowl · playoff · ☆ follow</span></p>'
     +'<div id="team-list">'+renderTeamsHTML(data,selectedId,followSet,searchQuery)+'</div></section>';
 
@@ -304,7 +317,12 @@ function render(){
 }
 function bind(){
   var input=document.getElementById("team-search");
-  if(input){ input.addEventListener("input",function(){ var pos=input.selectionStart; searchQuery=input.value; var list=document.getElementById("team-list"); if(list){ list.innerHTML=renderTeamsHTML(data,selectedId,followSet,searchQuery); bindList(list); } var ni=document.getElementById("team-search"); if(ni){ ni.focus(); try{ni.setSelectionRange(pos,pos);}catch(e){} } }); }
+  if(input){ input.addEventListener("input",function(){ var pos=input.selectionStart; searchQuery=input.value; var list=document.getElementById("team-list"); if(list){ list.innerHTML=renderTeamsHTML(data,selectedId,followSet,searchQuery); bindList(list); } var ni=document.getElementById("team-search"); if(ni){ ni.focus(); try{ni.setSelectionRange(pos,pos);}catch(e){} } });
+    input.addEventListener("keydown",function(e){ if(e.key==="Enter"){ e.preventDefault(); applySearch(); } }); }
+  var sbtn=document.getElementById("team-search-btn");
+  if(sbtn){ sbtn.addEventListener("click",function(){ applySearch(); }); }
+  var cbtn=document.getElementById("team-clear-btn");
+  if(cbtn){ cbtn.addEventListener("click",function(){ searchQuery=""; render(); }); }
   bindList(document);
 }
 function bindList(scope){
