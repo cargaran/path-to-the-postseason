@@ -36,6 +36,22 @@
   section{margin-top:40px}
   .probbar{height:10px;border-radius:999px;background:var(--border);overflow:hidden;display:flex;margin-top:6px}
   .probbar i{display:block;height:100%;background:var(--accent)}
+  /* bowl-predictions-v1: tab bar + prediction cards (ratings-site card format) */
+  .tabs{display:flex;gap:8px;margin-top:20px}
+  .tabs [role=tab]{flex:1;border:1px solid var(--border);background:var(--surface);color:var(--dim);border-radius:999px;padding:0 14px;font-family:"Oswald",sans-serif;font-size:14px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;min-height:42px}
+  .tabs [role=tab].on{background:var(--accent);border-color:var(--accent);color:var(--accent-text)}
+  .pill-bowl{background:var(--surface2);color:var(--text)}
+  .games{display:grid;gap:12px;margin-top:12px} @media(min-width:768px){.games{grid-template-columns:1fr 1fr}}
+  .game-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+  .trow{display:flex;align-items:baseline;gap:8px;padding:7px 0;border-bottom:1px solid var(--border)}
+  .trow:last-of-type{border-bottom:0}
+  .tname{flex:1 1 auto;font-size:15.5px;font-weight:600;line-height:1.25}
+  .tname .rk{display:block;font-size:12px;font-weight:500;color:var(--dim)}
+  .tscore{font-family:"Oswald",sans-serif;font-size:30px;font-weight:600;line-height:1;flex:none}
+  .trow.win .tname{font-weight:700}
+  .trow.win .tscore{color:var(--accent)}
+  .bowlgames .probbar{height:8px;margin-top:10px}
+  .bowlgames .probbar b{display:block;height:100%;background:var(--dim);opacity:.45}
   .rankrow{display:flex;align-items:baseline;gap:8px;border-bottom:1px solid var(--border);padding:6px 0;font-size:14px}
   .ranknum{font-family:"Oswald",sans-serif;width:28px;flex:none;font-size:18px;font-weight:600;color:var(--accent)}
   details.conf{border:1px solid var(--border);background:var(--surface);border-radius:var(--radius)}
@@ -210,16 +226,40 @@ function renderTeamsHTML(data, selectedId, followSet, query){
 function probBar(nameA,probA,nameB,probB){
   return '<div><div style="display:flex;justify-content:space-between;gap:8px;font-size:14px"><span><strong>'+esc(nameA)+'</strong> <span class="font-display" style="font-size:16px;font-weight:600;color:var(--accent)">'+probA+'%</span></span><span style="text-align:right"><span class="font-display" style="font-size:16px;font-weight:600;color:var(--accent)">'+probB+'%</span> <strong>'+esc(nameB)+'</strong></span></div><div class="probbar"><i style="width:'+probA+'%"></i></div></div>';
 }
+/* bowl-predictions-v1: Bowl Game Predictions tab (annual; see README lifecycle) */
+function bowlCardHTML(g){
+  var a=g.teams[0], b=g.teams[1];
+  function row(t,o){
+    var win=t.score>o.score;
+    return '<div class="trow'+(win?' win':'')+'"><div class="tname">'+logoForName(t.name)+esc(t.name)+'<span class="rk">Cargaran No. '+t.rank+' &middot; '+esc(t.record)+'</span></div><div class="tscore">'+t.score+'</div></div>';
+  }
+  return '<article class="card"><div class="game-head"><span class="pill pill-bowl">'+esc(g.bowl)+'</span><span class="dim small">'+esc(g.date)+' &middot; Neutral site</span></div>'
+    +'<div style="margin-top:8px">'+row(a,b)+row(b,a)+'</div>'
+    +'<div class="probbar" aria-hidden="true"><i style="width:'+a.winProb+'%"></i><b style="width:'+b.winProb+'%"></b></div>'
+    +'<p class="xs dim" style="margin:8px 0 0">Win probability: '+esc(a.name)+' '+a.winProb+'% &middot; '+esc(b.name)+' '+b.winProb+'%'
+    +'<br>Projected total yards: '+esc(a.name)+' '+a.yds+' &middot; '+esc(b.name)+' '+b.yds+'</p></article>';
+}
+function renderBowlsHTML(){
+  var gs=window.CARGARAN_BOWL_PREDICTIONS||[];
+  return '<section aria-label="Bowl game predictions" class="bowlgames"><h2 class="sec">Bowl Game Predictions</h2>'
+    +'<p class="small dim" style="margin-top:4px;line-height:1.6">Our pick and projected score for every bowl — all 35, published before the first kickoff on Dec 15 and graded after every game. Win probabilities are Cargaran model estimates from the Cargaran Ratings.</p>'
+    +'<div class="games">'+gs.map(bowlCardHTML).join("")+'</div></section>';
+}
+function tabBarHTML(){
+  function tab(id,label){ return '<button type="button" role="tab" id="tab-'+id+'" data-tab="'+id+'" aria-selected="'+(activeTab===id)+'" class="'+(activeTab===id?'on':'')+'">'+label+'</button>'; }
+  return '<nav class="tabs" role="tablist" aria-label="Postseason views">'+tab("picture","Postseason Picture")+tab("bowls","Bowl Game Predictions")+'</nav>';
+}
 function pathPanel(label,kind,statusLabel,headline,detail,extra){
   return '<section class="card" style="margin-top:0"><div style="display:flex;justify-content:space-between;gap:8px;align-items:center"><h3 class="font-display" style="margin:0;font-size:13px;letter-spacing:.15em;text-transform:uppercase;color:var(--dim)">'+esc(label)+'</h3><span class="pill pill-'+kind+'">'+esc(statusLabel)+'</span></div><p style="margin:8px 0 0;font-size:17px;font-weight:600;line-height:1.35">'+esc(headline)+'</p><p class="small" style="margin:8px 0 0;line-height:1.6">'+esc(detail)+'</p>'+(extra||"")+'</section>';
 }
 
 /* ---------- App state / init ---------- */
-var api={parseStandings:parseStandings,parseRankings:parseRankings,mergeStandings:mergeStandings,mergeLive:mergeLive,shouldShowAd:shouldShowAd,renderTeamsHTML:renderTeamsHTML,recomputeBowl:recomputeBowl};
+function showTab(t){ activeTab=t; render(); }
+var api={parseStandings:parseStandings,parseRankings:parseRankings,mergeStandings:mergeStandings,mergeLive:mergeLive,shouldShowAd:shouldShowAd,renderTeamsHTML:renderTeamsHTML,recomputeBowl:recomputeBowl,renderBowlsHTML:renderBowlsHTML,bowlCardHTML:bowlCardHTML,showTab:showTab,getActiveTab:function(){return activeTab;}};
 if(typeof window!=="undefined") window.PTP_API=api;
 var root=(typeof document!=="undefined")?document.getElementById("app"):null;
 if(!root) return;
-var data=null, selectedId="252", searchQuery="";
+var data=null, selectedId="252", searchQuery="", activeTab="picture";
 var followSet={};
 try{ (JSON.parse(localStorage.getItem(LS_FOLLOW)||"[]")).forEach(function(id){followSet[id]=1;}); }catch(e){}
 try{ var cached=localStorage.getItem(LS_CACHE); if(cached) data=JSON.parse(cached); }catch(e){}
@@ -249,6 +289,11 @@ function render(){
     +(weekParts[1]?'<p class="font-display" style="font-size:18px;text-transform:uppercase;color:var(--dim);margin:4px 0 0">'+esc(weekParts[1].trim())+'</p>':"")
     +'<div class="small dim" style="margin-top:12px;display:flex;flex-wrap:wrap;gap:16px"><span>Data as of <strong style="color:var(--text)">'+esc(data.asOf)+'</strong></span><span>Championship week: title games Dec 4-5 · next CFP rankings Tue Dec 1 · final selection Sun Dec 6</span></div>'
     +(ov.rankingsLabel?'<p class="xs dim" style="margin-top:8px;line-height:1.6">'+esc(ov.rankingsLabel)+'</p>':"")+'</header>';
+
+  /* Tabs — Postseason Picture (everything below) | Bowl Game Predictions */
+  h+=tabBarHTML();
+  if(activeTab==="bowls"){ h+=renderBowlsHTML(); }
+  else {
 
   /* Team picker — search at TOP */
   h+='<section aria-label="Pick a team" style="margin-top:28px"><label for="team-search" class="font-display" style="font-size:13px;font-weight:600;letter-spacing:.15em;text-transform:uppercase;color:var(--dim)">Pick your team</label>'
@@ -335,11 +380,14 @@ function render(){
   /* 2027 panel */
   h+='<section aria-label="Next year: the 24-team playoff"><div style="background:var(--accent-deep);color:#f4f1e8;border-radius:var(--radius);padding:20px"><h2 class="font-display" style="margin:0;font-size:24px;text-transform:uppercase">'+esc(ref.format2027.headline)+'</h2><ul style="line-height:1.7;margin:12px 0 0;padding-left:20px;font-size:14px;color:#e6efe8">'+ref.format2027.points.map(function(x){return '<li>'+esc(x)+'</li>';}).join("")+'</ul></div></section>';
 
+  } /* end Postseason Picture tab */
+
   h+='<footer>Records: ESPN standings, end of the 2026 regular season, refreshed from ESPN&rsquo;s public feeds on every open when reachable. Title games, bowl tie-ins, and the projected field compiled from conference and NCAA reporting, Nov 28, 2026. Win probabilities are Cargaran model estimates from the Cargaran Ratings — our house power rating (proof of concept, Nov 28, 2026, from the completed 2026 regular season) — published here for 2026 and weekly under the Cargaran name from the 2027 season.<br><br><strong>Cargaran</strong> · Path to the Postseason · Data as of '+esc(data.asOf)+' · <a href="https://muse.ai/s/cargaran-privacy-policies-bxn6yr32nxfxd3/Yr1BlH4d2e_Ij47E-6pFnceC9TTk2ppeSZ08MAP-DOQ#path-to-the-postseason">Privacy Policy</a> · <a href="https://cargaran.github.io/cargaran-ratings/about.html">How Cargaran works</a></footer>';
   root.innerHTML=h;
   bind();
 }
 function bind(){
+  document.querySelectorAll("[data-tab]").forEach(function(b){ b.addEventListener("click",function(){ activeTab=b.getAttribute("data-tab"); render(); if(window.scrollTo) window.scrollTo(0,0); }); });
   var input=document.getElementById("team-search");
   if(input){ input.addEventListener("input",function(){ var pos=input.selectionStart; searchQuery=input.value; var list=document.getElementById("team-list"); if(list){ list.innerHTML=renderTeamsHTML(data,selectedId,followSet,searchQuery); bindList(list); } var ni=document.getElementById("team-search"); if(ni){ ni.focus(); try{ni.setSelectionRange(pos,pos);}catch(e){} } });
     input.addEventListener("keydown",function(e){ if(e.key==="Enter"){ e.preventDefault(); applySearch(); } }); }

@@ -5624,3 +5624,815 @@ window.CARGARAN_SNAPSHOT = {
   }
  }
 };
+
+// Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,
+// generated and locked Mon Nov 30, 2026 (before the Dec 15 first kickoff) from
+// prediction-engine/predictions-2026-bowl-season.json. Never edited after
+// generation; graded in cargaran-predictions-tracker.xlsx. Public fields only.
+window.CARGARAN_BOWL_PREDICTIONS = [
+ {
+  "bowl": "Frisco Football Classic",
+  "date": "Tue, Dec 15",
+  "dateISO": "2026-12-15",
+  "teams": [
+   {
+    "name": "Oregon State Beavers",
+    "record": "6-5",
+    "rank": 51,
+    "score": 33,
+    "winProb": 70,
+    "yds": 396
+   },
+   {
+    "name": "Massachusetts Minutemen",
+    "record": "6-6",
+    "rank": 109,
+    "score": 26,
+    "winProb": 30,
+    "yds": 357
+   }
+  ]
+ },
+ {
+  "bowl": "Salute to Veterans Bowl",
+  "date": "Tue, Dec 15",
+  "dateISO": "2026-12-15",
+  "teams": [
+   {
+    "name": "Louisiana Ragin' Cajuns",
+    "record": "9-3",
+    "rank": 52,
+    "score": 30,
+    "winProb": 57,
+    "yds": 369
+   },
+   {
+    "name": "Miami (OH) RedHawks",
+    "record": "8-4",
+    "rank": 72,
+    "score": 27,
+    "winProb": 43,
+    "yds": 363
+   }
+  ]
+ },
+ {
+  "bowl": "Boca Raton Bowl",
+  "date": "Fri, Dec 18",
+  "dateISO": "2026-12-18",
+  "teams": [
+   {
+    "name": "Air Force Falcons",
+    "record": "9-3",
+    "rank": 57,
+    "score": 27,
+    "winProb": 48,
+    "yds": 403
+   },
+   {
+    "name": "Tulsa Golden Hurricane",
+    "record": "7-5",
+    "rank": 43,
+    "score": 28,
+    "winProb": 52,
+    "yds": 340
+   }
+  ]
+ },
+ {
+  "bowl": "Gasparilla Bowl",
+  "date": "Fri, Dec 18",
+  "dateISO": "2026-12-18",
+  "teams": [
+   {
+    "name": "Texas State Bobcats",
+    "record": "7-4",
+    "rank": 38,
+    "score": 35,
+    "winProb": 78,
+    "yds": 413
+   },
+   {
+    "name": "East Carolina Pirates",
+    "record": "7-5",
+    "rank": 105,
+    "score": 23,
+    "winProb": 22,
+    "yds": 367
+   }
+  ]
+ },
+ {
+  "bowl": "Famous Idaho Potato Bowl",
+  "date": "Mon, Dec 21",
+  "dateISO": "2026-12-21",
+  "teams": [
+   {
+    "name": "Louisiana Tech Bulldogs",
+    "record": "9-3",
+    "rank": 40,
+    "score": 32,
+    "winProb": 71,
+    "yds": 378
+   },
+   {
+    "name": "Buffalo Bulls",
+    "record": "9-3",
+    "rank": 73,
+    "score": 24,
+    "winProb": 29,
+    "yds": 336
+   }
+  ]
+ },
+ {
+  "bowl": "Myrtle Beach Bowl",
+  "date": "Mon, Dec 21",
+  "dateISO": "2026-12-21",
+  "teams": [
+   {
+    "name": "App State Mountaineers",
+    "record": "7-5",
+    "rank": 108,
+    "score": 24,
+    "winProb": 43,
+    "yds": 377
+   },
+   {
+    "name": "Kennesaw State Owls",
+    "record": "6-6",
+    "rank": 88,
+    "score": 26,
+    "winProb": 57,
+    "yds": 363
+   }
+  ]
+ },
+ {
+  "bowl": "Cure Bowl",
+  "date": "Tue, Dec 22",
+  "dateISO": "2026-12-22",
+  "teams": [
+   {
+    "name": "South Florida Bulls",
+    "record": "7-5",
+    "rank": 70,
+    "score": 30,
+    "winProb": 56,
+    "yds": 373
+   },
+   {
+    "name": "South Alabama Jaguars",
+    "record": "7-5",
+    "rank": 87,
+    "score": 28,
+    "winProb": 44,
+    "yds": 384
+   }
+  ]
+ },
+ {
+  "bowl": "Independence Bowl",
+  "date": "Tue, Dec 22",
+  "dateISO": "2026-12-22",
+  "teams": [
+   {
+    "name": "UCF Knights",
+    "record": "6-6",
+    "rank": 67,
+    "score": 25,
+    "winProb": 37,
+    "yds": 344
+   },
+   {
+    "name": "Jacksonville State Gamecocks",
+    "record": "9-3",
+    "rank": 60,
+    "score": 30,
+    "winProb": 63,
+    "yds": 384
+   }
+  ]
+ },
+ {
+  "bowl": "Puerto Rico Bowl",
+  "date": "Tue, Dec 22",
+  "dateISO": "2026-12-22",
+  "teams": [
+   {
+    "name": "Central Michigan Chippewas",
+    "record": "6-6",
+    "rank": 99,
+    "score": 24,
+    "winProb": 57,
+    "yds": 365
+   },
+   {
+    "name": "Marshall Thundering Herd",
+    "record": "7-5",
+    "rank": 113,
+    "score": 22,
+    "winProb": 43,
+    "yds": 354
+   }
+  ]
+ },
+ {
+  "bowl": "Armed Forces Bowl",
+  "date": "Wed, Dec 23",
+  "dateISO": "2026-12-23",
+  "teams": [
+   {
+    "name": "Iowa State Cyclones",
+    "record": "6-6",
+    "rank": 61,
+    "score": 23,
+    "winProb": 27,
+    "yds": 326
+   },
+   {
+    "name": "New Mexico Lobos",
+    "record": "10-2",
+    "rank": 24,
+    "score": 32,
+    "winProb": 73,
+    "yds": 384
+   }
+  ]
+ },
+ {
+  "bowl": "Frisco Bowl",
+  "date": "Wed, Dec 23",
+  "dateISO": "2026-12-23",
+  "teams": [
+   {
+    "name": "UAB Blazers",
+    "record": "6-6",
+    "rank": 98,
+    "score": 25,
+    "winProb": 49,
+    "yds": 360
+   },
+   {
+    "name": "Delaware Blue Hens",
+    "record": "6-6",
+    "rank": 86,
+    "score": 26,
+    "winProb": 51,
+    "yds": 344
+   }
+  ]
+ },
+ {
+  "bowl": "New Orleans Bowl",
+  "date": "Wed, Dec 23",
+  "dateISO": "2026-12-23",
+  "teams": [
+   {
+    "name": "Middle Tennessee Blue Raiders",
+    "record": "7-5",
+    "rank": 103,
+    "score": 24,
+    "winProb": 21,
+    "yds": 337
+   },
+   {
+    "name": "Georgia Southern Eagles",
+    "record": "8-4",
+    "rank": 30,
+    "score": 36,
+    "winProb": 79,
+    "yds": 409
+   }
+  ]
+ },
+ {
+  "bowl": "Poinsettia Bowl",
+  "date": "Wed, Dec 23",
+  "dateISO": "2026-12-23",
+  "teams": [
+   {
+    "name": "San Diego State Aztecs",
+    "record": "6-6",
+    "rank": 97,
+    "score": 20,
+    "winProb": 21,
+    "yds": 347
+   },
+   {
+    "name": "Northwestern Wildcats",
+    "record": "7-5",
+    "rank": 32,
+    "score": 32,
+    "winProb": 79,
+    "yds": 410
+   }
+  ]
+ },
+ {
+  "bowl": "Hawai'i Bowl",
+  "date": "Thu, Dec 24",
+  "dateISO": "2026-12-24",
+  "teams": [
+   {
+    "name": "Florida Atlantic Owls",
+    "record": "8-4",
+    "rank": 59,
+    "score": 33,
+    "winProb": 43,
+    "yds": 410
+   },
+   {
+    "name": "UNLV Rebels",
+    "record": "8-4",
+    "rank": 69,
+    "score": 35,
+    "winProb": 57,
+    "yds": 414
+   }
+  ]
+ },
+ {
+  "bowl": "New Mexico Bowl",
+  "date": "Thu, Dec 24",
+  "dateISO": "2026-12-24",
+  "teams": [
+   {
+    "name": "North Dakota State Bison",
+    "record": "10-2",
+    "rank": 37,
+    "score": 26,
+    "winProb": 50,
+    "yds": 328
+   },
+   {
+    "name": "Toledo Rockets",
+    "record": "10-2",
+    "rank": 55,
+    "score": 27,
+    "winProb": 50,
+    "yds": 354
+   }
+  ]
+ },
+ {
+  "bowl": "68 Ventures Bowl",
+  "date": "Sat, Dec 26",
+  "dateISO": "2026-12-26",
+  "teams": [
+   {
+    "name": "James Madison Dukes",
+    "record": "9-3",
+    "rank": 27,
+    "score": 38,
+    "winProb": 75,
+    "yds": 406
+   },
+   {
+    "name": "Ohio Bobcats",
+    "record": "8-4",
+    "rank": 84,
+    "score": 27,
+    "winProb": 25,
+    "yds": 366
+   }
+  ]
+ },
+ {
+  "bowl": "Cactus Bowl",
+  "date": "Sat, Dec 26",
+  "dateISO": "2026-12-26",
+  "teams": [
+   {
+    "name": "Baylor Bears",
+    "record": "6-5",
+    "rank": 29,
+    "score": 23,
+    "winProb": 47,
+    "yds": 348
+   },
+   {
+    "name": "Penn State Nittany Lions",
+    "record": "7-5",
+    "rank": 44,
+    "score": 24,
+    "winProb": 53,
+    "yds": 380
+   }
+  ]
+ },
+ {
+  "bowl": "Duke's Mayo Bowl",
+  "date": "Sat, Dec 26",
+  "dateISO": "2026-12-26",
+  "teams": [
+   {
+    "name": "Stanford Cardinal",
+    "record": "7-5",
+    "rank": 85,
+    "score": 23,
+    "winProb": 16,
+    "yds": 323
+   },
+   {
+    "name": "LSU Tigers",
+    "record": "7-5",
+    "rank": 9,
+    "score": 38,
+    "winProb": 84,
+    "yds": 461
+   }
+  ]
+ },
+ {
+  "bowl": "Fenway Bowl",
+  "date": "Sat, Dec 26",
+  "dateISO": "2026-12-26",
+  "teams": [
+   {
+    "name": "Pittsburgh Panthers",
+    "record": "6-6",
+    "rank": 76,
+    "score": 30,
+    "winProb": 40,
+    "yds": 393
+   },
+   {
+    "name": "North Texas Mean Green",
+    "record": "8-4",
+    "rank": 46,
+    "score": 33,
+    "winProb": 60,
+    "yds": 409
+   }
+  ]
+ },
+ {
+  "bowl": "Pinstripe Bowl",
+  "date": "Sat, Dec 26",
+  "dateISO": "2026-12-26",
+  "teams": [
+   {
+    "name": "Duke Blue Devils",
+    "record": "7-5",
+    "rank": 35,
+    "score": 21,
+    "winProb": 45,
+    "yds": 331
+   },
+   {
+    "name": "Nebraska Cornhuskers",
+    "record": "7-5",
+    "rank": 28,
+    "score": 23,
+    "winProb": 55,
+    "yds": 362
+   }
+  ]
+ },
+ {
+  "bowl": "Holiday Bowl",
+  "date": "Mon, Dec 28",
+  "dateISO": "2026-12-28",
+  "teams": [
+   {
+    "name": "Virginia Cavaliers",
+    "record": "7-5",
+    "rank": 48,
+    "score": 25,
+    "winProb": 50,
+    "yds": 361
+   },
+   {
+    "name": "Washington Huskies",
+    "record": "8-4",
+    "rank": 42,
+    "score": 26,
+    "winProb": 50,
+    "yds": 359
+   }
+  ]
+ },
+ {
+  "bowl": "Military Bowl",
+  "date": "Mon, Dec 28",
+  "dateISO": "2026-12-28",
+  "teams": [
+   {
+    "name": "North Carolina Tar Heels",
+    "record": "6-6",
+    "rank": 39,
+    "score": 28,
+    "winProb": 51,
+    "yds": 375
+   },
+   {
+    "name": "UTSA Roadrunners",
+    "record": "10-2",
+    "rank": 47,
+    "score": 27,
+    "winProb": 49,
+    "yds": 388
+   }
+  ]
+ },
+ {
+  "bowl": "Alamo Bowl",
+  "date": "Tue, Dec 29",
+  "dateISO": "2026-12-29",
+  "teams": [
+   {
+    "name": "Arizona Wildcats",
+    "record": "9-3",
+    "rank": 17,
+    "score": 32,
+    "winProb": 49,
+    "yds": 414
+   },
+   {
+    "name": "Boise State Broncos",
+    "record": "10-2",
+    "rank": 19,
+    "score": 33,
+    "winProb": 51,
+    "yds": 419
+   }
+  ]
+ },
+ {
+  "bowl": "Birmingham Bowl",
+  "date": "Tue, Dec 29",
+  "dateISO": "2026-12-29",
+  "teams": [
+   {
+    "name": "South Carolina Gamecocks",
+    "record": "6-6",
+    "rank": 49,
+    "score": 31,
+    "winProb": 63,
+    "yds": 397
+   },
+   {
+    "name": "Army Black Knights",
+    "record": "6-5",
+    "rank": 65,
+    "score": 26,
+    "winProb": 37,
+    "yds": 353
+   }
+  ]
+ },
+ {
+  "bowl": "Pop-Tarts Bowl",
+  "date": "Tue, Dec 29",
+  "dateISO": "2026-12-29",
+  "teams": [
+   {
+    "name": "Louisville Cardinals",
+    "record": "8-4",
+    "rank": 16,
+    "score": 32,
+    "winProb": 60,
+    "yds": 419
+   },
+   {
+    "name": "Houston Cougars",
+    "record": "8-3",
+    "rank": 22,
+    "score": 28,
+    "winProb": 40,
+    "yds": 420
+   }
+  ]
+ },
+ {
+  "bowl": "Gator Bowl",
+  "date": "Wed, Dec 30",
+  "dateISO": "2026-12-30",
+  "teams": [
+   {
+    "name": "Ole Miss Rebels",
+    "record": "8-4",
+    "rank": 20,
+    "score": 28,
+    "winProb": 66,
+    "yds": 381
+   },
+   {
+    "name": "Clemson Tigers",
+    "record": "8-4",
+    "rank": 53,
+    "score": 22,
+    "winProb": 34,
+    "yds": 354
+   }
+  ]
+ },
+ {
+  "bowl": "Music City Bowl",
+  "date": "Wed, Dec 30",
+  "dateISO": "2026-12-30",
+  "teams": [
+   {
+    "name": "Florida Gators",
+    "record": "8-4",
+    "rank": 33,
+    "score": 27,
+    "winProb": 41,
+    "yds": 360
+   },
+   {
+    "name": "Oregon Ducks",
+    "record": "8-4",
+    "rank": 18,
+    "score": 31,
+    "winProb": 59,
+    "yds": 383
+   }
+  ]
+ },
+ {
+  "bowl": "Las Vegas Bowl",
+  "date": "Thu, Dec 31",
+  "dateISO": "2026-12-31",
+  "teams": [
+   {
+    "name": "Auburn Tigers",
+    "record": "8-4",
+    "rank": 34,
+    "score": 25,
+    "winProb": 29,
+    "yds": 333
+   },
+   {
+    "name": "Ohio State Buckeyes",
+    "record": "8-4",
+    "rank": 11,
+    "score": 33,
+    "winProb": 71,
+    "yds": 419
+   }
+  ]
+ },
+ {
+  "bowl": "ReliaQuest Bowl",
+  "date": "Thu, Dec 31",
+  "dateISO": "2026-12-31",
+  "teams": [
+   {
+    "name": "Oklahoma Sooners",
+    "record": "8-4",
+    "rank": 36,
+    "score": 23,
+    "winProb": 38,
+    "yds": 348
+   },
+   {
+    "name": "USC Trojans",
+    "record": "9-3",
+    "rank": 21,
+    "score": 28,
+    "winProb": 62,
+    "yds": 356
+   }
+  ]
+ },
+ {
+  "bowl": "Sun Bowl",
+  "date": "Thu, Dec 31",
+  "dateISO": "2026-12-31",
+  "teams": [
+   {
+    "name": "SMU Mustangs",
+    "record": "7-5",
+    "rank": 50,
+    "score": 21,
+    "winProb": 30,
+    "yds": 351
+   },
+   {
+    "name": "Wisconsin Badgers",
+    "record": "8-4",
+    "rank": 25,
+    "score": 28,
+    "winProb": 70,
+    "yds": 354
+   }
+  ]
+ },
+ {
+  "bowl": "Texas Bowl",
+  "date": "Thu, Dec 31",
+  "dateISO": "2026-12-31",
+  "teams": [
+   {
+    "name": "Oklahoma State Cowboys",
+    "record": "8-4",
+    "rank": 26,
+    "score": 36,
+    "winProb": 58,
+    "yds": 439
+   },
+   {
+    "name": "Kentucky Wildcats",
+    "record": "8-4",
+    "rank": 41,
+    "score": 33,
+    "winProb": 42,
+    "yds": 385
+   }
+  ]
+ },
+ {
+  "bowl": "Arizona Bowl",
+  "date": "Sat, Jan 2",
+  "dateISO": "2027-01-02",
+  "teams": [
+   {
+    "name": "Western Michigan Broncos",
+    "record": "8-4",
+    "rank": 62,
+    "score": 24,
+    "winProb": 59,
+    "yds": 364
+   },
+   {
+    "name": "Wyoming Cowboys",
+    "record": "7-5",
+    "rank": 94,
+    "score": 20,
+    "winProb": 41,
+    "yds": 341
+   }
+  ]
+ },
+ {
+  "bowl": "Citrus Bowl",
+  "date": "Sat, Jan 2",
+  "dateISO": "2027-01-02",
+  "teams": [
+   {
+    "name": "Alabama Crimson Tide",
+    "record": "9-3",
+    "rank": 7,
+    "score": 28,
+    "winProb": 54,
+    "yds": 339
+   },
+   {
+    "name": "UCLA Bruins",
+    "record": "10-2",
+    "rank": 23,
+    "score": 26,
+    "winProb": 46,
+    "yds": 352
+   }
+  ]
+ },
+ {
+  "bowl": "First Responder Bowl",
+  "date": "Sat, Jan 2",
+  "dateISO": "2027-01-02",
+  "teams": [
+   {
+    "name": "Memphis Tigers",
+    "record": "8-4",
+    "rank": 45,
+    "score": 40,
+    "winProb": 69,
+    "yds": 485
+   },
+   {
+    "name": "Cincinnati Bearcats",
+    "record": "6-6",
+    "rank": 71,
+    "score": 32,
+    "winProb": 31,
+    "yds": 415
+   }
+  ]
+ },
+ {
+  "bowl": "Liberty Bowl",
+  "date": "Sat, Jan 2",
+  "dateISO": "2027-01-02",
+  "teams": [
+   {
+    "name": "Arizona State Sun Devils",
+    "record": "6-6",
+    "rank": 68,
+    "score": 25,
+    "winProb": 29,
+    "yds": 376
+   },
+   {
+    "name": "Missouri Tigers",
+    "record": "7-5",
+    "rank": 31,
+    "score": 33,
+    "winProb": 71,
+    "yds": 371
+   }
+  ]
+ }
+];
