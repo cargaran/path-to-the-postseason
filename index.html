@@ -91,7 +91,7 @@
     <h2 id="adTitle" class="font-display" style="margin:0;font-size:24px;text-transform:uppercase">Ad break</h2>
     <div class="ad-box">
       <div class="xs" style="letter-spacing:.14em;text-transform:uppercase;color:var(--dim);font-weight:700">Advertisement</div>
-      <p class="small" style="line-height:1.55">In the store app a short ad plays here. Ads run only when the app opens — from the second open onward, the first open after install is always ad-free — and at most once an hour in a long session. No other ad placements anywhere.</p>
+      <p class="small" style="line-height:1.55">Ads on this site are served by Google AdSense. See our <a href="https://cargaran.github.io/privacy.html">Privacy Policy</a> for how advertising cookies work.</p>
       <p class="font-display" id="adCount" style="font-size:18px;margin:8px 0 0">5</p>
     </div>
     <div style="display:flex;gap:8px;margin-top:16px"><button class="btn primary" id="adClose" disabled style="flex:1;justify-content:center">Close</button></div>
@@ -169,7 +169,7 @@ function mergeLive(snapshot, liveMap, cfpMap){
   snap.asOf=today; snap.overview.asOf=today; snap.liveMerged=true;
   return snap;
 }
-function shouldShowAd(ad, now){ return ad && ad.opens>=2 && (now-(ad.lastAd||0))>=3600000; }
+function shouldShowAd(ad, now){ return false; }
 
 /* ---------- Render helpers (string builders; harness-countable) ---------- */
 /* team-logos-v1: hotlinked ESPN logo with initials-chip fallback (§6.10) */
@@ -382,7 +382,7 @@ function render(){
 
   } /* end Postseason Picture tab */
 
-  h+='<footer>Records: ESPN standings, end of the 2026 regular season, refreshed from ESPN&rsquo;s public feeds on every open when reachable. Title games, bowl tie-ins, and the projected field compiled from conference and NCAA reporting, Nov 28, 2026. Win probabilities are Cargaran model estimates from the Cargaran Ratings — our house power rating (proof of concept, Nov 28, 2026, from the completed 2026 regular season) — published here for 2026 and weekly under the Cargaran name from the 2027 season.<br><br><strong>Cargaran</strong> · Path to the Postseason · Data as of '+esc(data.asOf)+' · <a href="https://muse.ai/s/cargaran-privacy-policies-bxn6yr32nxfxd3/Yr1BlH4d2e_Ij47E-6pFnceC9TTk2ppeSZ08MAP-DOQ#path-to-the-postseason">Privacy Policy</a> · <a href="https://cargaran.github.io/cargaran-ratings/about.html">How Cargaran works</a></footer>';
+  h+='<footer>Records: ESPN standings, end of the 2026 regular season, refreshed from ESPN&rsquo;s public feeds on every open when reachable. Title games, bowl tie-ins, and the projected field compiled from conference and NCAA reporting, Nov 28, 2026. Win probabilities are Cargaran model estimates from the Cargaran Ratings — our house power rating (proof of concept, Nov 28, 2026, from the completed 2026 regular season) — published here for 2026 and weekly under the Cargaran name from the 2027 season.<br><br><strong>Cargaran</strong> · Path to the Postseason · Data as of '+esc(data.asOf)+' · <a href="https://cargaran.github.io/">Home</a> · <a href="https://cargaran.github.io/about.html">About</a> · <a href="https://cargaran.github.io/privacy.html">Privacy Policy</a> · <a href="https://cargaran.github.io/contact.html">Contact</a> · <a href="https://cargaran.github.io/cargaran-ratings/about.html">How Cargaran works</a></footer>';
   root.innerHTML=h;
   bind();
 }
