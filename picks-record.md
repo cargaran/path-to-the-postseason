@@ -4,7 +4,7 @@ Record: **0-0 in 0 games** (close calls, winner and margin within 3 points: 0); 
 Every pick was locked before kickoff and is never edited. Picks use the Cargaran Rating only, no betting lines.
 
 | Kickoff (UTC) | Game | Pick | Win % | Margin | Vegas at lock | Result | Grade |
-|---|---|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|---| 
 | 2026-12-18T16:00 | CURE Auto Insurance Boca Raton Bowl | Florida Atlantic Owls over UConn Huskies | 61% | 4.6 | CONN -1.5 | pending | - |
 | 2026-12-18T19:30 | Union Home Mortgage Gasparilla Bowl | Alabama Crimson Tide over Cincinnati Bearcats | 76% | 11.6 | ALA -16.5 | pending | - |
 | 2026-12-19T01:00 | First Round | BYU Cougars over Indiana Hoosiers | 61% | 4.3 | IU -1.5 | pending | - |

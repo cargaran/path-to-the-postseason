@@ -870,7 +870,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Wake Forest Demon Deacons won the ACC title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Wasabi Fenway Bowl vs. James Madison Dukes",
-    "bowlDetail": "Sat, Dec 26 · 2:00 p.m. ET, Fenway Park · Boston, MA, on ESPN. Line: JMU -4.5, over/under 51.5 (Draft Kings).",
+    "bowlDetail": "Sat, Dec 26 · 2:00 p.m. ET, Fenway Park · Boston, MA, on ESPN. Line: JMU -5.5, over/under 51.5 (Draft Kings).",
     "bowlName": "Wasabi Fenway Bowl",
     "bowlDate": "Sat, Dec 26",
     "bowlLocation": "Boston, MA",
@@ -1770,13 +1770,13 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Indiana Hoosiers won the Big Ten title.",
     "bowlStatus": "playoff",
     "bowlHeadline": "In the College Football Playoff",
-    "bowlDetail": "Next: First Round vs. No. 6 Tennessee Volunteers — Sat, Dec 19 · 12:00 p.m. ET, Neyland Stadium · Knoxville, TN, on ABC, ESPN. Line: TENN -4.5, over/under 36.5 (Draft Kings).",
+    "bowlDetail": "Next: First Round vs. No. 6 Tennessee Volunteers — Sat, Dec 19 · 12:00 p.m. ET, Neyland Stadium · Knoxville, TN, on ABC, ESPN. Line: TENN -4, over/under 36.5 (Draft Kings).",
     "bowlName": "CFP First Round",
     "bowlDate": "Sat, Dec 19",
     "bowlLocation": "Knoxville, TN",
     "playoffStatus": "in",
     "playoffHeadline": "No. 11 seed in the College Football Playoff",
-    "playoffDetail": "Next: First Round vs. No. 6 Tennessee Volunteers — Sat, Dec 19 · 12:00 p.m. ET, Neyland Stadium · Knoxville, TN, on ABC, ESPN. Line: TENN -4.5, over/under 36.5 (Draft Kings).",
+    "playoffDetail": "Next: First Round vs. No. 6 Tennessee Volunteers — Sat, Dec 19 · 12:00 p.m. ET, Neyland Stadium · Knoxville, TN, on ABC, ESPN. Line: TENN -4, over/under 36.5 (Draft Kings).",
     "playoffSeed": 11
    },
    "apRank": 11,
@@ -4002,13 +4002,13 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Georgia Bulldogs won the SEC title.",
     "bowlStatus": "playoff",
     "bowlHeadline": "In the College Football Playoff",
-    "bowlDetail": "Next: First Round vs. No. 11 Iowa Hawkeyes — Sat, Dec 19 · 12:00 p.m. ET, Neyland Stadium · Knoxville, TN, on ABC, ESPN. Line: TENN -4.5, over/under 36.5 (Draft Kings).",
+    "bowlDetail": "Next: First Round vs. No. 11 Iowa Hawkeyes — Sat, Dec 19 · 12:00 p.m. ET, Neyland Stadium · Knoxville, TN, on ABC, ESPN. Line: TENN -4, over/under 36.5 (Draft Kings).",
     "bowlName": "CFP First Round",
     "bowlDate": "Sat, Dec 19",
     "bowlLocation": "Knoxville, TN",
     "playoffStatus": "in",
     "playoffHeadline": "No. 6 seed in the College Football Playoff",
-    "playoffDetail": "Next: First Round vs. No. 11 Iowa Hawkeyes — Sat, Dec 19 · 12:00 p.m. ET, Neyland Stadium · Knoxville, TN, on ABC, ESPN. Line: TENN -4.5, over/under 36.5 (Draft Kings).",
+    "playoffDetail": "Next: First Round vs. No. 11 Iowa Hawkeyes — Sat, Dec 19 · 12:00 p.m. ET, Neyland Stadium · Knoxville, TN, on ABC, ESPN. Line: TENN -4, over/under 36.5 (Draft Kings).",
     "playoffSeed": 6
    },
    "apRank": 7,
@@ -4506,7 +4506,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Georgia Southern Eagles won the Sun Belt title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Wasabi Fenway Bowl vs. Pittsburgh Panthers",
-    "bowlDetail": "Sat, Dec 26 · 2:00 p.m. ET, Fenway Park · Boston, MA, on ESPN. Line: JMU -4.5, over/under 51.5 (Draft Kings).",
+    "bowlDetail": "Sat, Dec 26 · 2:00 p.m. ET, Fenway Park · Boston, MA, on ESPN. Line: JMU -5.5, over/under 51.5 (Draft Kings).",
     "bowlName": "Wasabi Fenway Bowl",
     "bowlDate": "Sat, Dec 26",
     "bowlLocation": "Boston, MA",
@@ -6283,7 +6283,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-17T21:01:07Z"
+ "updatedAtUtc": "2026-12-17T21:12:44Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,
