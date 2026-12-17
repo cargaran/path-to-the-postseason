@@ -262,6 +262,16 @@ def main(path):
         "titleGames": "Conference championship games and final scores. Win probabilities, where shown, are the Cargaran model estimates made before kickoff.",
         "field": "The 12-team field from the committee's seeding — seeds 1-4 get first-round byes; seeds 5-8 host first-round games.",
         "firstRound": "First round — Cargaran model estimates from the Cargaran Ratings (home field 4.2 points)."}
+    rounds = {}
+    for g in post:
+        if re.search("Playoff", g["name"]):
+            k = "First round" if re.search("first round", g["name"], re.I) else "Quarterfinals" if re.search("quarterfinal", g["name"], re.I) else "Semifinals" if re.search("semifinal", g["name"], re.I) else "Title game" if re.search("national championship", g["name"], re.I) else None
+            if k:
+                rounds.setdefault(k, []).append(g["iso"])
+    def span(isos):
+        ds = sorted({when(i)[0].split(", ")[1] for i in isos}, key=lambda d: [dd["iso"] for dd in post if when(dd["iso"])[0].endswith(d)][0])
+        return ds[0] if len(ds) == 1 else ds[0] + "–" + ds[-1].split(" ")[-1] if ds[0].split(" ")[0] == ds[-1].split(" ")[0] else ds[0] + "–" + ds[-1]
+    ov["headerNote"] = "CFP: " + " · ".join(f"{k} {span(v)}" for k, v in sorted(rounds.items(), key=lambda kv: min(kv[1])))
     D["updatedAtUtc"] = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     head = re.sub(r"^// Path to the Postseason.*?\n(?=window\.CARGARAN_SNAPSHOT)",
                   "// Path to the Postseason — bundled data, refreshed automatically from ESPN's public data by update_data.py\n"
