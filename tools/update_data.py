@@ -276,7 +276,7 @@ def main(path):
     head = re.sub(r"^// Path to the Postseason.*?\n(?=window\.CARGARAN_SNAPSHOT)",
                   "// Path to the Postseason — bundled data, refreshed automatically from ESPN's public data by update_data.py\n"
                   "// (records, CFP/AP/Coaches rankings, CFP seeds, title games, bowls and playoff games, lines, final scores).\n"
-                  "// Cargaran Ratings change only when the rating engine is re-run; they never use Vegas lines.\n", head, flags=re.S)
+                  "// Cargaran Ratings are rerun by ratings.py on every completed game; they never use polls or Vegas lines.\n", head, flags=re.S)
     new = head + json.dumps(D, ensure_ascii=False, indent=1) + tail
     if new != open(path, encoding="utf-8").read():
         open(path, "w", encoding="utf-8", newline="\n").write(new); print("data.js updated", D["asOf"])
