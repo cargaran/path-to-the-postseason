@@ -23,6 +23,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Install numpy (rating fit)
+        run: pip install numpy
+      - name: Rerun Cargaran Ratings on every completed game
+        run: python tools/ratings.py data.js
       - name: Refresh data.js from ESPN
         run: python tools/update_data.py data.js
       - name: Lock picks before kickoff, grade finals
