@@ -1,16 +1,10 @@
-// Path to the Postseason — bundled data snapshot (Championship Week 2026).
-// Sources: artifact "path-to-the-postseason" snapshot data (listTeams/getOverview/getReference
-// seed picture, Nov 28, 2026): ESPN standings records, Nov 24 CFP rankings, researched title
-// games / bowl tie-in ladders / projected field; per-team path text computed by the artifact's
-// own path rules. Cargaran Rating per team merged from
-// ~/workspace/college-football-app/house-ratings-poc/ratings-2026-poc.json (rank + rating only).
-// NOTE: that ratings file is the pre-composite POC — the Dec 2 refresh swaps this data.js with
-// the full composite Cargaran Rating. Only the Cargaran Rating is ever displayed; no component
-// metrics (AdjO/AdjD/FPI/SP+) are stored or shown anywhere in this package.
+// Path to the Postseason — bundled data, refreshed automatically from ESPN's public data by update_data.py
+// (records, CFP/AP/Coaches rankings, CFP seeds, title games, bowls and playoff games, lines, final scores).
+// Cargaran Ratings change only when the rating engine is re-run; they never use Vegas lines.
 window.CARGARAN_SNAPSHOT = {
- "asOf": "Saturday, November 28, 2026",
- "weekLabel": "Championship Week · Title games Dec 4-5",
- "rankingsLabel": "CFP rankings: committee release of Tuesday, Nov 24, 2026 (next: Tue, Dec 1, 7 p.m. ET; final: Selection Sunday, Dec 6)",
+ "asOf": "Thursday, December 17, 2026",
+ "weekLabel": "Postseason · bowls and the College Football Playoff",
+ "rankingsLabel": "CFP rankings: CFP Rankings Week 15",
  "conferenceOrder": [
   "SEC",
   "Big Ten",
@@ -32,31 +26,34 @@ window.CARGARAN_SNAPSHOT = {
    "abbr": "UTSA",
    "conference": "American",
    "division": null,
-   "wins": 10,
+   "wins": 11,
    "losses": 2,
    "confWins": 7,
    "confLosses": 1,
    "cfpRank": null,
    "titleStatus": "in",
    "bowlStatus": "eligible",
-   "playoffStatus": "bubble",
+   "playoffStatus": "out",
    "cargaranRank": 47,
    "cargaranRating": 2.55,
    "path": {
     "titleStatus": "in",
-    "titleHeadline": "In the American title game",
-    "titleDetail": "UTSA Roadrunners (10-2) vs. North Texas Mean Green — Sat, Dec 5 · 8:00 p.m. ET, Alamodome · San Antonio, TX, on ABC. Win it and UTSA is the American champion. UTSA clinched the host spot Friday by beating Tulsa. The last spot was a seven-team Saturday scramble — North Texas got it when Florida Atlantic upset East Carolina and the Mean Green beat UAB.",
+    "titleHeadline": "American champion",
+    "titleDetail": "UTSA beat North Texas Mean Green 39-38 in the American Championship on Sat, Dec 5 at Alamodome · San Antonio, TX.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 10-2 — projected: Wasabi Fenway Bowl",
-    "bowlDetail": "UTSA cleared the 6-win standard with room to spare. This is the fallback if UTSA doesn't win the American title game. The projection follows the American's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": "Wasabi Fenway Bowl",
-    "bowlDate": "Sat, Dec 26",
-    "bowlLocation": "Boston, MA",
-    "playoffStatus": "bubble",
-    "playoffHeadline": "Alive — needs the title and the Group of 6 bid",
-    "playoffDetail": "The Group of 6 sends its highest-ranked champion to the playoff, and that bid currently projects to Boise State. UTSA's path: win the American title game and have Boise State lose the Pac-12 title game to San Diego State, then have the committee rank them as the top Group of 6 champion in the final rankings on Dec 6.",
+    "bowlHeadline": "Lockheed Martin Armed Forces Bowl vs. Air Force Falcons",
+    "bowlDetail": "Wed, Dec 23 · 5:30 p.m. ET, Amon G. Carter Stadium · Fort Worth, TX, on ESPN. Line: AF -9.5, over/under 54.5 (Draft Kings).",
+    "bowlName": "Lockheed Martin Armed Forces Bowl",
+    "bowlDate": "Wed, Dec 23",
+    "bowlLocation": "Fort Worth, TX",
+    "playoffStatus": "out",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "249",
@@ -65,31 +62,34 @@ window.CARGARAN_SNAPSHOT = {
    "abbr": "UNT",
    "conference": "American",
    "division": null,
-   "wins": 8,
-   "losses": 4,
+   "wins": 9,
+   "losses": 5,
    "confWins": 6,
    "confLosses": 2,
    "cfpRank": null,
-   "titleStatus": "in",
+   "titleStatus": "eliminated",
    "bowlStatus": "eligible",
-   "playoffStatus": "bubble",
+   "playoffStatus": "out",
    "cargaranRank": 46,
    "cargaranRating": 2.66,
    "path": {
-    "titleStatus": "in",
-    "titleHeadline": "In the American title game",
-    "titleDetail": "North Texas Mean Green (8-4) vs. UTSA Roadrunners — Sat, Dec 5 · 8:00 p.m. ET, Alamodome · San Antonio, TX, on ABC. Win it and North Texas is the American champion. UTSA clinched the host spot Friday by beating Tulsa. The last spot was a seven-team Saturday scramble — North Texas got it when Florida Atlantic upset East Carolina and the Mean Green beat UAB.",
+    "titleStatus": "eliminated",
+    "titleHeadline": "Lost the American title game",
+    "titleDetail": "North Texas lost to UTSA Roadrunners 38-39 in the American Championship on Sat, Dec 5 at Alamodome · San Antonio, TX.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 8-4 — projected: Radiance Technologies Independence Bowl",
-    "bowlDetail": "North Texas cleared the 6-win standard with room to spare. This is the fallback if North Texas doesn't win the American title game. The projection follows the American's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": "Radiance Technologies Independence Bowl",
-    "bowlDate": "Tue, Dec 22",
-    "bowlLocation": "Shreveport, LA",
-    "playoffStatus": "bubble",
-    "playoffHeadline": "Alive — needs the title and the Group of 6 bid",
-    "playoffDetail": "The Group of 6 sends its highest-ranked champion to the playoff, and that bid currently projects to Boise State. North Texas's path: win the American title game and have Boise State lose the Pac-12 title game to San Diego State, then have the committee rank them as the top Group of 6 champion in the final rankings on Dec 6.",
+    "bowlHeadline": "Frisco Football Classic vs. Buffalo Bulls",
+    "bowlDetail": "North Texas beat Buffalo Bulls 44-35.",
+    "bowlName": "Frisco Football Classic",
+    "bowlDate": "Tue, Dec 15",
+    "bowlLocation": "Frisco, TX",
+    "playoffStatus": "out",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "235",
@@ -110,19 +110,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": 2.7,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "Memphis collapsed on Friday against Temple, and North Texas's win over UAB on Saturday closed the door — the American title game is North Texas at UTSA.",
+    "titleHeadline": "Not in the American title game",
+    "titleDetail": "UTSA Roadrunners won the American title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 8-4 — projected: Lockheed Martin Armed Forces Bowl",
-    "bowlDetail": "Memphis cleared the 6-win standard with room to spare. The projection follows the American's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": "Lockheed Martin Armed Forces Bowl",
-    "bowlDate": "Wed, Dec 23",
-    "bowlLocation": "Fort Worth, TX",
+    "bowlHeadline": "SERVPRO First Responder Bowl vs. Louisiana Tech Bulldogs",
+    "bowlDetail": "Sat, Jan 2 · 3:30 p.m. ET, Gerald J. Ford Stadium · Dallas, TX, on ABC. Line: MEM -7.5, over/under 55.5 (Draft Kings).",
+    "bowlName": "SERVPRO First Responder Bowl",
+    "bowlDate": "Sat, Jan 2",
+    "bowlLocation": "Dallas, TX",
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Memphis isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "2226",
@@ -143,19 +146,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": 1.09,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The American championship game is set — North Texas Mean Green vs. UTSA Roadrunners, Sat, Dec 5 · 8:00 p.m. ET in San Antonio, TX. FAU finished 8-4 (5-3 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the American title game",
+    "titleDetail": "UTSA Roadrunners won the American title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 8-4 — projected: Freedom Mortgage Military Bowl",
-    "bowlDetail": "FAU cleared the 6-win standard with room to spare. The projection follows the American's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": "Freedom Mortgage Military Bowl",
-    "bowlDate": "Mon, Dec 28",
-    "bowlLocation": "Annapolis, MD",
+    "bowlHeadline": "CURE Auto Insurance Boca Raton Bowl vs. UConn Huskies",
+    "bowlDetail": "Fri, Dec 18 · 11:00 a.m. ET, Flagler Credit Union Stadium · Boca Raton, FL, on ESPN. Line: CONN -1.5, over/under 68.5 (Draft Kings).",
+    "bowlName": "CURE Auto Insurance Boca Raton Bowl",
+    "bowlDate": "Fri, Dec 18",
+    "bowlLocation": "Boca Raton, FL",
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "FAU isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "151",
@@ -176,19 +182,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -3.63,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "East Carolina's title hopes died in the final Saturday scramble: Florida Atlantic's upset of the Pirates, combined with North Texas beating UAB, sent North Texas to the American title game instead.",
+    "titleHeadline": "Not in the American title game",
+    "titleDetail": "UTSA Roadrunners won the American title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 7-5 — ESPN Events pool / at-large",
-    "bowlDetail": "East Carolina cleared the 6-win standard with room to spare. The projection follows the American's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": null,
-    "bowlDate": null,
-    "bowlLocation": null,
+    "bowlHeadline": "JLab Birmingham Bowl vs. South Carolina Gamecocks",
+    "bowlDetail": "Tue, Dec 29 · 2:00 p.m. ET, Protective Stadium · Birmingham, AL, on ESPN. Line: SC -14.5, over/under 45.5 (Draft Kings).",
+    "bowlName": "JLab Birmingham Bowl",
+    "bowlDate": "Tue, Dec 29",
+    "bowlLocation": "Birmingham, AL",
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "East Carolina isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "202",
@@ -197,7 +206,7 @@ window.CARGARAN_SNAPSHOT = {
    "abbr": "TLSA",
    "conference": "American",
    "division": null,
-   "wins": 7,
+   "wins": 8,
    "losses": 5,
    "confWins": 4,
    "confLosses": 4,
@@ -209,19 +218,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": 2.94,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The American championship game is set — North Texas Mean Green vs. UTSA Roadrunners, Sat, Dec 5 · 8:00 p.m. ET in San Antonio, TX. Tulsa finished 7-5 (4-4 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the American title game",
+    "titleDetail": "UTSA Roadrunners won the American title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 7-5 — ESPN Events pool / at-large",
-    "bowlDetail": "Tulsa cleared the 6-win standard with room to spare. The projection follows the American's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": null,
-    "bowlDate": null,
-    "bowlLocation": null,
+    "bowlHeadline": "IS4S Salute to Veterans Bowl vs. Kennesaw State Owls",
+    "bowlDetail": "Tulsa beat Kennesaw State Owls 29-23.",
+    "bowlName": "IS4S Salute to Veterans Bowl",
+    "bowlDate": "Tue, Dec 15",
+    "bowlLocation": "Montgomery, AL",
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Tulsa isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "58",
@@ -236,25 +248,28 @@ window.CARGARAN_SNAPSHOT = {
    "confLosses": 5,
    "cfpRank": null,
    "titleStatus": "eliminated",
-   "bowlStatus": "eligible",
+   "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 70,
    "cargaranRating": -0.5,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The American championship game is set — North Texas Mean Green vs. UTSA Roadrunners, Sat, Dec 5 · 8:00 p.m. ET in San Antonio, TX. South Florida finished 7-5 (3-5 in conference play), and with the regular season complete there's no path left this year.",
-    "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 7-5 — ESPN Events pool / at-large",
-    "bowlDetail": "South Florida cleared the 6-win standard with room to spare. The projection follows the American's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
+    "titleHeadline": "Not in the American title game",
+    "titleDetail": "UTSA Roadrunners won the American title.",
+    "bowlStatus": "out",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 7-5 — bowl-eligible but not selected.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "South Florida isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "349",
@@ -263,7 +278,7 @@ window.CARGARAN_SNAPSHOT = {
    "abbr": "ARMY",
    "conference": "American",
    "division": null,
-   "wins": 6,
+   "wins": 7,
    "losses": 5,
    "confWins": 5,
    "confLosses": 3,
@@ -275,19 +290,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": 0.55,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The American championship game is set — North Texas Mean Green vs. UTSA Roadrunners, Sat, Dec 5 · 8:00 p.m. ET in San Antonio, TX. Army finished 6-5 (5-3 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the American title game",
+    "titleDetail": "UTSA Roadrunners won the American title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 6-5 — ESPN Events pool / at-large",
-    "bowlDetail": "Army cleared the 6-win standard with room to spare. The projection follows the American's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": null,
-    "bowlDate": null,
-    "bowlLocation": null,
+    "bowlHeadline": "Freedom Mortgage Military Bowl vs. Virginia Tech Hokies",
+    "bowlDetail": "Mon, Dec 28 · 2:00 p.m. ET, Navy-Marine Corps Memorial Stadium · Annapolis, MD, on ESPN. Line: VT -2.5, over/under 49.5 (Draft Kings).",
+    "bowlName": "Freedom Mortgage Military Bowl",
+    "bowlDate": "Mon, Dec 28",
+    "bowlLocation": "Annapolis, MD",
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Army isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "5",
@@ -302,25 +320,28 @@ window.CARGARAN_SNAPSHOT = {
    "confLosses": 4,
    "cfpRank": null,
    "titleStatus": "eliminated",
-   "bowlStatus": "eligible",
+   "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 98,
    "cargaranRating": -3.24,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The American championship game is set — North Texas Mean Green vs. UTSA Roadrunners, Sat, Dec 5 · 8:00 p.m. ET in San Antonio, TX. UAB finished 6-6 (4-4 in conference play), and with the regular season complete there's no path left this year.",
-    "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 6-6 — ESPN Events pool / at-large",
-    "bowlDetail": "UAB cleared the 6-win standard with room to spare. The projection follows the American's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
+    "titleHeadline": "Not in the American title game",
+    "titleDetail": "UTSA Roadrunners won the American title.",
+    "bowlStatus": "out",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 6-6 — bowl-eligible but not selected.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "UAB isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "2655",
@@ -341,19 +362,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -4.62,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The American championship game is set — North Texas Mean Green vs. UTSA Roadrunners, Sat, Dec 5 · 8:00 p.m. ET in San Antonio, TX. Tulane finished 6-6 (4-4 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the American title game",
+    "titleDetail": "UTSA Roadrunners won the American title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 6-6 — ESPN Events pool / at-large",
-    "bowlDetail": "Tulane cleared the 6-win standard with room to spare. The projection follows the American's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": null,
-    "bowlDate": null,
-    "bowlLocation": null,
+    "bowlHeadline": "Isleta New Mexico Bowl vs. Wyoming Cowboys",
+    "bowlDetail": "Thu, Dec 24 · 2:30 p.m. ET, University Stadium (NM) · Albuquerque, NM, on ESPN. Line: WYO -2.5, over/under 45.5 (Draft Kings).",
+    "bowlName": "Isleta New Mexico Bowl",
+    "bowlDate": "Thu, Dec 24",
+    "bowlLocation": "Albuquerque, NM",
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Tulane isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "2426",
@@ -363,30 +387,33 @@ window.CARGARAN_SNAPSHOT = {
    "conference": "American",
    "division": null,
    "wins": 5,
-   "losses": 6,
+   "losses": 7,
    "confWins": 4,
    "confLosses": 4,
    "cfpRank": null,
    "titleStatus": "eliminated",
-   "bowlStatus": "bubble",
+   "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 77,
    "cargaranRating": -1.35,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The American championship game is set — North Texas Mean Green vs. UTSA Roadrunners, Sat, Dec 5 · 8:00 p.m. ET in San Antonio, TX. Navy finished 5-6 (4-4 in conference play), and with the regular season complete there's no path left this year.",
-    "bowlStatus": "bubble",
-    "bowlHeadline": "On the bubble at 5-6 — needs the backfill",
-    "bowlDetail": "Five wins is one short of the standard, so Navy needs help: if the 36 bowls can't all fill with 6-win teams, 5-7 teams get the call. New for 2026, those backfill picks are no longer made in APR order — bowls and conferences choose among qualifying 5-7 alternates, so there's no published line to watch. It resolves on Selection Sunday, Dec 6.",
+    "titleHeadline": "Not in the American title game",
+    "titleDetail": "UTSA Roadrunners won the American title.",
+    "bowlStatus": "out",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 5-7.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Navy isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "218",
@@ -407,19 +434,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -6.62,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The American championship game is set — North Texas Mean Green vs. UTSA Roadrunners, Sat, Dec 5 · 8:00 p.m. ET in San Antonio, TX. Temple finished 3-9 (2-6 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the American title game",
+    "titleDetail": "UTSA Roadrunners won the American title.",
     "bowlStatus": "out",
-    "bowlHeadline": "Out at 3-9",
-    "bowlDetail": "Temple finished 3-9, short of the 6-win eligibility standard, with the regular season complete. The postseason is out of reach this year.",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 3-9.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Temple isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "242",
@@ -440,19 +470,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -7.13,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The American championship game is set — North Texas Mean Green vs. UTSA Roadrunners, Sat, Dec 5 · 8:00 p.m. ET in San Antonio, TX. Rice finished 2-10 (1-7 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the American title game",
+    "titleDetail": "UTSA Roadrunners won the American title.",
     "bowlStatus": "out",
-    "bowlHeadline": "Out at 2-10",
-    "bowlDetail": "Rice finished 2-10, short of the 6-win eligibility standard, with the regular season complete. The postseason is out of reach this year.",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 2-10.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Rice isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "2429",
@@ -473,19 +506,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -10.5,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The American championship game is set — North Texas Mean Green vs. UTSA Roadrunners, Sat, Dec 5 · 8:00 p.m. ET in San Antonio, TX. Charlotte finished 1-11 (1-7 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the American title game",
+    "titleDetail": "UTSA Roadrunners won the American title.",
     "bowlStatus": "out",
-    "bowlHeadline": "Out at 1-11",
-    "bowlDetail": "Charlotte finished 1-11, short of the 6-win eligibility standard, with the regular season complete. The postseason is out of reach this year.",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 1-11.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Charlotte isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "2390",
@@ -495,30 +531,33 @@ window.CARGARAN_SNAPSHOT = {
    "conference": "ACC",
    "division": null,
    "wins": 11,
-   "losses": 1,
+   "losses": 2,
    "confWins": 9,
    "confLosses": 0,
    "cfpRank": 7,
-   "titleStatus": "in",
+   "titleStatus": "eliminated",
    "bowlStatus": "playoff",
    "playoffStatus": "in",
    "cargaranRank": 3,
    "cargaranRating": 11.85,
    "path": {
-    "titleStatus": "in",
-    "titleHeadline": "In the ACC title game",
-    "titleDetail": "Miami Hurricanes (11-1) vs. Wake Forest Demon Deacons — Sat, Dec 5 · 12:00 p.m. ET, Bank of America Stadium · Charlotte, NC, on ABC. Win it and Miami is the ACC champion. Clinched a week early. A rematch of Miami's 33-20 win at Wake Forest on Sep 18.",
+    "titleStatus": "eliminated",
+    "titleHeadline": "Lost the ACC title game",
+    "titleDetail": "Miami lost to Wake Forest Demon Deacons 31-34 in the ACC Championship on Sat, Dec 5 at Bank of America Stadium · Charlotte, NC.",
     "bowlStatus": "playoff",
-    "bowlHeadline": "Playoff-bound — off the bowl board",
-    "bowlDetail": "Teams in the CFP field don't take a regular bowl slot. Miami's postseason runs through the playoff: first round Dec 18-19 on campus, then the New Year's Six quarterfinals (Fiesta Dec 30; Cotton, Rose, Peach Jan 1).",
-    "bowlName": null,
-    "bowlDate": null,
-    "bowlLocation": null,
+    "bowlHeadline": "In the College Football Playoff",
+    "bowlDetail": "Next: First Round vs. No. 10 Texas Tech Red Raiders — Sat, Dec 19 · 7:30 p.m. ET, Hard Rock Stadium · Miami Gardens, FL, on TNT. Line: MIA -8.5, over/under 62.5 (Draft Kings).",
+    "bowlName": "CFP First Round",
+    "bowlDate": "Sat, Dec 19",
+    "bowlLocation": "Miami Gardens, FL",
     "playoffStatus": "in",
-    "playoffHeadline": "In the projected field — No. 7 seed",
-    "playoffDetail": "Hosts No. 10 BYU · Dec 18-19. The projection is built on the Nov 24 committee rankings; the Dec 1 release and the Dec 4-5 title games set the final bracket on Selection Sunday, Dec 6.",
+    "playoffHeadline": "No. 7 seed in the College Football Playoff",
+    "playoffDetail": "Next: First Round vs. No. 10 Texas Tech Red Raiders — Sat, Dec 19 · 7:30 p.m. ET, Hard Rock Stadium · Miami Gardens, FL, on TNT. Line: MIA -8.5, over/under 62.5 (Draft Kings).",
     "playoffSeed": 7
-   }
+   },
+   "apRank": 6,
+   "coachesRank": 6,
+   "playoffSeed": 7
   },
   {
    "id": "154",
@@ -527,11 +566,11 @@ window.CARGARAN_SNAPSHOT = {
    "abbr": "WAKE",
    "conference": "ACC",
    "division": null,
-   "wins": 11,
+   "wins": 12,
    "losses": 1,
    "confWins": 8,
    "confLosses": 1,
-   "cfpRank": 8,
+   "cfpRank": 4,
    "titleStatus": "in",
    "bowlStatus": "playoff",
    "playoffStatus": "in",
@@ -539,19 +578,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": 11.37,
    "path": {
     "titleStatus": "in",
-    "titleHeadline": "In the ACC title game",
-    "titleDetail": "Wake Forest Demon Deacons (11-1) vs. Miami Hurricanes — Sat, Dec 5 · 12:00 p.m. ET, Bank of America Stadium · Charlotte, NC, on ABC. Win it and Wake Forest is the ACC champion. Clinched a week early. A rematch of Miami's 33-20 win at Wake Forest on Sep 18.",
+    "titleHeadline": "ACC champion",
+    "titleDetail": "Wake Forest beat Miami Hurricanes 34-31 in the ACC Championship on Sat, Dec 5 at Bank of America Stadium · Charlotte, NC.",
     "bowlStatus": "playoff",
-    "bowlHeadline": "Playoff-bound — off the bowl board",
-    "bowlDetail": "Teams in the CFP field don't take a regular bowl slot. Wake Forest's postseason runs through the playoff: first round Dec 18-19 on campus, then the New Year's Six quarterfinals (Fiesta Dec 30; Cotton, Rose, Peach Jan 1).",
-    "bowlName": null,
-    "bowlDate": null,
-    "bowlLocation": null,
+    "bowlHeadline": "In the College Football Playoff",
+    "bowlDetail": "Next: Quarterfinal at the Rose Bowl vs. the first-round winner — Fri, Jan 1 · 8:00 p.m. ET, Rose Bowl · Pasadena, CA, on ESPN.",
+    "bowlName": "CFP Quarterfinal at the Rose Bowl",
+    "bowlDate": "Fri, Jan 1",
+    "bowlLocation": "Pasadena, CA",
     "playoffStatus": "in",
-    "playoffHeadline": "In the projected field — No. 8 seed",
-    "playoffDetail": "Hosts No. 9 UCLA · Dec 18-19. The projection is built on the Nov 24 committee rankings; the Dec 1 release and the Dec 4-5 title games set the final bracket on Selection Sunday, Dec 6.",
-    "playoffSeed": 8
-   }
+    "playoffHeadline": "No. 4 seed in the College Football Playoff · first-round bye",
+    "playoffDetail": "Next: Quarterfinal at the Rose Bowl vs. the first-round winner — Fri, Jan 1 · 8:00 p.m. ET, Rose Bowl · Pasadena, CA, on ESPN.",
+    "playoffSeed": 4
+   },
+   "apRank": 4,
+   "coachesRank": 4,
+   "playoffSeed": 4
   },
   {
    "id": "97",
@@ -564,7 +606,7 @@ window.CARGARAN_SNAPSHOT = {
    "losses": 4,
    "confWins": 7,
    "confLosses": 2,
-   "cfpRank": 19,
+   "cfpRank": null,
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
@@ -572,19 +614,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": 7.48,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The ACC championship game is set — Miami Hurricanes vs. Wake Forest Demon Deacons, Sat, Dec 5 · 12:00 p.m. ET in Charlotte, NC. Louisville finished 8-4 (7-2 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the ACC title game",
+    "titleDetail": "Wake Forest Demon Deacons won the ACC title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 8-4 — projected: Duke's Mayo Bowl",
-    "bowlDetail": "Louisville cleared the 6-win standard with room to spare. The projection follows the ACC's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": "Duke's Mayo Bowl",
-    "bowlDate": "Sat, Dec 26",
-    "bowlLocation": "Charlotte, NC",
+    "bowlHeadline": "TaxSlayer Gator Bowl vs. Auburn Tigers",
+    "bowlDetail": "Wed, Dec 30 · 11:30 a.m. ET, EverBank Stadium · Jacksonville, FL, on ESPN. Line: AUB -7, over/under 49.5 (Draft Kings).",
+    "bowlName": "TaxSlayer Gator Bowl",
+    "bowlDate": "Wed, Dec 30",
+    "bowlLocation": "Jacksonville, FL",
     "playoffStatus": "out",
-    "playoffHeadline": "Out — No. 19 isn't close enough",
-    "playoffDetail": "Louisville is No. 19 in the Nov 24 rankings with the regular season over and no title game to play. There's no realistic jump into the 12-team field left — the at-large line projects to close well above them.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "228",
@@ -605,19 +650,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": 1.53,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The ACC championship game is set — Miami Hurricanes vs. Wake Forest Demon Deacons, Sat, Dec 5 · 12:00 p.m. ET in Charlotte, NC. Clemson finished 8-4 (5-3 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the ACC title game",
+    "titleDetail": "Wake Forest Demon Deacons won the ACC title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 8-4 — projected: Trust & Will Holiday Bowl",
-    "bowlDetail": "Clemson cleared the 6-win standard with room to spare. The projection follows the ACC's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": "Trust & Will Holiday Bowl",
-    "bowlDate": "Mon, Dec 28",
-    "bowlLocation": "San Diego, CA",
+    "bowlHeadline": "Pop-Tarts Bowl vs. Oklahoma State Cowboys",
+    "bowlDetail": "Tue, Dec 29 · 5:30 p.m. ET, Camping World Stadium · Orlando, FL, on ESPN. Line: CLEM -2.5, over/under 51.5 (Draft Kings).",
+    "bowlName": "Pop-Tarts Bowl",
+    "bowlDate": "Tue, Dec 29",
+    "bowlLocation": "Orlando, FL",
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Clemson isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "24",
@@ -638,19 +686,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -1.96,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The ACC championship game is set — Miami Hurricanes vs. Wake Forest Demon Deacons, Sat, Dec 5 · 12:00 p.m. ET in Charlotte, NC. Stanford finished 7-5 (5-4 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the ACC title game",
+    "titleDetail": "Wake Forest Demon Deacons won the ACC title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 7-5 — projected: Pop-Tarts Bowl",
-    "bowlDetail": "Stanford cleared the 6-win standard with room to spare. The projection follows the ACC's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": "Pop-Tarts Bowl",
-    "bowlDate": "Tue, Dec 29",
-    "bowlLocation": "Orlando, FL",
+    "bowlHeadline": "San Diego County Credit Union Poinsettia Bowl vs. Oregon State Beavers",
+    "bowlDetail": "Wed, Dec 23 · 7:30 p.m. ET, Snapdragon Stadium · San Diego, CA, on CW. Line: ORST -2.5, over/under 66.5 (Draft Kings).",
+    "bowlName": "San Diego County Credit Union Poinsettia Bowl",
+    "bowlDate": "Wed, Dec 23",
+    "bowlLocation": "San Diego, CA",
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Stanford isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "2567",
@@ -671,19 +722,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": 1.95,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The ACC championship game is set — Miami Hurricanes vs. Wake Forest Demon Deacons, Sat, Dec 5 · 12:00 p.m. ET in Charlotte, NC. SMU finished 7-5 (5-4 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the ACC title game",
+    "titleDetail": "Wake Forest Demon Deacons won the ACC title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 7-5 — projected: Bad Boy Mowers Pinstripe Bowl",
-    "bowlDetail": "SMU cleared the 6-win standard with room to spare. The projection follows the ACC's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": "Bad Boy Mowers Pinstripe Bowl",
-    "bowlDate": "Sat, Dec 26",
-    "bowlLocation": "Bronx, NY",
+    "bowlHeadline": "Old El Paso Sun Bowl vs. UCLA Bruins",
+    "bowlDetail": "Thu, Dec 31 · 2:00 p.m. ET, Sun Bowl · El Paso, TX, on CBS. Line: UCLA -4.5, over/under 49.5 (Draft Kings).",
+    "bowlName": "Old El Paso Sun Bowl",
+    "bowlDate": "Thu, Dec 31",
+    "bowlLocation": "El Paso, TX",
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "SMU isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "258",
@@ -704,19 +758,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": 2.02,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The ACC championship game is set — Miami Hurricanes vs. Wake Forest Demon Deacons, Sat, Dec 5 · 12:00 p.m. ET in Charlotte, NC. Virginia finished 7-5 (5-4 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the ACC title game",
+    "titleDetail": "Wake Forest Demon Deacons won the ACC title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 7-5 — projected: TaxSlayer Gator Bowl",
-    "bowlDetail": "Virginia cleared the 6-win standard with room to spare. The projection follows the ACC's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": "TaxSlayer Gator Bowl",
-    "bowlDate": "Wed, Dec 30",
-    "bowlLocation": "Jacksonville, FL",
+    "bowlHeadline": "Bad Boy Mowers Pinstripe Bowl vs. Northwestern Wildcats",
+    "bowlDetail": "Sat, Dec 26 · 12:00 p.m. ET, Yankee Stadium · Bronx, NY, on ABC. Line: NU -1.5, over/under 42.5 (Draft Kings).",
+    "bowlName": "Bad Boy Mowers Pinstripe Bowl",
+    "bowlDate": "Sat, Dec 26",
+    "bowlLocation": "Bronx, NY",
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Virginia isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "150",
@@ -737,19 +794,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": 4.36,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The ACC championship game is set — Miami Hurricanes vs. Wake Forest Demon Deacons, Sat, Dec 5 · 12:00 p.m. ET in Charlotte, NC. Duke finished 7-5 (4-5 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the ACC title game",
+    "titleDetail": "Wake Forest Demon Deacons won the ACC title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 7-5 — projected: Tony the Tiger Sun Bowl",
-    "bowlDetail": "Duke cleared the 6-win standard with room to spare. The projection follows the ACC's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": "Tony the Tiger Sun Bowl",
-    "bowlDate": "Thu, Dec 31",
-    "bowlLocation": "El Paso, TX",
+    "bowlHeadline": "The Onion Holiday Bowl vs. Arizona Wildcats",
+    "bowlDetail": "Mon, Dec 28 · 5:00 p.m. ET, Snapdragon Stadium · San Diego, CA, on CW. Line: ARIZ -5.5, over/under 51.5 (Draft Kings).",
+    "bowlName": "The Onion Holiday Bowl",
+    "bowlDate": "Mon, Dec 28",
+    "bowlLocation": "San Diego, CA",
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Duke isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "153",
@@ -770,19 +830,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": 3.53,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The ACC championship game is set — Miami Hurricanes vs. Wake Forest Demon Deacons, Sat, Dec 5 · 12:00 p.m. ET in Charlotte, NC. North Carolina finished 6-6 (3-5 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the ACC title game",
+    "titleDetail": "Wake Forest Demon Deacons won the ACC title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 6-6 — projected: Wasabi Fenway Bowl",
-    "bowlDetail": "North Carolina cleared the 6-win standard with room to spare. The projection follows the ACC's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": "Wasabi Fenway Bowl",
+    "bowlHeadline": "Duke's Mayo Bowl vs. Illinois Fighting Illini",
+    "bowlDetail": "Sat, Dec 26 · 3:30 p.m. ET, Bank of America Stadium · Charlotte, NC, on ABC. Line: UNC -6.5, over/under 47.5 (Draft Kings).",
+    "bowlName": "Duke's Mayo Bowl",
     "bowlDate": "Sat, Dec 26",
-    "bowlLocation": "Boston, MA",
+    "bowlLocation": "Charlotte, NC",
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "North Carolina isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "221",
@@ -803,19 +866,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -1.02,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The ACC championship game is set — Miami Hurricanes vs. Wake Forest Demon Deacons, Sat, Dec 5 · 12:00 p.m. ET in Charlotte, NC. Pitt finished 6-6 (3-6 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the ACC title game",
+    "titleDetail": "Wake Forest Demon Deacons won the ACC title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 6-6 — projected: Freedom Mortgage Military Bowl",
-    "bowlDetail": "Pitt cleared the 6-win standard with room to spare. The projection follows the ACC's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": "Freedom Mortgage Military Bowl",
-    "bowlDate": "Mon, Dec 28",
-    "bowlLocation": "Annapolis, MD",
+    "bowlHeadline": "Wasabi Fenway Bowl vs. James Madison Dukes",
+    "bowlDetail": "Sat, Dec 26 · 2:00 p.m. ET, Fenway Park · Boston, MA, on ESPN. Line: JMU -4.5, over/under 51.5 (Draft Kings).",
+    "bowlName": "Wasabi Fenway Bowl",
+    "bowlDate": "Sat, Dec 26",
+    "bowlLocation": "Boston, MA",
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Pitt isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "259",
@@ -836,19 +902,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -1.81,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The ACC championship game is set — Miami Hurricanes vs. Wake Forest Demon Deacons, Sat, Dec 5 · 12:00 p.m. ET in Charlotte, NC. Virginia Tech finished 6-6 (3-6 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the ACC title game",
+    "titleDetail": "Wake Forest Demon Deacons won the ACC title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 6-6 — ESPN Events pool / at-large",
-    "bowlDetail": "Virginia Tech cleared the 6-win standard with room to spare. The projection follows the ACC's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": null,
-    "bowlDate": null,
-    "bowlLocation": null,
+    "bowlHeadline": "Freedom Mortgage Military Bowl vs. Army Black Knights",
+    "bowlDetail": "Mon, Dec 28 · 2:00 p.m. ET, Navy-Marine Corps Memorial Stadium · Annapolis, MD, on ESPN. Line: VT -2.5, over/under 49.5 (Draft Kings).",
+    "bowlName": "Freedom Mortgage Military Bowl",
+    "bowlDate": "Mon, Dec 28",
+    "bowlLocation": "Annapolis, MD",
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Virginia Tech isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "52",
@@ -863,25 +932,28 @@ window.CARGARAN_SNAPSHOT = {
    "confLosses": 5,
    "cfpRank": null,
    "titleStatus": "eliminated",
-   "bowlStatus": "bubble",
+   "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 75,
    "cargaranRating": -0.93,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The ACC championship game is set — Miami Hurricanes vs. Wake Forest Demon Deacons, Sat, Dec 5 · 12:00 p.m. ET in Charlotte, NC. Florida St finished 5-7 (3-5 in conference play), and with the regular season complete there's no path left this year.",
-    "bowlStatus": "bubble",
-    "bowlHeadline": "On the bubble at 5-7 — needs the backfill",
-    "bowlDetail": "Five wins is one short of the standard, so Florida St needs help: if the 36 bowls can't all fill with 6-win teams, 5-7 teams get the call. New for 2026, those backfill picks are no longer made in APR order — bowls and conferences choose among qualifying 5-7 alternates, so there's no published line to watch. It resolves on Selection Sunday, Dec 6.",
+    "titleHeadline": "Not in the ACC title game",
+    "titleDetail": "Wake Forest Demon Deacons won the ACC title.",
+    "bowlStatus": "out",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 5-7.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Florida St isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "103",
@@ -896,25 +968,28 @@ window.CARGARAN_SNAPSHOT = {
    "confLosses": 5,
    "cfpRank": null,
    "titleStatus": "eliminated",
-   "bowlStatus": "bubble",
+   "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 106,
    "cargaranRating": -4.28,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The ACC championship game is set — Miami Hurricanes vs. Wake Forest Demon Deacons, Sat, Dec 5 · 12:00 p.m. ET in Charlotte, NC. Boston College finished 5-7 (3-5 in conference play), and with the regular season complete there's no path left this year.",
-    "bowlStatus": "bubble",
-    "bowlHeadline": "On the bubble at 5-7 — needs the backfill",
-    "bowlDetail": "Five wins is one short of the standard, so Boston College needs help: if the 36 bowls can't all fill with 6-win teams, 5-7 teams get the call. New for 2026, those backfill picks are no longer made in APR order — bowls and conferences choose among qualifying 5-7 alternates, so there's no published line to watch. It resolves on Selection Sunday, Dec 6.",
+    "titleHeadline": "Not in the ACC title game",
+    "titleDetail": "Wake Forest Demon Deacons won the ACC title.",
+    "bowlStatus": "out",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 5-7.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Boston College isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "183",
@@ -929,25 +1004,28 @@ window.CARGARAN_SNAPSHOT = {
    "confLosses": 6,
    "cfpRank": null,
    "titleStatus": "eliminated",
-   "bowlStatus": "bubble",
+   "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 89,
    "cargaranRating": -2.31,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The ACC championship game is set — Miami Hurricanes vs. Wake Forest Demon Deacons, Sat, Dec 5 · 12:00 p.m. ET in Charlotte, NC. Syracuse finished 5-7 (3-6 in conference play), and with the regular season complete there's no path left this year.",
-    "bowlStatus": "bubble",
-    "bowlHeadline": "On the bubble at 5-7 — needs the backfill",
-    "bowlDetail": "Five wins is one short of the standard, so Syracuse needs help: if the 36 bowls can't all fill with 6-win teams, 5-7 teams get the call. New for 2026, those backfill picks are no longer made in APR order — bowls and conferences choose among qualifying 5-7 alternates, so there's no published line to watch. It resolves on Selection Sunday, Dec 6.",
+    "titleHeadline": "Not in the ACC title game",
+    "titleDetail": "Wake Forest Demon Deacons won the ACC title.",
+    "bowlStatus": "out",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 5-7.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Syracuse isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "152",
@@ -962,25 +1040,28 @@ window.CARGARAN_SNAPSHOT = {
    "confLosses": 6,
    "cfpRank": null,
    "titleStatus": "eliminated",
-   "bowlStatus": "bubble",
+   "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 90,
    "cargaranRating": -2.59,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The ACC championship game is set — Miami Hurricanes vs. Wake Forest Demon Deacons, Sat, Dec 5 · 12:00 p.m. ET in Charlotte, NC. NC State finished 5-7 (3-6 in conference play), and with the regular season complete there's no path left this year.",
-    "bowlStatus": "bubble",
-    "bowlHeadline": "On the bubble at 5-7 — needs the backfill",
-    "bowlDetail": "Five wins is one short of the standard, so NC State needs help: if the 36 bowls can't all fill with 6-win teams, 5-7 teams get the call. New for 2026, those backfill picks are no longer made in APR order — bowls and conferences choose among qualifying 5-7 alternates, so there's no published line to watch. It resolves on Selection Sunday, Dec 6.",
+    "titleHeadline": "Not in the ACC title game",
+    "titleDetail": "Wake Forest Demon Deacons won the ACC title.",
+    "bowlStatus": "out",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 5-7.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "NC State isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "25",
@@ -1001,19 +1082,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -6.84,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The ACC championship game is set — Miami Hurricanes vs. Wake Forest Demon Deacons, Sat, Dec 5 · 12:00 p.m. ET in Charlotte, NC. California finished 4-8 (3-6 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the ACC title game",
+    "titleDetail": "Wake Forest Demon Deacons won the ACC title.",
     "bowlStatus": "out",
-    "bowlHeadline": "Out at 4-8",
-    "bowlDetail": "California finished 4-8, short of the 6-win eligibility standard, with the regular season complete. The postseason is out of reach this year.",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 4-8.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "California isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "59",
@@ -1034,19 +1118,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -5.51,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The ACC championship game is set — Miami Hurricanes vs. Wake Forest Demon Deacons, Sat, Dec 5 · 12:00 p.m. ET in Charlotte, NC. Georgia Tech finished 3-9 (2-6 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the ACC title game",
+    "titleDetail": "Wake Forest Demon Deacons won the ACC title.",
     "bowlStatus": "out",
-    "bowlHeadline": "Out at 3-9",
-    "bowlDetail": "Georgia Tech finished 3-9, short of the 6-win eligibility standard, with the regular season complete. The postseason is out of reach this year.",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 3-9.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Georgia Tech isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "254",
@@ -1055,7 +1142,7 @@ window.CARGARAN_SNAPSHOT = {
    "abbr": "UTAH",
    "conference": "Big 12",
    "division": null,
-   "wins": 12,
+   "wins": 13,
    "losses": 0,
    "confWins": 9,
    "confLosses": 0,
@@ -1067,19 +1154,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": 11.74,
    "path": {
     "titleStatus": "in",
-    "titleHeadline": "In the Big 12 title game",
-    "titleDetail": "Utah Utes (12-0) vs. Texas Tech Red Raiders — Fri, Dec 4 · 8:00 p.m. ET, AT&T Stadium · Arlington, TX, on ABC. Win it and Utah is the Big 12 champion. First meeting between them this season, with one combined loss — the first title game like that since 1998. Utah finished 12-0; Texas Tech's Thanksgiving-night win over TCU locked its spot and eliminated BYU. The Big 12's 25th and final championship game.",
+    "titleHeadline": "Big 12 champion",
+    "titleDetail": "Utah beat Texas Tech Red Raiders 34-33 in the Edward Jones Big 12 Championship on Fri, Dec 4 at AT&T Stadium · Arlington, TX.",
     "bowlStatus": "playoff",
-    "bowlHeadline": "Playoff-bound — off the bowl board",
-    "bowlDetail": "Teams in the CFP field don't take a regular bowl slot. Utah's postseason runs through the playoff: first round Dec 18-19 on campus, then the New Year's Six quarterfinals (Fiesta Dec 30; Cotton, Rose, Peach Jan 1).",
-    "bowlName": null,
-    "bowlDate": null,
-    "bowlLocation": null,
+    "bowlHeadline": "In the College Football Playoff",
+    "bowlDetail": "Next: Quarterfinal at the Vrbo Fiesta Bowl vs. the first-round winner — Wed, Dec 30 · 7:30 p.m. ET, State Farm Stadium · Glendale, AZ, on TNT.",
+    "bowlName": "CFP Quarterfinal at the Vrbo Fiesta Bowl",
+    "bowlDate": "Wed, Dec 30",
+    "bowlLocation": "Glendale, AZ",
     "playoffStatus": "in",
-    "playoffHeadline": "In the projected field — No. 2 seed",
-    "playoffDetail": "First-round bye. The projection is built on the Nov 24 committee rankings; the Dec 1 release and the Dec 4-5 title games set the final bracket on Selection Sunday, Dec 6.",
+    "playoffHeadline": "No. 2 seed in the College Football Playoff · first-round bye",
+    "playoffDetail": "Next: Quarterfinal at the Vrbo Fiesta Bowl vs. the first-round winner — Wed, Dec 30 · 7:30 p.m. ET, State Farm Stadium · Glendale, AZ, on TNT.",
     "playoffSeed": 2
-   }
+   },
+   "apRank": 2,
+   "coachesRank": 2,
+   "playoffSeed": 2
   },
   {
    "id": "2641",
@@ -1089,30 +1179,33 @@ window.CARGARAN_SNAPSHOT = {
    "conference": "Big 12",
    "division": null,
    "wins": 11,
-   "losses": 1,
+   "losses": 2,
    "confWins": 8,
    "confLosses": 1,
-   "cfpRank": 11,
-   "titleStatus": "in",
+   "cfpRank": 10,
+   "titleStatus": "eliminated",
    "bowlStatus": "playoff",
    "playoffStatus": "in",
    "cargaranRank": 10,
    "cargaranRating": 9.21,
    "path": {
-    "titleStatus": "in",
-    "titleHeadline": "In the Big 12 title game",
-    "titleDetail": "Texas Tech Red Raiders (11-1) vs. Utah Utes — Fri, Dec 4 · 8:00 p.m. ET, AT&T Stadium · Arlington, TX, on ABC. Win it and Texas Tech is the Big 12 champion. First meeting between them this season, with one combined loss — the first title game like that since 1998. Utah finished 12-0; Texas Tech's Thanksgiving-night win over TCU locked its spot and eliminated BYU. The Big 12's 25th and final championship game.",
+    "titleStatus": "eliminated",
+    "titleHeadline": "Lost the Big 12 title game",
+    "titleDetail": "Texas Tech lost to Utah Utes 33-34 in the Edward Jones Big 12 Championship on Fri, Dec 4 at AT&T Stadium · Arlington, TX.",
     "bowlStatus": "playoff",
-    "bowlHeadline": "Playoff-bound — off the bowl board",
-    "bowlDetail": "Teams in the CFP field don't take a regular bowl slot. Texas Tech's postseason runs through the playoff: first round Dec 18-19 on campus, then the New Year's Six quarterfinals (Fiesta Dec 30; Cotton, Rose, Peach Jan 1).",
-    "bowlName": null,
-    "bowlDate": null,
-    "bowlLocation": null,
+    "bowlHeadline": "In the College Football Playoff",
+    "bowlDetail": "Next: First Round vs. No. 7 Miami Hurricanes — Sat, Dec 19 · 7:30 p.m. ET, Hard Rock Stadium · Miami Gardens, FL, on TNT. Line: MIA -8.5, over/under 62.5 (Draft Kings).",
+    "bowlName": "CFP First Round",
+    "bowlDate": "Sat, Dec 19",
+    "bowlLocation": "Miami Gardens, FL",
     "playoffStatus": "in",
-    "playoffHeadline": "In the projected field — No. 11 seed",
-    "playoffDetail": "At No. 6 Alabama · Dec 18-19. The projection is built on the Nov 24 committee rankings; the Dec 1 release and the Dec 4-5 title games set the final bracket on Selection Sunday, Dec 6.",
-    "playoffSeed": 11
-   }
+    "playoffHeadline": "No. 10 seed in the College Football Playoff",
+    "playoffDetail": "Next: First Round vs. No. 7 Miami Hurricanes — Sat, Dec 19 · 7:30 p.m. ET, Hard Rock Stadium · Miami Gardens, FL, on TNT. Line: MIA -8.5, over/under 62.5 (Draft Kings).",
+    "playoffSeed": 10
+   },
+   "apRank": 9,
+   "coachesRank": 9,
+   "playoffSeed": 10
   },
   {
    "id": "252",
@@ -1125,7 +1218,7 @@ window.CARGARAN_SNAPSHOT = {
    "losses": 2,
    "confWins": 7,
    "confLosses": 2,
-   "cfpRank": 10,
+   "cfpRank": 8,
    "titleStatus": "eliminated",
    "bowlStatus": "playoff",
    "playoffStatus": "in",
@@ -1133,19 +1226,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": 8.2,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "Eliminated before BYU even played its finale: Texas Tech's 48-27 win over TCU on Thanksgiving night locked up the second Big 12 title-game spot. The championship game is Utah vs. Texas Tech, Fri Dec 4 in Arlington.",
+    "titleHeadline": "Not in the Big 12 title game",
+    "titleDetail": "Utah Utes won the Big 12 title.",
     "bowlStatus": "playoff",
-    "bowlHeadline": "Playoff-bound — off the bowl board",
-    "bowlDetail": "Teams in the CFP field don't take a regular bowl slot. BYU's postseason runs through the playoff: first round Dec 18-19 on campus, then the New Year's Six quarterfinals (Fiesta Dec 30; Cotton, Rose, Peach Jan 1).",
-    "bowlName": null,
-    "bowlDate": null,
-    "bowlLocation": null,
+    "bowlHeadline": "In the College Football Playoff",
+    "bowlDetail": "Next: First Round vs. No. 9 Indiana Hoosiers — Fri, Dec 18 · 8:00 p.m. ET, LaVell Edwards Stadium · Provo, UT, on ESPN. Line: IU -1.5, over/under 43.5 (Draft Kings).",
+    "bowlName": "CFP First Round",
+    "bowlDate": "Fri, Dec 18",
+    "bowlLocation": "Provo, UT",
     "playoffStatus": "in",
-    "playoffHeadline": "In the projected field — No. 10 seed",
-    "playoffDetail": "BYU is done playing: 10-2, No. 10 in the Nov 24 rankings, and idle on championship weekend. The projection sends the Cougars to No. 7 Miami for a first-round game Dec 18-19. The risks are all around them: Indiana winning the Big Ten title game would claim an automatic bid and tighten the at-large cut line, and Oregon (No. 12) and Iowa (No. 13) are lobbying to jump them in the final rankings. Favorites holding serve on Dec 4-5 is BYU's best friend. Watch the Dec 1 rankings for any drift, then Selection Sunday, Dec 6.",
-    "playoffSeed": 10
-   }
+    "playoffHeadline": "No. 8 seed in the College Football Playoff",
+    "playoffDetail": "Next: First Round vs. No. 9 Indiana Hoosiers — Fri, Dec 18 · 8:00 p.m. ET, LaVell Edwards Stadium · Provo, UT, on ESPN. Line: IU -1.5, over/under 43.5 (Draft Kings).",
+    "playoffSeed": 8
+   },
+   "apRank": 10,
+   "coachesRank": 10,
+   "playoffSeed": 8
   },
   {
    "id": "12",
@@ -1154,31 +1250,34 @@ window.CARGARAN_SNAPSHOT = {
    "abbr": "ARIZ",
    "conference": "Big 12",
    "division": null,
-   "wins": 8,
+   "wins": 9,
    "losses": 3,
    "confWins": 5,
    "confLosses": 3,
    "cfpRank": 16,
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
-   "playoffStatus": "bubble",
+   "playoffStatus": "out",
    "cargaranRank": 17,
    "cargaranRating": 7.19,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Big 12 championship game is set — Utah Utes vs. Texas Tech Red Raiders, Fri, Dec 4 · 8:00 p.m. ET in Arlington, TX. Arizona finished 8-3 (5-3 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the Big 12 title game",
+    "titleDetail": "Utah Utes won the Big 12 title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 8-3 — projected: Pop-Tarts Bowl",
-    "bowlDetail": "Arizona cleared the 6-win standard with room to spare. The projection follows the Big 12's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": "Pop-Tarts Bowl",
-    "bowlDate": "Tue, Dec 29",
-    "bowlLocation": "Orlando, FL",
-    "playoffStatus": "bubble",
-    "playoffHeadline": "On the bubble — first teams out",
-    "playoffDetail": "No. 16 in the Nov 24 rankings — the longest shot among the first teams out. Arizona needs to leapfrog at least five teams without playing another game, which effectively requires chaos across championship weekend and a friendly final ranking on Dec 6.",
+    "bowlHeadline": "The Onion Holiday Bowl vs. Duke Blue Devils",
+    "bowlDetail": "Mon, Dec 28 · 5:00 p.m. ET, Snapdragon Stadium · San Diego, CA, on CW. Line: ARIZ -5.5, over/under 51.5 (Draft Kings).",
+    "bowlName": "The Onion Holiday Bowl",
+    "bowlDate": "Mon, Dec 28",
+    "bowlLocation": "San Diego, CA",
+    "playoffStatus": "out",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "No. 16 in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": 14,
+   "coachesRank": 15,
+   "playoffSeed": null
   },
   {
    "id": "248",
@@ -1187,7 +1286,7 @@ window.CARGARAN_SNAPSHOT = {
    "abbr": "HOU",
    "conference": "Big 12",
    "division": null,
-   "wins": 8,
+   "wins": 9,
    "losses": 3,
    "confWins": 5,
    "confLosses": 3,
@@ -1199,19 +1298,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": 6.46,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Big 12 championship game is set — Utah Utes vs. Texas Tech Red Raiders, Fri, Dec 4 · 8:00 p.m. ET in Arlington, TX. Houston finished 8-3 (5-3 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the Big 12 title game",
+    "titleDetail": "Utah Utes won the Big 12 title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 8-3 — projected: Kinder's Texas Bowl",
-    "bowlDetail": "Houston cleared the 6-win standard with room to spare. The projection follows the Big 12's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": "Kinder's Texas Bowl",
-    "bowlDate": "Thu, Dec 31",
-    "bowlLocation": "Houston, TX",
+    "bowlHeadline": "Valero Alamo Bowl vs. Oregon Ducks",
+    "bowlDetail": "Tue, Dec 29 · 9:00 p.m. ET, Alamodome · San Antonio, TX, on ESPN. Line: ORE -3.5, over/under 56.5 (Draft Kings).",
+    "bowlName": "Valero Alamo Bowl",
+    "bowlDate": "Tue, Dec 29",
+    "bowlLocation": "San Antonio, TX",
     "playoffStatus": "out",
-    "playoffHeadline": "Out — No. 18 isn't close enough",
-    "playoffDetail": "Houston is No. 18 in the Nov 24 rankings with the regular season over and no title game to play. There's no realistic jump into the 12-team field left — the at-large line projects to close well above them.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "No. 18 in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": 16,
+   "coachesRank": 16,
+   "playoffSeed": null
   },
   {
    "id": "197",
@@ -1232,19 +1334,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": 5.41,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Big 12 championship game is set — Utah Utes vs. Texas Tech Red Raiders, Fri, Dec 4 · 8:00 p.m. ET in Arlington, TX. Oklahoma St finished 8-4 (6-3 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the Big 12 title game",
+    "titleDetail": "Utah Utes won the Big 12 title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 8-4 — projected: Valero Alamo Bowl",
-    "bowlDetail": "Oklahoma St cleared the 6-win standard with room to spare. The projection follows the Big 12's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": "Valero Alamo Bowl",
+    "bowlHeadline": "Pop-Tarts Bowl vs. Clemson Tigers",
+    "bowlDetail": "Tue, Dec 29 · 5:30 p.m. ET, Camping World Stadium · Orlando, FL, on ESPN. Line: CLEM -2.5, over/under 51.5 (Draft Kings).",
+    "bowlName": "Pop-Tarts Bowl",
     "bowlDate": "Tue, Dec 29",
-    "bowlLocation": "San Antonio, TX",
+    "bowlLocation": "Orlando, FL",
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Oklahoma St isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "239",
@@ -1254,7 +1359,7 @@ window.CARGARAN_SNAPSHOT = {
    "conference": "Big 12",
    "division": null,
    "wins": 6,
-   "losses": 5,
+   "losses": 6,
    "confWins": 4,
    "confLosses": 4,
    "cfpRank": null,
@@ -1265,19 +1370,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": 5.13,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Big 12 championship game is set — Utah Utes vs. Texas Tech Red Raiders, Fri, Dec 4 · 8:00 p.m. ET in Arlington, TX. Baylor finished 6-5 (4-4 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the Big 12 title game",
+    "titleDetail": "Utah Utes won the Big 12 title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 6-5 — projected: Cactus Bowl",
-    "bowlDetail": "Baylor cleared the 6-win standard with room to spare. The projection follows the Big 12's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": "Cactus Bowl",
-    "bowlDate": "Sat, Dec 26",
-    "bowlLocation": "Tempe, AZ",
+    "bowlHeadline": "Kinder's Texas Bowl vs. Missouri Tigers",
+    "bowlDetail": "Thu, Dec 31 · 7:30 p.m. ET, Reliant Stadium · Houston, TX, on ESPN. Line: MIZ -3, over/under 41.5 (Draft Kings).",
+    "bowlName": "Kinder's Texas Bowl",
+    "bowlDate": "Thu, Dec 31",
+    "bowlLocation": "Houston, TX",
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Baylor isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "9",
@@ -1287,7 +1395,7 @@ window.CARGARAN_SNAPSHOT = {
    "conference": "Big 12",
    "division": null,
    "wins": 6,
-   "losses": 5,
+   "losses": 6,
    "confWins": 4,
    "confLosses": 4,
    "cfpRank": null,
@@ -1298,19 +1406,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -0.33,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Big 12 championship game is set — Utah Utes vs. Texas Tech Red Raiders, Fri, Dec 4 · 8:00 p.m. ET in Arlington, TX. Arizona St finished 6-5 (4-4 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the Big 12 title game",
+    "titleDetail": "Utah Utes won the Big 12 title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 6-5 — projected: AutoZone Liberty Bowl",
-    "bowlDetail": "Arizona St cleared the 6-win standard with room to spare. The projection follows the Big 12's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": "AutoZone Liberty Bowl",
-    "bowlDate": "Sat, Jan 2",
-    "bowlLocation": "Memphis, TN",
+    "bowlHeadline": "Radiance Technologies Independence Bowl vs. Washington Huskies",
+    "bowlDetail": "Tue, Dec 22 · 8:30 p.m. ET, Independence Stadium · Shreveport, LA, on ESPN. Line: WASH -6.5, over/under 49.5 (Draft Kings).",
+    "bowlName": "Radiance Technologies Independence Bowl",
+    "bowlDate": "Tue, Dec 22",
+    "bowlLocation": "Shreveport, LA",
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Arizona St isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "2116",
@@ -1331,19 +1442,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -0.08,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Big 12 championship game is set — Utah Utes vs. Texas Tech Red Raiders, Fri, Dec 4 · 8:00 p.m. ET in Arlington, TX. UCF finished 6-6 (4-5 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the Big 12 title game",
+    "titleDetail": "Utah Utes won the Big 12 title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 6-6 — ESPN Events pool / at-large",
-    "bowlDetail": "UCF cleared the 6-win standard with room to spare. The projection follows the Big 12's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": null,
-    "bowlDate": null,
-    "bowlLocation": null,
+    "bowlHeadline": "Cactus Bowl vs. Minnesota Golden Gophers",
+    "bowlDetail": "Sat, Dec 26 · 7:30 p.m. ET, Mountain America Stadium · Tempe, AZ, on ABC. Line: UCF -3, over/under 41.5 (Draft Kings).",
+    "bowlName": "Cactus Bowl",
+    "bowlDate": "Sat, Dec 26",
+    "bowlLocation": "Tempe, AZ",
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "UCF isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "66",
@@ -1364,19 +1478,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": 0.97,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Big 12 championship game is set — Utah Utes vs. Texas Tech Red Raiders, Fri, Dec 4 · 8:00 p.m. ET in Arlington, TX. Iowa State finished 6-6 (4-5 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the Big 12 title game",
+    "titleDetail": "Utah Utes won the Big 12 title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 6-6 — projected: Radiance Technologies Independence Bowl",
-    "bowlDetail": "Iowa State cleared the 6-win standard with room to spare. The projection follows the Big 12's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": "Radiance Technologies Independence Bowl",
-    "bowlDate": "Tue, Dec 22",
-    "bowlLocation": "Shreveport, LA",
+    "bowlHeadline": "AutoZone Liberty Bowl vs. LSU Tigers",
+    "bowlDetail": "Sat, Jan 2 · 7:30 p.m. ET, Simmons Bank Liberty Stadium · Memphis, TN, on ABC. Line: LSU -7, over/under 51.5 (Draft Kings).",
+    "bowlName": "AutoZone Liberty Bowl",
+    "bowlDate": "Sat, Jan 2",
+    "bowlLocation": "Memphis, TN",
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Iowa State isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "2132",
@@ -1397,19 +1514,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -0.86,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Big 12 championship game is set — Utah Utes vs. Texas Tech Red Raiders, Fri, Dec 4 · 8:00 p.m. ET in Arlington, TX. Cincinnati finished 6-6 (3-6 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the Big 12 title game",
+    "titleDetail": "Utah Utes won the Big 12 title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 6-6 — ESPN Events pool / at-large",
-    "bowlDetail": "Cincinnati cleared the 6-win standard with room to spare. The projection follows the Big 12's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": null,
-    "bowlDate": null,
-    "bowlLocation": null,
+    "bowlHeadline": "Union Home Mortgage Gasparilla Bowl vs. Alabama Crimson Tide",
+    "bowlDetail": "Fri, Dec 18 · 2:30 p.m. ET, Raymond James Stadium · Tampa, FL, on ESPN. Line: ALA -16.5, over/under 54.5 (Draft Kings).",
+    "bowlName": "Union Home Mortgage Gasparilla Bowl",
+    "bowlDate": "Fri, Dec 18",
+    "bowlLocation": "Tampa, FL",
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Cincinnati isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "38",
@@ -1424,25 +1544,28 @@ window.CARGARAN_SNAPSHOT = {
    "confLosses": 6,
    "cfpRank": null,
    "titleStatus": "eliminated",
-   "bowlStatus": "bubble",
+   "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 79,
    "cargaranRating": -1.48,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Big 12 championship game is set — Utah Utes vs. Texas Tech Red Raiders, Fri, Dec 4 · 8:00 p.m. ET in Arlington, TX. Colorado finished 5-7 (3-6 in conference play), and with the regular season complete there's no path left this year.",
-    "bowlStatus": "bubble",
-    "bowlHeadline": "On the bubble at 5-7 — needs the backfill",
-    "bowlDetail": "Five wins is one short of the standard, so Colorado needs help: if the 36 bowls can't all fill with 6-win teams, 5-7 teams get the call. New for 2026, those backfill picks are no longer made in APR order — bowls and conferences choose among qualifying 5-7 alternates, so there's no published line to watch. It resolves on Selection Sunday, Dec 6.",
+    "titleHeadline": "Not in the Big 12 title game",
+    "titleDetail": "Utah Utes won the Big 12 title.",
+    "bowlStatus": "out",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 5-7.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Colorado isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "2628",
@@ -1457,25 +1580,28 @@ window.CARGARAN_SNAPSHOT = {
    "confLosses": 6,
    "cfpRank": null,
    "titleStatus": "eliminated",
-   "bowlStatus": "bubble",
+   "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 54,
    "cargaranRating": 1.38,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Big 12 championship game is set — Utah Utes vs. Texas Tech Red Raiders, Fri, Dec 4 · 8:00 p.m. ET in Arlington, TX. TCU finished 5-7 (3-6 in conference play), and with the regular season complete there's no path left this year.",
-    "bowlStatus": "bubble",
-    "bowlHeadline": "On the bubble at 5-7 — needs the backfill",
-    "bowlDetail": "Five wins is one short of the standard, so TCU needs help: if the 36 bowls can't all fill with 6-win teams, 5-7 teams get the call. New for 2026, those backfill picks are no longer made in APR order — bowls and conferences choose among qualifying 5-7 alternates, so there's no published line to watch. It resolves on Selection Sunday, Dec 6.",
+    "titleHeadline": "Not in the Big 12 title game",
+    "titleDetail": "Utah Utes won the Big 12 title.",
+    "bowlStatus": "out",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 5-7.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "TCU isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "277",
@@ -1490,25 +1616,28 @@ window.CARGARAN_SNAPSHOT = {
    "confLosses": 7,
    "cfpRank": null,
    "titleStatus": "eliminated",
-   "bowlStatus": "bubble",
+   "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 78,
    "cargaranRating": -1.41,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Big 12 championship game is set — Utah Utes vs. Texas Tech Red Raiders, Fri, Dec 4 · 8:00 p.m. ET in Arlington, TX. West Virginia finished 5-7 (2-7 in conference play), and with the regular season complete there's no path left this year.",
-    "bowlStatus": "bubble",
-    "bowlHeadline": "On the bubble at 5-7 — needs the backfill",
-    "bowlDetail": "Five wins is one short of the standard, so West Virginia needs help: if the 36 bowls can't all fill with 6-win teams, 5-7 teams get the call. New for 2026, those backfill picks are no longer made in APR order — bowls and conferences choose among qualifying 5-7 alternates, so there's no published line to watch. It resolves on Selection Sunday, Dec 6.",
+    "titleHeadline": "Not in the Big 12 title game",
+    "titleDetail": "Utah Utes won the Big 12 title.",
+    "bowlStatus": "out",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 5-7.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "West Virginia isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "2305",
@@ -1529,19 +1658,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": 1.16,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Big 12 championship game is set — Utah Utes vs. Texas Tech Red Raiders, Fri, Dec 4 · 8:00 p.m. ET in Arlington, TX. Kansas finished 4-8 (2-7 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the Big 12 title game",
+    "titleDetail": "Utah Utes won the Big 12 title.",
     "bowlStatus": "out",
-    "bowlHeadline": "Out at 4-8",
-    "bowlDetail": "Kansas finished 4-8, short of the 6-win eligibility standard, with the regular season complete. The postseason is out of reach this year.",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 4-8.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Kansas isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "2306",
@@ -1562,19 +1694,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -3.11,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Big 12 championship game is set — Utah Utes vs. Texas Tech Red Raiders, Fri, Dec 4 · 8:00 p.m. ET in Arlington, TX. Kansas St finished 4-8 (1-8 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the Big 12 title game",
+    "titleDetail": "Utah Utes won the Big 12 title.",
     "bowlStatus": "out",
-    "bowlHeadline": "Out at 4-8",
-    "bowlDetail": "Kansas St finished 4-8, short of the 6-win eligibility standard, with the regular season complete. The postseason is out of reach this year.",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 4-8.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Kansas St isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "84",
@@ -1583,31 +1718,34 @@ window.CARGARAN_SNAPSHOT = {
    "abbr": "IU",
    "conference": "Big Ten",
    "division": null,
-   "wins": 10,
+   "wins": 11,
    "losses": 2,
    "confWins": 7,
    "confLosses": 2,
-   "cfpRank": 14,
+   "cfpRank": 9,
    "titleStatus": "in",
-   "bowlStatus": "eligible",
-   "playoffStatus": "bubble",
+   "bowlStatus": "playoff",
+   "playoffStatus": "in",
    "cargaranRank": 14,
    "cargaranRating": 8.05,
    "path": {
     "titleStatus": "in",
-    "titleHeadline": "In the Big Ten title game",
-    "titleDetail": "Indiana Hoosiers (10-2) vs. UCLA Bruins — Sat, Dec 5 · 8:00 p.m. ET, Lucas Oil Stadium · Indianapolis, IN, on FOX. Win it and Indiana is the Big Ten champion. Decided in the final minutes of the regular season: Indiana beat Purdue, USC beat UCLA, and Washington's 2-OT win over Oregon put Indiana and UCLA in on tiebreakers. Iowa (also 10-2, 7-2) is the odd team out. Billed as the 16th and final Big Ten title game.",
-    "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 10-2 — projected: Cheez-It Citrus Bowl",
-    "bowlDetail": "Indiana cleared the 6-win standard with room to spare. This is the fallback if Indiana doesn't win the Big Ten title game. The projection follows the Big Ten's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": "Cheez-It Citrus Bowl",
-    "bowlDate": "Sat, Jan 2",
-    "bowlLocation": "Orlando, FL",
-    "playoffStatus": "bubble",
-    "playoffHeadline": "Win and in — the Big Ten title is an automatic bid",
-    "playoffDetail": "Indiana is No. 14, outside the projected at-large field — but none of that matters if the Hoosiers beat UCLA on Dec 5: the Big Ten champion is guaranteed a playoff bid regardless of ranking. A loss likely ends it, since the at-large line projects to close above them. It's the cleanest path left in the country: one win, in.",
-    "playoffSeed": null
-   }
+    "titleHeadline": "Big Ten champion",
+    "titleDetail": "Indiana beat UCLA Bruins 31-21 in the Big Ten Championship on Sat, Dec 5 at Lucas Oil Stadium · Indianapolis, IN.",
+    "bowlStatus": "playoff",
+    "bowlHeadline": "In the College Football Playoff",
+    "bowlDetail": "Next: First Round vs. No. 8 BYU Cougars — Fri, Dec 18 · 8:00 p.m. ET, LaVell Edwards Stadium · Provo, UT, on ESPN. Line: IU -1.5, over/under 43.5 (Draft Kings).",
+    "bowlName": "CFP First Round",
+    "bowlDate": "Fri, Dec 18",
+    "bowlLocation": "Provo, UT",
+    "playoffStatus": "in",
+    "playoffHeadline": "No. 9 seed in the College Football Playoff",
+    "playoffDetail": "Next: First Round vs. No. 8 BYU Cougars — Fri, Dec 18 · 8:00 p.m. ET, LaVell Edwards Stadium · Provo, UT, on ESPN. Line: IU -1.5, over/under 43.5 (Draft Kings).",
+    "playoffSeed": 9
+   },
+   "apRank": 8,
+   "coachesRank": 7,
+   "playoffSeed": 9
   },
   {
    "id": "2294",
@@ -1620,27 +1758,30 @@ window.CARGARAN_SNAPSHOT = {
    "losses": 2,
    "confWins": 7,
    "confLosses": 2,
-   "cfpRank": 13,
+   "cfpRank": 11,
    "titleStatus": "eliminated",
-   "bowlStatus": "eligible",
-   "playoffStatus": "bubble",
+   "bowlStatus": "playoff",
+   "playoffStatus": "in",
    "cargaranRank": 12,
    "cargaranRating": 8.5,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The odd team out of a three-way 10-2, 7-2 tie: Indiana and UCLA got the Big Ten title-game spots on tiebreakers. Had Oregon beaten Washington on Nov 28, the matchup would have been Oregon vs. Iowa instead.",
-    "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 10-2 — projected: ReliaQuest Bowl",
-    "bowlDetail": "Iowa cleared the 6-win standard with room to spare. The projection follows the Big Ten's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": "ReliaQuest Bowl",
-    "bowlDate": "Thu, Dec 31",
-    "bowlLocation": "Tampa, FL",
-    "playoffStatus": "bubble",
-    "playoffHeadline": "On the bubble — first teams out",
-    "playoffDetail": "No. 13 in the Nov 24 rankings — the first team out on ranking alone. Iowa has no game left, so its path is pure chaos: it needs teams slotted ahead of it (BYU, Texas Tech, Oregon) to fall in the committee's eyes, or title-game upsets that rearrange the at-large line on Selection Sunday.",
-    "playoffSeed": null
-   }
+    "titleHeadline": "Not in the Big Ten title game",
+    "titleDetail": "Indiana Hoosiers won the Big Ten title.",
+    "bowlStatus": "playoff",
+    "bowlHeadline": "In the College Football Playoff",
+    "bowlDetail": "Next: First Round vs. No. 6 Tennessee Volunteers — Sat, Dec 19 · 12:00 p.m. ET, Neyland Stadium · Knoxville, TN, on ABC, ESPN. Line: TENN -4.5, over/under 36.5 (Draft Kings).",
+    "bowlName": "CFP First Round",
+    "bowlDate": "Sat, Dec 19",
+    "bowlLocation": "Knoxville, TN",
+    "playoffStatus": "in",
+    "playoffHeadline": "No. 11 seed in the College Football Playoff",
+    "playoffDetail": "Next: First Round vs. No. 6 Tennessee Volunteers — Sat, Dec 19 · 12:00 p.m. ET, Neyland Stadium · Knoxville, TN, on ABC, ESPN. Line: TENN -4.5, over/under 36.5 (Draft Kings).",
+    "playoffSeed": 11
+   },
+   "apRank": 11,
+   "coachesRank": 11,
+   "playoffSeed": 11
   },
   {
    "id": "26",
@@ -1650,30 +1791,33 @@ window.CARGARAN_SNAPSHOT = {
    "conference": "Big Ten",
    "division": null,
    "wins": 10,
-   "losses": 2,
+   "losses": 3,
    "confWins": 7,
    "confLosses": 2,
-   "cfpRank": 9,
-   "titleStatus": "in",
-   "bowlStatus": "playoff",
-   "playoffStatus": "in",
+   "cfpRank": 15,
+   "titleStatus": "eliminated",
+   "bowlStatus": "eligible",
+   "playoffStatus": "out",
    "cargaranRank": 23,
    "cargaranRating": 6.39,
    "path": {
-    "titleStatus": "in",
-    "titleHeadline": "In the Big Ten title game",
-    "titleDetail": "UCLA Bruins (10-2) vs. Indiana Hoosiers — Sat, Dec 5 · 8:00 p.m. ET, Lucas Oil Stadium · Indianapolis, IN, on FOX. Win it and UCLA is the Big Ten champion. Decided in the final minutes of the regular season: Indiana beat Purdue, USC beat UCLA, and Washington's 2-OT win over Oregon put Indiana and UCLA in on tiebreakers. Iowa (also 10-2, 7-2) is the odd team out. Billed as the 16th and final Big Ten title game.",
-    "bowlStatus": "playoff",
-    "bowlHeadline": "Playoff-bound — off the bowl board",
-    "bowlDetail": "Teams in the CFP field don't take a regular bowl slot. UCLA's postseason runs through the playoff: first round Dec 18-19 on campus, then the New Year's Six quarterfinals (Fiesta Dec 30; Cotton, Rose, Peach Jan 1).",
-    "bowlName": null,
-    "bowlDate": null,
-    "bowlLocation": null,
-    "playoffStatus": "in",
-    "playoffHeadline": "In the projected field — No. 9 seed",
-    "playoffDetail": "At No. 8 Wake Forest · Dec 18-19. The projection is built on the Nov 24 committee rankings; the Dec 1 release and the Dec 4-5 title games set the final bracket on Selection Sunday, Dec 6.",
-    "playoffSeed": 9
-   }
+    "titleStatus": "eliminated",
+    "titleHeadline": "Lost the Big Ten title game",
+    "titleDetail": "UCLA lost to Indiana Hoosiers 21-31 in the Big Ten Championship on Sat, Dec 5 at Lucas Oil Stadium · Indianapolis, IN.",
+    "bowlStatus": "eligible",
+    "bowlHeadline": "Old El Paso Sun Bowl vs. SMU Mustangs",
+    "bowlDetail": "Thu, Dec 31 · 2:00 p.m. ET, Sun Bowl · El Paso, TX, on CBS. Line: UCLA -4.5, over/under 49.5 (Draft Kings).",
+    "bowlName": "Old El Paso Sun Bowl",
+    "bowlDate": "Thu, Dec 31",
+    "bowlLocation": "El Paso, TX",
+    "playoffStatus": "out",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "No. 15 in the final CFP rankings.",
+    "playoffSeed": null
+   },
+   "apRank": 15,
+   "coachesRank": 14,
+   "playoffSeed": null
   },
   {
    "id": "30",
@@ -1686,27 +1830,30 @@ window.CARGARAN_SNAPSHOT = {
    "losses": 3,
    "confWins": 6,
    "confLosses": 3,
-   "cfpRank": 15,
+   "cfpRank": 12,
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
-   "playoffStatus": "bubble",
+   "playoffStatus": "out",
    "cargaranRank": 21,
    "cargaranRating": 6.55,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Big Ten championship game is set — Indiana Hoosiers vs. UCLA Bruins, Sat, Dec 5 · 8:00 p.m. ET in Indianapolis, IN. USC finished 9-3 (6-3 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the Big Ten title game",
+    "titleDetail": "Indiana Hoosiers won the Big Ten title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 9-3 — projected: Duke's Mayo Bowl",
-    "bowlDetail": "USC cleared the 6-win standard with room to spare. The projection follows the Big Ten's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": "Duke's Mayo Bowl",
-    "bowlDate": "Sat, Dec 26",
-    "bowlLocation": "Charlotte, NC",
-    "playoffStatus": "bubble",
-    "playoffHeadline": "On the bubble — first teams out",
-    "playoffDetail": "No. 15 in the Nov 24 rankings and done playing after beating UCLA 45-10. USC needs a significant jump in the final rankings plus losses by the teams crowding the cut line — a long shot, but the Dec 1 release will show whether the committee is moving the Trojans at all.",
+    "bowlHeadline": "Las Vegas Bowl vs. Ole Miss Rebels",
+    "bowlDetail": "Thu, Dec 31 · 3:45 p.m. ET, Allegiant Stadium · Las Vegas, NV, on ESPN. Line: USC -1.5, over/under 61.5 (Draft Kings).",
+    "bowlName": "Las Vegas Bowl",
+    "bowlDate": "Thu, Dec 31",
+    "bowlLocation": "Las Vegas, NV",
+    "playoffStatus": "out",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "No. 12 in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": 12,
+   "coachesRank": 12,
+   "playoffSeed": null
   },
   {
    "id": "2483",
@@ -1719,27 +1866,30 @@ window.CARGARAN_SNAPSHOT = {
    "losses": 4,
    "confWins": 6,
    "confLosses": 3,
-   "cfpRank": 12,
+   "cfpRank": 17,
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
-   "playoffStatus": "bubble",
+   "playoffStatus": "out",
    "cargaranRank": 18,
    "cargaranRating": 7.11,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "Oregon's 33-27 double-overtime loss at Washington on Nov 28 ended its Big Ten title hopes — a win would have put the Ducks in against Iowa. The title game is Indiana vs. UCLA.",
+    "titleHeadline": "Not in the Big Ten title game",
+    "titleDetail": "Indiana Hoosiers won the Big Ten title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 8-4 — projected: Bad Boy Mowers Pinstripe Bowl",
-    "bowlDetail": "Oregon cleared the 6-win standard with room to spare. The projection follows the Big Ten's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": "Bad Boy Mowers Pinstripe Bowl",
-    "bowlDate": "Sat, Dec 26",
-    "bowlLocation": "Bronx, NY",
-    "playoffStatus": "bubble",
-    "playoffHeadline": "On the bubble — ranked in, but bumped out",
-    "playoffDetail": "The cruelest spot in the Nov 24 rankings: Oregon is No. 12, which sounds like the last team in — but Boise State's Group of 6 auto bid takes the final spot, so the Ducks project as the first team out. Oregon needs movement in the final two rankings: a jump past a team ahead of it, or a title-game result that knocks someone out of the at-large pool. Its own season is over, so it's all scoreboard-watching now.",
+    "bowlHeadline": "Valero Alamo Bowl vs. Houston Cougars",
+    "bowlDetail": "Tue, Dec 29 · 9:00 p.m. ET, Alamodome · San Antonio, TX, on ESPN. Line: ORE -3.5, over/under 56.5 (Draft Kings).",
+    "bowlName": "Valero Alamo Bowl",
+    "bowlDate": "Tue, Dec 29",
+    "bowlLocation": "San Antonio, TX",
+    "playoffStatus": "out",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "No. 17 in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": 20,
+   "coachesRank": 20,
+   "playoffSeed": null
   },
   {
    "id": "275",
@@ -1752,7 +1902,7 @@ window.CARGARAN_SNAPSHOT = {
    "losses": 4,
    "confWins": 6,
    "confLosses": 3,
-   "cfpRank": null,
+   "cfpRank": 25,
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
@@ -1760,19 +1910,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": 5.69,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Big Ten championship game is set — Indiana Hoosiers vs. UCLA Bruins, Sat, Dec 5 · 8:00 p.m. ET in Indianapolis, IN. Wisconsin finished 8-4 (6-3 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the Big Ten title game",
+    "titleDetail": "Indiana Hoosiers won the Big Ten title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 8-4 — projected: Cactus Bowl",
-    "bowlDetail": "Wisconsin cleared the 6-win standard with room to spare. The projection follows the Big Ten's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": "Cactus Bowl",
-    "bowlDate": "Sat, Dec 26",
-    "bowlLocation": "Tempe, AZ",
+    "bowlHeadline": "Ethos Citrus Bowl vs. Oklahoma Sooners",
+    "bowlDetail": "Sat, Jan 2 · 12:00 p.m. ET, Camping World Stadium · Orlando, FL, on ABC. Line: OU -3, over/under 37.5 (Draft Kings).",
+    "bowlName": "Ethos Citrus Bowl",
+    "bowlDate": "Sat, Jan 2",
+    "bowlLocation": "Orlando, FL",
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Wisconsin isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "No. 25 in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "194",
@@ -1785,27 +1938,30 @@ window.CARGARAN_SNAPSHOT = {
    "losses": 4,
    "confWins": 6,
    "confLosses": 3,
-   "cfpRank": 21,
+   "cfpRank": 20,
    "titleStatus": "eliminated",
-   "bowlStatus": "eligible",
+   "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 11,
    "cargaranRating": 8.72,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Big Ten championship game is set — Indiana Hoosiers vs. UCLA Bruins, Sat, Dec 5 · 8:00 p.m. ET in Indianapolis, IN. Ohio State finished 8-4 (6-3 in conference play), and with the regular season complete there's no path left this year.",
-    "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 8-4 — projected: Liberty Mutual Music City Bowl",
-    "bowlDetail": "Ohio State cleared the 6-win standard with room to spare. The projection follows the Big Ten's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": "Liberty Mutual Music City Bowl",
-    "bowlDate": "Wed, Dec 30",
-    "bowlLocation": "Nashville, TN",
+    "titleHeadline": "Not in the Big Ten title game",
+    "titleDetail": "Indiana Hoosiers won the Big Ten title.",
+    "bowlStatus": "out",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 8-4 — bowl-eligible but not selected.",
+    "bowlName": null,
+    "bowlDate": null,
+    "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out — No. 21 isn't close enough",
-    "playoffDetail": "Ohio State is No. 21 in the Nov 24 rankings with the regular season over and no title game to play. There's no realistic jump into the 12-team field left — the at-large line projects to close well above them.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "No. 20 in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": 22,
+   "coachesRank": 22,
+   "playoffSeed": null
   },
   {
    "id": "264",
@@ -1818,7 +1974,7 @@ window.CARGARAN_SNAPSHOT = {
    "losses": 4,
    "confWins": 5,
    "confLosses": 4,
-   "cfpRank": 24,
+   "cfpRank": 22,
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
@@ -1826,19 +1982,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": 3.16,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Big Ten championship game is set — Indiana Hoosiers vs. UCLA Bruins, Sat, Dec 5 · 8:00 p.m. ET in Indianapolis, IN. Washington finished 8-4 (5-4 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the Big Ten title game",
+    "titleDetail": "Indiana Hoosiers won the Big Ten title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 8-4 — ESPN Events pool / at-large",
-    "bowlDetail": "Washington cleared the 6-win standard with room to spare. The projection follows the Big Ten's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": null,
-    "bowlDate": null,
-    "bowlLocation": null,
+    "bowlHeadline": "Radiance Technologies Independence Bowl vs. Arizona State Sun Devils",
+    "bowlDetail": "Tue, Dec 22 · 8:30 p.m. ET, Independence Stadium · Shreveport, LA, on ESPN. Line: WASH -6.5, over/under 49.5 (Draft Kings).",
+    "bowlName": "Radiance Technologies Independence Bowl",
+    "bowlDate": "Tue, Dec 22",
+    "bowlLocation": "Shreveport, LA",
     "playoffStatus": "out",
-    "playoffHeadline": "Out — No. 24 isn't close enough",
-    "playoffDetail": "Washington is No. 24 in the Nov 24 rankings with the regular season over and no title game to play. There's no realistic jump into the 12-team field left — the at-large line projects to close well above them.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "No. 22 in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": 19,
+   "coachesRank": 21,
+   "playoffSeed": null
   },
   {
    "id": "77",
@@ -1859,19 +2018,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": 4.71,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Big Ten championship game is set — Indiana Hoosiers vs. UCLA Bruins, Sat, Dec 5 · 8:00 p.m. ET in Indianapolis, IN. Northwestern finished 7-5 (4-5 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the Big Ten title game",
+    "titleDetail": "Indiana Hoosiers won the Big Ten title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 7-5 — ESPN Events pool / at-large",
-    "bowlDetail": "Northwestern cleared the 6-win standard with room to spare. The projection follows the Big Ten's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": null,
-    "bowlDate": null,
-    "bowlLocation": null,
+    "bowlHeadline": "Bad Boy Mowers Pinstripe Bowl vs. Virginia Cavaliers",
+    "bowlDetail": "Sat, Dec 26 · 12:00 p.m. ET, Yankee Stadium · Bronx, NY, on ABC. Line: NU -1.5, over/under 42.5 (Draft Kings).",
+    "bowlName": "Bad Boy Mowers Pinstripe Bowl",
+    "bowlDate": "Sat, Dec 26",
+    "bowlLocation": "Bronx, NY",
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Northwestern isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "213",
@@ -1892,19 +2054,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": 2.86,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Big Ten championship game is set — Indiana Hoosiers vs. UCLA Bruins, Sat, Dec 5 · 8:00 p.m. ET in Indianapolis, IN. Penn State finished 7-5 (4-5 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the Big Ten title game",
+    "titleDetail": "Indiana Hoosiers won the Big Ten title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 7-5 — ESPN Events pool / at-large",
-    "bowlDetail": "Penn State cleared the 6-win standard with room to spare. The projection follows the Big Ten's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": null,
-    "bowlDate": null,
-    "bowlLocation": null,
+    "bowlHeadline": "Liberty Mutual Music City Bowl vs. Kentucky Wildcats",
+    "bowlDetail": "Wed, Dec 30 · 3:00 p.m. ET, Nissan Stadium · Nashville, TN, on ESPN. Line: UK -2.5, over/under 45.5 (Draft Kings).",
+    "bowlName": "Liberty Mutual Music City Bowl",
+    "bowlDate": "Wed, Dec 30",
+    "bowlLocation": "Nashville, TN",
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Penn State isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "158",
@@ -1917,7 +2082,7 @@ window.CARGARAN_SNAPSHOT = {
    "losses": 5,
    "confWins": 4,
    "confLosses": 5,
-   "cfpRank": 25,
+   "cfpRank": null,
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
@@ -1925,19 +2090,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": 5.18,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Big Ten championship game is set — Indiana Hoosiers vs. UCLA Bruins, Sat, Dec 5 · 8:00 p.m. ET in Indianapolis, IN. Nebraska finished 7-5 (4-5 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the Big Ten title game",
+    "titleDetail": "Indiana Hoosiers won the Big Ten title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 7-5 — ESPN Events pool / at-large",
-    "bowlDetail": "Nebraska cleared the 6-win standard with room to spare. The projection follows the Big Ten's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": null,
-    "bowlDate": null,
-    "bowlLocation": null,
+    "bowlHeadline": "ReliaQuest Bowl vs. Florida Gators",
+    "bowlDetail": "Thu, Dec 31 · 12:00 p.m. ET, Raymond James Stadium · Tampa, FL, on ESPN. Line: FLA -2.5, over/under 46.5 (Draft Kings).",
+    "bowlName": "ReliaQuest Bowl",
+    "bowlDate": "Thu, Dec 31",
+    "bowlLocation": "Tampa, FL",
     "playoffStatus": "out",
-    "playoffHeadline": "Out — No. 25 isn't close enough",
-    "playoffDetail": "Nebraska is No. 25 in the Nov 24 rankings with the regular season over and no title game to play. There's no realistic jump into the 12-team field left — the at-large line projects to close well above them.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "356",
@@ -1958,19 +2126,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": 0.65,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Big Ten championship game is set — Indiana Hoosiers vs. UCLA Bruins, Sat, Dec 5 · 8:00 p.m. ET in Indianapolis, IN. Illinois finished 6-6 (4-5 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the Big Ten title game",
+    "titleDetail": "Indiana Hoosiers won the Big Ten title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 6-6 — ESPN Events pool / at-large",
-    "bowlDetail": "Illinois cleared the 6-win standard with room to spare. The projection follows the Big Ten's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": null,
-    "bowlDate": null,
-    "bowlLocation": null,
+    "bowlHeadline": "Duke's Mayo Bowl vs. North Carolina Tar Heels",
+    "bowlDetail": "Sat, Dec 26 · 3:30 p.m. ET, Bank of America Stadium · Charlotte, NC, on ABC. Line: UNC -6.5, over/under 47.5 (Draft Kings).",
+    "bowlName": "Duke's Mayo Bowl",
+    "bowlDate": "Sat, Dec 26",
+    "bowlLocation": "Charlotte, NC",
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Illinois isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "135",
@@ -1991,19 +2162,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -2.74,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Big Ten championship game is set — Indiana Hoosiers vs. UCLA Bruins, Sat, Dec 5 · 8:00 p.m. ET in Indianapolis, IN. Minnesota finished 6-6 (4-5 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the Big Ten title game",
+    "titleDetail": "Indiana Hoosiers won the Big Ten title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 6-6 — ESPN Events pool / at-large",
-    "bowlDetail": "Minnesota cleared the 6-win standard with room to spare. The projection follows the Big Ten's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": null,
-    "bowlDate": null,
-    "bowlLocation": null,
+    "bowlHeadline": "Cactus Bowl vs. UCF Knights",
+    "bowlDetail": "Sat, Dec 26 · 7:30 p.m. ET, Mountain America Stadium · Tempe, AZ, on ABC. Line: UCF -3, over/under 41.5 (Draft Kings).",
+    "bowlName": "Cactus Bowl",
+    "bowlDate": "Sat, Dec 26",
+    "bowlLocation": "Tempe, AZ",
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Minnesota isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "130",
@@ -2018,25 +2192,28 @@ window.CARGARAN_SNAPSHOT = {
    "confLosses": 6,
    "cfpRank": null,
    "titleStatus": "eliminated",
-   "bowlStatus": "eligible",
+   "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 80,
    "cargaranRating": -1.69,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Big Ten championship game is set — Indiana Hoosiers vs. UCLA Bruins, Sat, Dec 5 · 8:00 p.m. ET in Indianapolis, IN. Michigan finished 6-6 (3-6 in conference play), and with the regular season complete there's no path left this year.",
-    "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 6-6 — ESPN Events pool / at-large",
-    "bowlDetail": "Michigan cleared the 6-win standard with room to spare. The projection follows the Big Ten's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
+    "titleHeadline": "Not in the Big Ten title game",
+    "titleDetail": "Indiana Hoosiers won the Big Ten title.",
+    "bowlStatus": "out",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 6-6 — bowl-eligible but not selected.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Michigan isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "127",
@@ -2057,19 +2234,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -2.73,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Big Ten championship game is set — Indiana Hoosiers vs. UCLA Bruins, Sat, Dec 5 · 8:00 p.m. ET in Indianapolis, IN. Michigan St finished 4-8 (2-7 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the Big Ten title game",
+    "titleDetail": "Indiana Hoosiers won the Big Ten title.",
     "bowlStatus": "out",
-    "bowlHeadline": "Out at 4-8",
-    "bowlDetail": "Michigan St finished 4-8, short of the 6-win eligibility standard, with the regular season complete. The postseason is out of reach this year.",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 4-8.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Michigan St isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "120",
@@ -2090,19 +2270,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -3.1,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Big Ten championship game is set — Indiana Hoosiers vs. UCLA Bruins, Sat, Dec 5 · 8:00 p.m. ET in Indianapolis, IN. Maryland finished 4-8 (2-7 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the Big Ten title game",
+    "titleDetail": "Indiana Hoosiers won the Big Ten title.",
     "bowlStatus": "out",
-    "bowlHeadline": "Out at 4-8",
-    "bowlDetail": "Maryland finished 4-8, short of the 6-win eligibility standard, with the regular season complete. The postseason is out of reach this year.",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 4-8.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Maryland isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "164",
@@ -2123,19 +2306,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -6.74,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Big Ten championship game is set — Indiana Hoosiers vs. UCLA Bruins, Sat, Dec 5 · 8:00 p.m. ET in Indianapolis, IN. Rutgers finished 3-9 (2-7 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the Big Ten title game",
+    "titleDetail": "Indiana Hoosiers won the Big Ten title.",
     "bowlStatus": "out",
-    "bowlHeadline": "Out at 3-9",
-    "bowlDetail": "Rutgers finished 3-9, short of the 6-win eligibility standard, with the regular season complete. The postseason is out of reach this year.",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 3-9.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Rutgers isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "2509",
@@ -2156,19 +2342,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -3.27,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Big Ten championship game is set — Indiana Hoosiers vs. UCLA Bruins, Sat, Dec 5 · 8:00 p.m. ET in Indianapolis, IN. Purdue finished 3-9 (2-7 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the Big Ten title game",
+    "titleDetail": "Indiana Hoosiers won the Big Ten title.",
     "bowlStatus": "out",
-    "bowlHeadline": "Out at 3-9",
-    "bowlDetail": "Purdue finished 3-9, short of the 6-win eligibility standard, with the regular season complete. The postseason is out of reach this year.",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 3-9.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Purdue isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "2335",
@@ -2178,30 +2367,33 @@ window.CARGARAN_SNAPSHOT = {
    "conference": "Conference USA",
    "division": null,
    "wins": 11,
-   "losses": 1,
+   "losses": 2,
    "confWins": 8,
    "confLosses": 0,
    "cfpRank": null,
-   "titleStatus": "in",
+   "titleStatus": "eliminated",
    "bowlStatus": "eligible",
-   "playoffStatus": "bubble",
+   "playoffStatus": "out",
    "cargaranRank": 15,
    "cargaranRating": 7.63,
    "path": {
-    "titleStatus": "in",
-    "titleHeadline": "In the Conference USA title game",
-    "titleDetail": "Liberty Flames (11-1) vs. Jacksonville State Gamecocks — Fri, Dec 4 · 6:00 p.m. ET, Williams Stadium · Lynchburg, VA, on CBS Sports Network. Win it and Liberty is the Conference USA champion. Liberty went 8-0 in league play and hosts. Jacksonville State is in its third straight CUSA title game. The two did not meet in the regular season.",
+    "titleStatus": "eliminated",
+    "titleHeadline": "Lost the Conference USA title game",
+    "titleDetail": "Liberty lost to Jacksonville State Gamecocks 17-20 in the Conference USA Championship on Fri, Dec 4 at Williams Stadium (VA) · Lynchburg, VA.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 11-1 — projected: Frisco Football Classic",
-    "bowlDetail": "Liberty cleared the 6-win standard with room to spare. This is the fallback if Liberty doesn't win the Conference USA title game. The projection follows the Conference USA's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": "Frisco Football Classic",
-    "bowlDate": "Tue, Dec 15",
+    "bowlHeadline": "Frisco Bowl vs. New Mexico Lobos",
+    "bowlDetail": "Wed, Dec 23 · 9:00 p.m. ET, Ford Center At The Star · Frisco, TX, on ESPN. Line: LIB -3, over/under 44.5 (Draft Kings).",
+    "bowlName": "Frisco Bowl",
+    "bowlDate": "Wed, Dec 23",
     "bowlLocation": "Frisco, TX",
-    "playoffStatus": "bubble",
-    "playoffHeadline": "Alive — needs the title and the Group of 6 bid",
-    "playoffDetail": "The Group of 6 sends its highest-ranked champion to the playoff, and that bid currently projects to Boise State. Liberty's path: win the Conference USA title game and have Boise State lose the Pac-12 title game to San Diego State, then have the committee rank them as the top Group of 6 champion in the final rankings on Dec 6.",
+    "playoffStatus": "out",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "55",
@@ -2210,31 +2402,34 @@ window.CARGARAN_SNAPSHOT = {
    "abbr": "JXST",
    "conference": "Conference USA",
    "division": null,
-   "wins": 9,
+   "wins": 10,
    "losses": 3,
    "confWins": 7,
    "confLosses": 1,
    "cfpRank": null,
    "titleStatus": "in",
    "bowlStatus": "eligible",
-   "playoffStatus": "bubble",
+   "playoffStatus": "out",
    "cargaranRank": 60,
    "cargaranRating": 1.06,
    "path": {
     "titleStatus": "in",
-    "titleHeadline": "In the Conference USA title game",
-    "titleDetail": "Jacksonville State Gamecocks (9-3) vs. Liberty Flames — Fri, Dec 4 · 6:00 p.m. ET, Williams Stadium · Lynchburg, VA, on CBS Sports Network. Win it and Jax State is the Conference USA champion. Liberty went 8-0 in league play and hosts. Jacksonville State is in its third straight CUSA title game. The two did not meet in the regular season.",
+    "titleHeadline": "Conference USA champion",
+    "titleDetail": "Jax State beat Liberty Flames 20-17 in the Conference USA Championship on Fri, Dec 4 at Williams Stadium (VA) · Lynchburg, VA.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 9-3 — projected: Sheraton Hawai'i Bowl",
-    "bowlDetail": "Jax State cleared the 6-win standard with room to spare. This is the fallback if Jax State doesn't win the Conference USA title game. The projection follows the Conference USA's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": "Sheraton Hawai'i Bowl",
-    "bowlDate": "Thu, Dec 24",
-    "bowlLocation": "Honolulu, HI",
-    "playoffStatus": "bubble",
-    "playoffHeadline": "Alive — needs the title and the Group of 6 bid",
-    "playoffDetail": "The Group of 6 sends its highest-ranked champion to the playoff, and that bid currently projects to Boise State. Jax State's path: win the Conference USA title game and have Boise State lose the Pac-12 title game to San Diego State, then have the committee rank them as the top Group of 6 champion in the final rankings on Dec 6.",
+    "bowlHeadline": "AWM New Orleans Bowl vs. Louisiana Ragin' Cajuns",
+    "bowlDetail": "Wed, Dec 23 · 2:00 p.m. ET, Caesars Superdome · New Orleans, LA, on ESPN. Line: UL -2.5, over/under 49.5 (Draft Kings).",
+    "bowlName": "AWM New Orleans Bowl",
+    "bowlDate": "Wed, Dec 23",
+    "bowlLocation": "New Orleans, LA",
+    "playoffStatus": "out",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "2393",
@@ -2255,19 +2450,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -3.38,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Conference USA championship game is set — Jacksonville State Gamecocks vs. Liberty Flames, Fri, Dec 4 · 6:00 p.m. ET in Lynchburg, VA. MTSU finished 7-5 (5-3 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the Conference USA title game",
+    "titleDetail": "Jacksonville State Gamecocks won the Conference USA title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 7-5 — projected: R&L Carriers New Orleans Bowl",
-    "bowlDetail": "MTSU cleared the 6-win standard with room to spare. The projection follows the Conference USA's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": "R&L Carriers New Orleans Bowl",
-    "bowlDate": "Wed, Dec 23",
-    "bowlLocation": "New Orleans, LA",
+    "bowlHeadline": "Myrtle Beach Bowl vs. App State Mountaineers",
+    "bowlDetail": "Mon, Dec 21 · 11:00 a.m. ET, Brooks Stadium (SC) · Conway, SC, on ESPN. Line: APP -6.5, over/under 51.5 (Draft Kings).",
+    "bowlName": "Myrtle Beach Bowl",
+    "bowlDate": "Mon, Dec 21",
+    "bowlLocation": "Conway, SC",
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "MTSU isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "338",
@@ -2277,7 +2475,7 @@ window.CARGARAN_SNAPSHOT = {
    "conference": "Conference USA",
    "division": null,
    "wins": 6,
-   "losses": 6,
+   "losses": 7,
    "confWins": 5,
    "confLosses": 3,
    "cfpRank": null,
@@ -2288,19 +2486,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -2.21,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Conference USA championship game is set — Jacksonville State Gamecocks vs. Liberty Flames, Fri, Dec 4 · 6:00 p.m. ET in Lynchburg, VA. Kennesaw St finished 6-6 (5-3 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the Conference USA title game",
+    "titleDetail": "Jacksonville State Gamecocks won the Conference USA title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 6-6 — ESPN Events pool / at-large",
-    "bowlDetail": "Kennesaw St cleared the 6-win standard with room to spare. The projection follows the Conference USA's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": null,
-    "bowlDate": null,
-    "bowlLocation": null,
+    "bowlHeadline": "IS4S Salute to Veterans Bowl vs. Tulsa Golden Hurricane",
+    "bowlDetail": "Kennesaw St lost to Tulsa Golden Hurricane 23-29.",
+    "bowlName": "IS4S Salute to Veterans Bowl",
+    "bowlDate": "Tue, Dec 15",
+    "bowlLocation": "Montgomery, AL",
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Kennesaw St isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "48",
@@ -2321,19 +2522,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -1.98,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Conference USA championship game is set — Jacksonville State Gamecocks vs. Liberty Flames, Fri, Dec 4 · 6:00 p.m. ET in Lynchburg, VA. Delaware finished 6-6 (4-4 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the Conference USA title game",
+    "titleDetail": "Jacksonville State Gamecocks won the Conference USA title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 6-6 — ESPN Events pool / at-large",
-    "bowlDetail": "Delaware cleared the 6-win standard with room to spare. The projection follows the Conference USA's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": null,
-    "bowlDate": null,
-    "bowlLocation": null,
+    "bowlHeadline": "Sanders Grossman Law Puerto Rico Bowl vs. Miami (OH) RedHawks",
+    "bowlDetail": "Tue, Dec 22 · 1:30 p.m. ET, Juan Ramón Loubriel Stadium · Bayamon, on ESPN. Line: DEL -3, over/under 55.5 (Draft Kings).",
+    "bowlName": "Sanders Grossman Law Puerto Rico Bowl",
+    "bowlDate": "Tue, Dec 22",
+    "bowlLocation": "Bayamon",
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Delaware isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "2229",
@@ -2348,25 +2552,28 @@ window.CARGARAN_SNAPSHOT = {
    "confLosses": 5,
    "cfpRank": null,
    "titleStatus": "eliminated",
-   "bowlStatus": "bubble",
+   "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 102,
    "cargaranRating": -3.37,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Conference USA championship game is set — Jacksonville State Gamecocks vs. Liberty Flames, Fri, Dec 4 · 6:00 p.m. ET in Lynchburg, VA. FIU finished 5-7 (3-5 in conference play), and with the regular season complete there's no path left this year.",
-    "bowlStatus": "bubble",
-    "bowlHeadline": "On the bubble at 5-7 — needs the backfill",
-    "bowlDetail": "Five wins is one short of the standard, so FIU needs help: if the 36 bowls can't all fill with 6-win teams, 5-7 teams get the call. New for 2026, those backfill picks are no longer made in APR order — bowls and conferences choose among qualifying 5-7 alternates, so there's no published line to watch. It resolves on Selection Sunday, Dec 6.",
+    "titleHeadline": "Not in the Conference USA title game",
+    "titleDetail": "Jacksonville State Gamecocks won the Conference USA title.",
+    "bowlStatus": "out",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 5-7.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "FIU isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "98",
@@ -2387,19 +2594,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -6.3,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Conference USA championship game is set — Jacksonville State Gamecocks vs. Liberty Flames, Fri, Dec 4 · 6:00 p.m. ET in Lynchburg, VA. Western KY finished 4-8 (3-5 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the Conference USA title game",
+    "titleDetail": "Jacksonville State Gamecocks won the Conference USA title.",
     "bowlStatus": "out",
-    "bowlHeadline": "Out at 4-8",
-    "bowlDetail": "Western KY finished 4-8, short of the 6-win eligibility standard, with the regular season complete. The postseason is out of reach this year.",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 4-8.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Western KY isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "2623",
@@ -2420,19 +2630,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -7.11,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Conference USA championship game is set — Jacksonville State Gamecocks vs. Liberty Flames, Fri, Dec 4 · 6:00 p.m. ET in Lynchburg, VA. Missouri St finished 4-8 (3-5 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the Conference USA title game",
+    "titleDetail": "Jacksonville State Gamecocks won the Conference USA title.",
     "bowlStatus": "out",
-    "bowlHeadline": "Out at 4-8",
-    "bowlDetail": "Missouri St finished 4-8, short of the 6-win eligibility standard, with the regular season complete. The postseason is out of reach this year.",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 4-8.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Missouri St isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "166",
@@ -2453,19 +2666,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -8.76,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Conference USA championship game is set — Jacksonville State Gamecocks vs. Liberty Flames, Fri, Dec 4 · 6:00 p.m. ET in Lynchburg, VA. New Mexico St finished 3-9 (2-6 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the Conference USA title game",
+    "titleDetail": "Jacksonville State Gamecocks won the Conference USA title.",
     "bowlStatus": "out",
-    "bowlHeadline": "Out at 3-9",
-    "bowlDetail": "New Mexico St finished 3-9, short of the 6-win eligibility standard, with the regular season complete. The postseason is out of reach this year.",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 3-9.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "New Mexico St isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "2534",
@@ -2486,19 +2702,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -10.92,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Conference USA championship game is set — Jacksonville State Gamecocks vs. Liberty Flames, Fri, Dec 4 · 6:00 p.m. ET in Lynchburg, VA. Sam Houston finished 1-11 (0-8 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the Conference USA title game",
+    "titleDetail": "Jacksonville State Gamecocks won the Conference USA title.",
     "bowlStatus": "out",
-    "bowlHeadline": "Out at 1-11",
-    "bowlDetail": "Sam Houston finished 1-11, short of the 6-win eligibility standard, with the regular season complete. The postseason is out of reach this year.",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 1-11.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Sam Houston isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "87",
@@ -2511,7 +2730,7 @@ window.CARGARAN_SNAPSHOT = {
    "losses": 1,
    "confWins": 0,
    "confLosses": 0,
-   "cfpRank": 4,
+   "cfpRank": 3,
    "titleStatus": "eliminated",
    "bowlStatus": "playoff",
    "playoffStatus": "in",
@@ -2519,19 +2738,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": 13.38,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "No conference title to chase",
-    "titleDetail": "Notre Dame plays as an independent — there is no conference championship game in its postseason picture.",
+    "titleHeadline": "No conference title game",
+    "titleDetail": "Independents do not play for a conference title.",
     "bowlStatus": "playoff",
-    "bowlHeadline": "Playoff-bound — off the bowl board",
-    "bowlDetail": "Notre Dame doesn't need the bowl ladder — it's projected into the playoff. If the Irish somehow fell out of the field, they hold contractual access to any ACC-affiliated bowl, provided their record is within one win of the ACC team that would otherwise go.",
-    "bowlName": null,
-    "bowlDate": null,
-    "bowlLocation": null,
+    "bowlHeadline": "In the College Football Playoff",
+    "bowlDetail": "Next: Quarterfinal at the Goodyear Cotton Bowl Classic vs. the first-round winner — Fri, Jan 1 · 12:00 p.m. ET, AT&T Stadium · Arlington, TX, on TNT.",
+    "bowlName": "CFP Quarterfinal at the Goodyear Cotton Bowl Classic",
+    "bowlDate": "Fri, Jan 1",
+    "bowlLocation": "Arlington, TX",
     "playoffStatus": "in",
-    "playoffHeadline": "In — with a guarantee on top",
-    "playoffDetail": "Notre Dame is No. 4 in the Nov 24 rankings, projected as the No. 4 seed with a first-round bye. Its top-12 finish also triggers the Irish's contractual guarantee: finish in the final top 12 and a berth is automatic. The only question left is the seed.",
-    "playoffSeed": 4
-   }
+    "playoffHeadline": "No. 3 seed in the College Football Playoff · first-round bye",
+    "playoffDetail": "Next: Quarterfinal at the Goodyear Cotton Bowl Classic vs. the first-round winner — Fri, Jan 1 · 12:00 p.m. ET, AT&T Stadium · Arlington, TX, on TNT.",
+    "playoffSeed": 3
+   },
+   "apRank": 3,
+   "coachesRank": 3,
+   "playoffSeed": 3
   },
   {
    "id": "41",
@@ -2552,19 +2774,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": 0.69,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "No conference title to chase",
-    "titleDetail": "UConn plays as an independent — there is no conference championship game in its postseason picture.",
+    "titleHeadline": "No conference title game",
+    "titleDetail": "Independents do not play for a conference title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 7-5 — ESPN Events pool / at-large",
-    "bowlDetail": "UConn is bowl-eligible at 7-5 but holds no conference tie-ins as an independent — the Huskies are an at-large candidate for any bowl that can't fill its slot from its contracted conferences. Selection Sunday, Dec 6 decides it.",
-    "bowlName": null,
-    "bowlDate": null,
-    "bowlLocation": null,
+    "bowlHeadline": "CURE Auto Insurance Boca Raton Bowl vs. Florida Atlantic Owls",
+    "bowlDetail": "Fri, Dec 18 · 11:00 a.m. ET, Flagler Credit Union Stadium · Boca Raton, FL, on ESPN. Line: CONN -1.5, over/under 68.5 (Draft Kings).",
+    "bowlName": "CURE Auto Insurance Boca Raton Bowl",
+    "bowlDate": "Fri, Dec 18",
+    "bowlLocation": "Boca Raton, FL",
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Out. UConn is unranked with no conference championship path — as an independent, only Notre Dame carries a special playoff provision.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "2649",
@@ -2573,31 +2798,34 @@ window.CARGARAN_SNAPSHOT = {
    "abbr": "TOL",
    "conference": "MAC",
    "division": null,
-   "wins": 10,
+   "wins": 11,
    "losses": 2,
    "confWins": 7,
    "confLosses": 1,
    "cfpRank": null,
    "titleStatus": "in",
    "bowlStatus": "eligible",
-   "playoffStatus": "bubble",
+   "playoffStatus": "out",
    "cargaranRank": 55,
    "cargaranRating": 1.37,
    "path": {
     "titleStatus": "in",
-    "titleHeadline": "In the MAC title game",
-    "titleDetail": "Toledo Rockets (10-2) vs. Buffalo Bulls — Sat, Dec 5 · 12:00 p.m. ET, Ford Field · Detroit, MI, on ESPN. Win it and Toledo is the MAC champion. Both clinched on Friday, Nov 27 — Buffalo won at Akron, Toledo won at Ohio on a walk-off field goal. Five MAC teams were alive in the final week.",
+    "titleHeadline": "MAC champion",
+    "titleDetail": "Toledo beat Buffalo Bulls 17-16 in the MAC Championship on Sat, Dec 5 at Ford Field · Detroit, MI.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 10-2 — projected: Snoop Dogg Arizona Bowl",
-    "bowlDetail": "Toledo cleared the 6-win standard with room to spare. This is the fallback if Toledo doesn't win the MAC title game. The projection follows the MAC's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": "Snoop Dogg Arizona Bowl",
-    "bowlDate": "Sat, Jan 2",
-    "bowlLocation": "Tucson, AZ",
-    "playoffStatus": "bubble",
-    "playoffHeadline": "Alive — needs the title and the Group of 6 bid",
-    "playoffDetail": "The Group of 6 sends its highest-ranked champion to the playoff, and that bid currently projects to Boise State. Toledo's path: win the MAC title game and have Boise State lose the Pac-12 title game to San Diego State, then have the committee rank them as the top Group of 6 champion in the final rankings on Dec 6.",
+    "bowlHeadline": "StaffDNA Cure Bowl vs. Georgia Southern Eagles",
+    "bowlDetail": "Tue, Dec 22 · 5:00 p.m. ET, Acrisure Bounce House · Orlando, FL, on ESPN. Line: GASO -10.5, over/under 53.5 (Draft Kings).",
+    "bowlName": "StaffDNA Cure Bowl",
+    "bowlDate": "Tue, Dec 22",
+    "bowlLocation": "Orlando, FL",
+    "playoffStatus": "out",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "2084",
@@ -2607,30 +2835,33 @@ window.CARGARAN_SNAPSHOT = {
    "conference": "MAC",
    "division": null,
    "wins": 9,
-   "losses": 3,
+   "losses": 5,
    "confWins": 7,
    "confLosses": 1,
    "cfpRank": null,
-   "titleStatus": "in",
+   "titleStatus": "eliminated",
    "bowlStatus": "eligible",
-   "playoffStatus": "bubble",
+   "playoffStatus": "out",
    "cargaranRank": 73,
    "cargaranRating": -0.87,
    "path": {
-    "titleStatus": "in",
-    "titleHeadline": "In the MAC title game",
-    "titleDetail": "Buffalo Bulls (9-3) vs. Toledo Rockets — Sat, Dec 5 · 12:00 p.m. ET, Ford Field · Detroit, MI, on ESPN. Win it and Buffalo is the MAC champion. Both clinched on Friday, Nov 27 — Buffalo won at Akron, Toledo won at Ohio on a walk-off field goal. Five MAC teams were alive in the final week.",
+    "titleStatus": "eliminated",
+    "titleHeadline": "Lost the MAC title game",
+    "titleDetail": "Buffalo lost to Toledo Rockets 16-17 in the MAC Championship on Sat, Dec 5 at Ford Field · Detroit, MI.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 9-3 — projected: Famous Idaho Potato Bowl",
-    "bowlDetail": "Buffalo cleared the 6-win standard with room to spare. This is the fallback if Buffalo doesn't win the MAC title game. The projection follows the MAC's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": "Famous Idaho Potato Bowl",
-    "bowlDate": "Mon, Dec 21",
-    "bowlLocation": "Boise, ID",
-    "playoffStatus": "bubble",
-    "playoffHeadline": "Alive — needs the title and the Group of 6 bid",
-    "playoffDetail": "The Group of 6 sends its highest-ranked champion to the playoff, and that bid currently projects to Boise State. Buffalo's path: win the MAC title game and have Boise State lose the Pac-12 title game to San Diego State, then have the committee rank them as the top Group of 6 champion in the final rankings on Dec 6.",
+    "bowlHeadline": "Frisco Football Classic vs. North Texas Mean Green",
+    "bowlDetail": "Buffalo lost to North Texas Mean Green 35-44.",
+    "bowlName": "Frisco Football Classic",
+    "bowlDate": "Tue, Dec 15",
+    "bowlLocation": "Frisco, TX",
+    "playoffStatus": "out",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "193",
@@ -2651,19 +2882,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -0.86,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The MAC championship game is set — Buffalo Bulls vs. Toledo Rockets, Sat, Dec 5 · 12:00 p.m. ET in Detroit, MI. Miami OH finished 8-4 (6-2 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the MAC title game",
+    "titleDetail": "Toledo Rockets won the MAC title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 8-4 — ESPN Events pool / at-large",
-    "bowlDetail": "Miami OH cleared the 6-win standard with room to spare. The projection follows the MAC's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": null,
-    "bowlDate": null,
-    "bowlLocation": null,
+    "bowlHeadline": "Sanders Grossman Law Puerto Rico Bowl vs. Delaware Blue Hens",
+    "bowlDetail": "Tue, Dec 22 · 1:30 p.m. ET, Juan Ramón Loubriel Stadium · Bayamon, on ESPN. Line: DEL -3, over/under 55.5 (Draft Kings).",
+    "bowlName": "Sanders Grossman Law Puerto Rico Bowl",
+    "bowlDate": "Tue, Dec 22",
+    "bowlLocation": "Bayamon",
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Miami OH isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "195",
@@ -2684,19 +2918,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -1.92,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The MAC championship game is set — Buffalo Bulls vs. Toledo Rockets, Sat, Dec 5 · 12:00 p.m. ET in Detroit, MI. Ohio finished 8-4 (6-2 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the MAC title game",
+    "titleDetail": "Toledo Rockets won the MAC title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 8-4 — ESPN Events pool / at-large",
-    "bowlDetail": "Ohio cleared the 6-win standard with room to spare. The projection follows the MAC's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": null,
-    "bowlDate": null,
-    "bowlLocation": null,
+    "bowlHeadline": "Snoop Dogg Arizona Bowl vs. North Dakota State Bison",
+    "bowlDetail": "Sat, Jan 2 · 4:30 p.m. ET, Casino Del Sol Stadium · Tucson, AZ, on CW. Line: NDSU -10.5, over/under 44.5 (Draft Kings).",
+    "bowlName": "Snoop Dogg Arizona Bowl",
+    "bowlDate": "Sat, Jan 2",
+    "bowlLocation": "Tucson, AZ",
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Ohio isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "2711",
@@ -2717,19 +2954,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": 0.81,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The MAC championship game is set — Buffalo Bulls vs. Toledo Rockets, Sat, Dec 5 · 12:00 p.m. ET in Detroit, MI. W Michigan finished 8-4 (6-2 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the MAC title game",
+    "titleDetail": "Toledo Rockets won the MAC title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 8-4 — ESPN Events pool / at-large",
-    "bowlDetail": "W Michigan cleared the 6-win standard with room to spare. The projection follows the MAC's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": null,
-    "bowlDate": null,
-    "bowlLocation": null,
+    "bowlHeadline": "Famous Idaho Potato Bowl vs. Texas State Bobcats",
+    "bowlDetail": "Mon, Dec 21 · 2:30 p.m. ET, Albertsons Stadium · Boise, ID, on ESPN. Line: TXST -13.5, over/under 56.5 (Draft Kings).",
+    "bowlName": "Famous Idaho Potato Bowl",
+    "bowlDate": "Mon, Dec 21",
+    "bowlLocation": "Boise, ID",
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "W Michigan isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "2117",
@@ -2750,19 +2990,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -3.25,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The MAC championship game is set — Buffalo Bulls vs. Toledo Rockets, Sat, Dec 5 · 12:00 p.m. ET in Detroit, MI. C Michigan finished 6-6 (4-4 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the MAC title game",
+    "titleDetail": "Toledo Rockets won the MAC title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 6-6 — ESPN Events pool / at-large",
-    "bowlDetail": "C Michigan cleared the 6-win standard with room to spare. The projection follows the MAC's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": null,
-    "bowlDate": null,
-    "bowlLocation": null,
+    "bowlHeadline": "68 Ventures Bowl vs. Marshall Thundering Herd",
+    "bowlDetail": "Sat, Dec 26 · 5:30 p.m. ET, Hancock Whitney Stadium · Mobile, AL, on ESPN. Line: MRSH -3.5, over/under 47.5 (Draft Kings).",
+    "bowlName": "68 Ventures Bowl",
+    "bowlDate": "Sat, Dec 26",
+    "bowlLocation": "Mobile, AL",
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "C Michigan isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "113",
@@ -2777,25 +3020,28 @@ window.CARGARAN_SNAPSHOT = {
    "confLosses": 5,
    "cfpRank": null,
    "titleStatus": "eliminated",
-   "bowlStatus": "eligible",
+   "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 109,
    "cargaranRating": -4.7,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The MAC championship game is set — Buffalo Bulls vs. Toledo Rockets, Sat, Dec 5 · 12:00 p.m. ET in Detroit, MI. UMass finished 6-6 (3-5 in conference play), and with the regular season complete there's no path left this year.",
-    "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 6-6 — ESPN Events pool / at-large",
-    "bowlDetail": "UMass cleared the 6-win standard with room to spare. The projection follows the MAC's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
+    "titleHeadline": "Not in the MAC title game",
+    "titleDetail": "Toledo Rockets won the MAC title.",
+    "bowlStatus": "out",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 6-6 — bowl-eligible but not selected.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "UMass isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "2199",
@@ -2810,25 +3056,28 @@ window.CARGARAN_SNAPSHOT = {
    "confLosses": 4,
    "cfpRank": null,
    "titleStatus": "eliminated",
-   "bowlStatus": "bubble",
+   "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 123,
    "cargaranRating": -7.16,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The MAC championship game is set — Buffalo Bulls vs. Toledo Rockets, Sat, Dec 5 · 12:00 p.m. ET in Detroit, MI. E Michigan finished 5-7 (4-4 in conference play), and with the regular season complete there's no path left this year.",
-    "bowlStatus": "bubble",
-    "bowlHeadline": "On the bubble at 5-7 — needs the backfill",
-    "bowlDetail": "Five wins is one short of the standard, so E Michigan needs help: if the 36 bowls can't all fill with 6-win teams, 5-7 teams get the call. New for 2026, those backfill picks are no longer made in APR order — bowls and conferences choose among qualifying 5-7 alternates, so there's no published line to watch. It resolves on Selection Sunday, Dec 6.",
+    "titleHeadline": "Not in the MAC title game",
+    "titleDetail": "Toledo Rockets won the MAC title.",
+    "bowlStatus": "out",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 5-7.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "E Michigan isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "189",
@@ -2849,19 +3098,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -7.7,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The MAC championship game is set — Buffalo Bulls vs. Toledo Rockets, Sat, Dec 5 · 12:00 p.m. ET in Detroit, MI. Bowling Green finished 3-9 (3-5 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the MAC title game",
+    "titleDetail": "Toledo Rockets won the MAC title.",
     "bowlStatus": "out",
-    "bowlHeadline": "Out at 3-9",
-    "bowlDetail": "Bowling Green finished 3-9, short of the 6-win eligibility standard, with the regular season complete. The postseason is out of reach this year.",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 3-9.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Bowling Green isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "2309",
@@ -2882,19 +3134,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -9.8,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The MAC championship game is set — Buffalo Bulls vs. Toledo Rockets, Sat, Dec 5 · 12:00 p.m. ET in Detroit, MI. Kent State finished 3-9 (2-6 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the MAC title game",
+    "titleDetail": "Toledo Rockets won the MAC title.",
     "bowlStatus": "out",
-    "bowlHeadline": "Out at 3-9",
-    "bowlDetail": "Kent State finished 3-9, short of the 6-win eligibility standard, with the regular season complete. The postseason is out of reach this year.",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 3-9.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Kent State isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "2050",
@@ -2915,19 +3170,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -8.25,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The MAC championship game is set — Buffalo Bulls vs. Toledo Rockets, Sat, Dec 5 · 12:00 p.m. ET in Detroit, MI. Ball State finished 3-9 (2-6 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the MAC title game",
+    "titleDetail": "Toledo Rockets won the MAC title.",
     "bowlStatus": "out",
-    "bowlHeadline": "Out at 3-9",
-    "bowlDetail": "Ball State finished 3-9, short of the 6-win eligibility standard, with the regular season complete. The postseason is out of reach this year.",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 3-9.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Ball State isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "16",
@@ -2937,7 +3195,7 @@ window.CARGARAN_SNAPSHOT = {
    "conference": "MAC",
    "division": null,
    "wins": 2,
-   "losses": 9,
+   "losses": 10,
    "confWins": 1,
    "confLosses": 7,
    "cfpRank": null,
@@ -2948,19 +3206,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -12.77,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The MAC championship game is set — Buffalo Bulls vs. Toledo Rockets, Sat, Dec 5 · 12:00 p.m. ET in Detroit, MI. Sacramento St finished 2-9 (1-7 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the MAC title game",
+    "titleDetail": "Toledo Rockets won the MAC title.",
     "bowlStatus": "out",
-    "bowlHeadline": "Out at 2-9",
-    "bowlDetail": "Sacramento St finished 2-9, short of the 6-win eligibility standard, with the regular season complete. The postseason is out of reach this year.",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 2-10.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Sacramento St isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "2006",
@@ -2981,19 +3242,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -11.14,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The MAC championship game is set — Buffalo Bulls vs. Toledo Rockets, Sat, Dec 5 · 12:00 p.m. ET in Detroit, MI. Akron finished 2-10 (1-7 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the MAC title game",
+    "titleDetail": "Toledo Rockets won the MAC title.",
     "bowlStatus": "out",
-    "bowlHeadline": "Out at 2-10",
-    "bowlDetail": "Akron finished 2-10, short of the 6-win eligibility standard, with the regular season complete. The postseason is out of reach this year.",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 2-10.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Akron isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "167",
@@ -3002,31 +3266,34 @@ window.CARGARAN_SNAPSHOT = {
    "abbr": "UNM",
    "conference": "Mountain West",
    "division": null,
-   "wins": 10,
+   "wins": 11,
    "losses": 2,
    "confWins": 7,
    "confLosses": 1,
    "cfpRank": null,
    "titleStatus": "in",
    "bowlStatus": "eligible",
-   "playoffStatus": "bubble",
+   "playoffStatus": "out",
    "cargaranRank": 24,
    "cargaranRating": 5.95,
    "path": {
     "titleStatus": "in",
-    "titleHeadline": "In the Mountain West title game",
-    "titleDetail": "New Mexico Lobos (10-2) vs. TBD — Fri, Dec 4 · 9:00 p.m. ET, University Stadium · Albuquerque, NM, on FOX. Win it and New Mexico is the Mountain West champion. New Mexico clinched the top spot and hosting rights — its first Mountain West title-game appearance ever. The visitor comes out of a three-way 6-2 tie (North Dakota State, Wyoming, UNLV) decided by the conference's computer-rankings tiebreaker, to be announced Sunday, Nov 29. Public metrics favor North Dakota State, but the league has not confirmed it.",
+    "titleHeadline": "Mountain West champion",
+    "titleDetail": "New Mexico beat North Dakota State Bison 30-27 in the Mountain West Championship on Fri, Dec 4 at University Stadium (NM) · Albuquerque, NM.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 10-2 — projected: Snoop Dogg Arizona Bowl",
-    "bowlDetail": "New Mexico cleared the 6-win standard with room to spare. This is the fallback if New Mexico doesn't win the Mountain West title game. The projection follows the Mountain West's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": "Snoop Dogg Arizona Bowl",
-    "bowlDate": "Sat, Jan 2",
-    "bowlLocation": "Tucson, AZ",
-    "playoffStatus": "bubble",
-    "playoffHeadline": "Alive — needs the title and the Group of 6 bid",
-    "playoffDetail": "The Group of 6 sends its highest-ranked champion to the playoff, and that bid currently projects to Boise State. New Mexico's path: win the Mountain West title game and have Boise State lose the Pac-12 title game to San Diego State, then have the committee rank them as the top Group of 6 champion in the final rankings on Dec 6.",
+    "bowlHeadline": "Frisco Bowl vs. Liberty Flames",
+    "bowlDetail": "Wed, Dec 23 · 9:00 p.m. ET, Ford Center At The Star · Frisco, TX, on ESPN. Line: LIB -3, over/under 44.5 (Draft Kings).",
+    "bowlName": "Frisco Bowl",
+    "bowlDate": "Wed, Dec 23",
+    "bowlLocation": "Frisco, TX",
+    "playoffStatus": "out",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": 25,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "2449",
@@ -3036,30 +3303,33 @@ window.CARGARAN_SNAPSHOT = {
    "conference": "Mountain West",
    "division": null,
    "wins": 10,
-   "losses": 2,
+   "losses": 3,
    "confWins": 6,
    "confLosses": 2,
    "cfpRank": null,
-   "titleStatus": "pending",
+   "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 37,
    "cargaranRating": 4.16,
    "path": {
-    "titleStatus": "pending",
-    "titleHeadline": "Alive — waiting on the Mountain West tiebreaker",
-    "titleDetail": "North Dakota State Bison finished 6-2 in Mountain West play, tied with UNLV and Wyoming for the second title-game spot. The league breaks the tie with its computer-rankings formula and announces New Mexico's opponent Sunday morning, Nov 29. Public metrics favor North Dakota State, but nothing is confirmed. The game: Fri, Dec 4 · 9:00 p.m. ET, University Stadium · Albuquerque, NM, on FOX.",
+    "titleStatus": "eliminated",
+    "titleHeadline": "Lost the Mountain West title game",
+    "titleDetail": "N Dakota St lost to New Mexico Lobos 27-30 in the Mountain West Championship on Fri, Dec 4 at University Stadium (NM) · Albuquerque, NM.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 10-2 — projected: Famous Idaho Potato Bowl",
-    "bowlDetail": "N Dakota St cleared the 6-win standard with room to spare. The projection follows the Mountain West's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": "Famous Idaho Potato Bowl",
-    "bowlDate": "Mon, Dec 21",
-    "bowlLocation": "Boise, ID",
+    "bowlHeadline": "Snoop Dogg Arizona Bowl vs. Ohio Bobcats",
+    "bowlDetail": "Sat, Jan 2 · 4:30 p.m. ET, Casino Del Sol Stadium · Tucson, AZ, on CW. Line: NDSU -10.5, over/under 44.5 (Draft Kings).",
+    "bowlName": "Snoop Dogg Arizona Bowl",
+    "bowlDate": "Sat, Jan 2",
+    "bowlLocation": "Tucson, AZ",
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "N Dakota St isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "2005",
@@ -3080,19 +3350,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": 1.26,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Mountain West championship game is set — TBD vs. New Mexico Lobos, Fri, Dec 4 · 9:00 p.m. ET in Albuquerque, NM. Air Force finished 9-3 (5-3 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the Mountain West title game",
+    "titleDetail": "New Mexico Lobos won the Mountain West title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 9-3 — projected: Isleta New Mexico Bowl",
-    "bowlDetail": "Air Force cleared the 6-win standard with room to spare. The projection follows the Mountain West's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": "Isleta New Mexico Bowl",
-    "bowlDate": "Thu, Dec 24",
-    "bowlLocation": "Albuquerque, NM",
+    "bowlHeadline": "Lockheed Martin Armed Forces Bowl vs. UTSA Roadrunners",
+    "bowlDetail": "Wed, Dec 23 · 5:30 p.m. ET, Amon G. Carter Stadium · Fort Worth, TX, on ESPN. Line: AF -9.5, over/under 54.5 (Draft Kings).",
+    "bowlName": "Lockheed Martin Armed Forces Bowl",
+    "bowlDate": "Wed, Dec 23",
+    "bowlLocation": "Fort Worth, TX",
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Air Force isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "2439",
@@ -3101,31 +3374,34 @@ window.CARGARAN_SNAPSHOT = {
    "abbr": "UNLV",
    "conference": "Mountain West",
    "division": null,
-   "wins": 7,
+   "wins": 8,
    "losses": 4,
    "confWins": 5,
    "confLosses": 2,
    "cfpRank": null,
-   "titleStatus": "pending",
+   "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 69,
    "cargaranRating": -0.38,
    "path": {
-    "titleStatus": "pending",
-    "titleHeadline": "Alive — waiting on the Mountain West tiebreaker",
-    "titleDetail": "UNLV Rebels finished 6-2 in Mountain West play, tied with North Dakota State and Wyoming for the second title-game spot. The league breaks the tie with its computer-rankings formula and announces New Mexico's opponent Sunday morning, Nov 29. Public metrics favor North Dakota State, but nothing is confirmed. The game: Fri, Dec 4 · 9:00 p.m. ET, University Stadium · Albuquerque, NM, on FOX.",
+    "titleStatus": "eliminated",
+    "titleHeadline": "Not in the Mountain West title game",
+    "titleDetail": "New Mexico Lobos won the Mountain West title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 7-4 — projected: SDCCU Poinsettia Bowl",
-    "bowlDetail": "UNLV cleared the 6-win standard with room to spare. The projection follows the Mountain West's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": "SDCCU Poinsettia Bowl",
-    "bowlDate": "Wed, Dec 23",
-    "bowlLocation": "San Diego, CA",
+    "bowlHeadline": "Sheraton Hawaiʻi Bowl vs. San Diego State Aztecs",
+    "bowlDetail": "Thu, Dec 24 · 7:00 p.m. ET, Clarence T.C. Ching Athletics Complex · Honolulu, HI, on ESPN. Line: UNLV -2.5, over/under 51.5 (Draft Kings).",
+    "bowlName": "Sheraton Hawaiʻi Bowl",
+    "bowlDate": "Thu, Dec 24",
+    "bowlLocation": "Honolulu, HI",
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "UNLV isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "2751",
@@ -3139,26 +3415,29 @@ window.CARGARAN_SNAPSHOT = {
    "confWins": 6,
    "confLosses": 2,
    "cfpRank": null,
-   "titleStatus": "pending",
+   "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 94,
    "cargaranRating": -2.93,
    "path": {
-    "titleStatus": "pending",
-    "titleHeadline": "Alive — waiting on the Mountain West tiebreaker",
-    "titleDetail": "Wyoming Cowboys finished 6-2 in Mountain West play, tied with North Dakota State and UNLV for the second title-game spot. The league breaks the tie with its computer-rankings formula and announces New Mexico's opponent Sunday morning, Nov 29. Public metrics favor North Dakota State, but nothing is confirmed. The game: Fri, Dec 4 · 9:00 p.m. ET, University Stadium · Albuquerque, NM, on FOX.",
+    "titleStatus": "eliminated",
+    "titleHeadline": "Not in the Mountain West title game",
+    "titleDetail": "New Mexico Lobos won the Mountain West title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 7-5 — projected: Sheraton Hawai'i Bowl",
-    "bowlDetail": "Wyoming cleared the 6-win standard with room to spare. The projection follows the Mountain West's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": "Sheraton Hawai'i Bowl",
+    "bowlHeadline": "Isleta New Mexico Bowl vs. Tulane Green Wave",
+    "bowlDetail": "Thu, Dec 24 · 2:30 p.m. ET, University Stadium (NM) · Albuquerque, NM, on ESPN. Line: WYO -2.5, over/under 45.5 (Draft Kings).",
+    "bowlName": "Isleta New Mexico Bowl",
     "bowlDate": "Thu, Dec 24",
-    "bowlLocation": "Honolulu, HI",
+    "bowlLocation": "Albuquerque, NM",
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Wyoming isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "2440",
@@ -3168,30 +3447,33 @@ window.CARGARAN_SNAPSHOT = {
    "conference": "Mountain West",
    "division": null,
    "wins": 5,
-   "losses": 6,
+   "losses": 7,
    "confWins": 4,
    "confLosses": 3,
    "cfpRank": null,
    "titleStatus": "eliminated",
-   "bowlStatus": "bubble",
+   "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 104,
    "cargaranRating": -3.56,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Mountain West championship game is set — TBD vs. New Mexico Lobos, Fri, Dec 4 · 9:00 p.m. ET in Albuquerque, NM. Nevada finished 5-6 (4-3 in conference play), and with the regular season complete there's no path left this year.",
-    "bowlStatus": "bubble",
-    "bowlHeadline": "On the bubble at 5-6 — needs the backfill",
-    "bowlDetail": "Five wins is one short of the standard, so Nevada needs help: if the 36 bowls can't all fill with 6-win teams, 5-7 teams get the call. New for 2026, those backfill picks are no longer made in APR order — bowls and conferences choose among qualifying 5-7 alternates, so there's no published line to watch. It resolves on Selection Sunday, Dec 6.",
+    "titleHeadline": "Not in the Mountain West title game",
+    "titleDetail": "New Mexico Lobos won the Mountain West title.",
+    "bowlStatus": "out",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 5-7.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Nevada isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "23",
@@ -3212,19 +3494,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -5.09,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Mountain West championship game is set — TBD vs. New Mexico Lobos, Fri, Dec 4 · 9:00 p.m. ET in Albuquerque, NM. San José St finished 5-8 (3-5 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the Mountain West title game",
+    "titleDetail": "New Mexico Lobos won the Mountain West title.",
     "bowlStatus": "out",
-    "bowlHeadline": "Out at 5-8",
-    "bowlDetail": "San José St finished 5-8, short of the 6-win eligibility standard and outside the 5-7 backfill pool, with the regular season complete. The postseason is out of reach this year.",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 5-8.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "San José St isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "62",
@@ -3233,7 +3518,7 @@ window.CARGARAN_SNAPSHOT = {
    "abbr": "HAW",
    "conference": "Mountain West",
    "division": null,
-   "wins": 3,
+   "wins": 4,
    "losses": 8,
    "confWins": 2,
    "confLosses": 6,
@@ -3245,19 +3530,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -6.85,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Mountain West championship game is set — TBD vs. New Mexico Lobos, Fri, Dec 4 · 9:00 p.m. ET in Albuquerque, NM. Hawai'i finished 3-8 (2-6 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the Mountain West title game",
+    "titleDetail": "New Mexico Lobos won the Mountain West title.",
     "bowlStatus": "out",
-    "bowlHeadline": "Out at 3-8",
-    "bowlDetail": "Hawai'i finished 3-8, short of the 6-win eligibility standard, with the regular season complete. The postseason is out of reach this year.",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 4-8.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Hawai'i isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "2459",
@@ -3278,19 +3566,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -11.69,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Mountain West championship game is set — TBD vs. New Mexico Lobos, Fri, Dec 4 · 9:00 p.m. ET in Albuquerque, NM. N Illinois finished 1-11 (1-7 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the Mountain West title game",
+    "titleDetail": "New Mexico Lobos won the Mountain West title.",
     "bowlStatus": "out",
-    "bowlHeadline": "Out at 1-11",
-    "bowlDetail": "N Illinois finished 1-11, short of the 6-win eligibility standard, with the regular season complete. The postseason is out of reach this year.",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 1-11.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "N Illinois isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "2638",
@@ -3311,19 +3602,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -13.49,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Mountain West championship game is set — TBD vs. New Mexico Lobos, Fri, Dec 4 · 9:00 p.m. ET in Albuquerque, NM. UTEP finished 1-11 (0-8 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the Mountain West title game",
+    "titleDetail": "New Mexico Lobos won the Mountain West title.",
     "bowlStatus": "out",
-    "bowlHeadline": "Out at 1-11",
-    "bowlDetail": "UTEP finished 1-11, short of the 6-win eligibility standard, with the regular season complete. The postseason is out of reach this year.",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 1-11.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "UTEP isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "68",
@@ -3332,7 +3626,7 @@ window.CARGARAN_SNAPSHOT = {
    "abbr": "BOIS",
    "conference": "Pac-12",
    "division": null,
-   "wins": 10,
+   "wins": 11,
    "losses": 2,
    "confWins": 6,
    "confLosses": 1,
@@ -3344,19 +3638,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": 7.11,
    "path": {
     "titleStatus": "in",
-    "titleHeadline": "In the Pac-12 title game",
-    "titleDetail": "Boise State Broncos (10-2) vs. San Diego State Aztecs — Fri, Dec 4 · 8:00 p.m. ET, Albertsons Stadium · Boise, ID, on CBS. Win it and Boise St is the Pac-12 champion. Hosted by Boise State. A rematch of San Diego State's 22-20 upset at Boise on Nov 21 — the win that put the Aztecs in on the head-to-head tiebreaker over Texas State.",
+    "titleHeadline": "Pac-12 champion",
+    "titleDetail": "Boise St beat San Diego State Aztecs 28-17 in the Pac-12 Championship on Fri, Dec 4 at Albertsons Stadium · Boise, ID.",
     "bowlStatus": "playoff",
-    "bowlHeadline": "Playoff-bound — off the bowl board",
-    "bowlDetail": "Teams in the CFP field don't take a regular bowl slot. Boise St's postseason runs through the playoff: first round Dec 18-19 on campus, then the New Year's Six quarterfinals (Fiesta Dec 30; Cotton, Rose, Peach Jan 1).",
-    "bowlName": null,
-    "bowlDate": null,
-    "bowlLocation": null,
+    "bowlHeadline": "In the College Football Playoff",
+    "bowlDetail": "Next: First Round vs. No. 5 Texas Longhorns — Sat, Dec 19 · 3:30 p.m. ET, DKR-Texas Memorial Stadium · Austin, TX, on TNT. Line: TEX -18.5, over/under 51.5 (Draft Kings).",
+    "bowlName": "CFP First Round",
+    "bowlDate": "Sat, Dec 19",
+    "bowlLocation": "Austin, TX",
     "playoffStatus": "in",
-    "playoffHeadline": "In the projected field — No. 12 seed",
-    "playoffDetail": "Group of 6 auto bid (highest-ranked G6 team) · at No. 5 Tennessee. The projection is built on the Nov 24 committee rankings; the Dec 1 release and the Dec 4-5 title games set the final bracket on Selection Sunday, Dec 6.",
+    "playoffHeadline": "No. 12 seed in the College Football Playoff",
+    "playoffDetail": "Next: First Round vs. No. 5 Texas Longhorns — Sat, Dec 19 · 3:30 p.m. ET, DKR-Texas Memorial Stadium · Austin, TX, on TNT. Line: TEX -18.5, over/under 51.5 (Draft Kings).",
     "playoffSeed": 12
-   }
+   },
+   "apRank": 21,
+   "coachesRank": 23,
+   "playoffSeed": 12
   },
   {
    "id": "326",
@@ -3366,7 +3663,7 @@ window.CARGARAN_SNAPSHOT = {
    "conference": "Pac-12",
    "division": null,
    "wins": 7,
-   "losses": 4,
+   "losses": 5,
    "confWins": 5,
    "confLosses": 2,
    "cfpRank": null,
@@ -3377,19 +3674,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": 3.78,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Pac-12 championship game is set — San Diego State Aztecs vs. Boise State Broncos, Fri, Dec 4 · 8:00 p.m. ET in Boise, ID. Texas St finished 7-4 (5-2 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the Pac-12 title game",
+    "titleDetail": "Boise State Broncos won the Pac-12 title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 7-4 — projected: SDCCU Poinsettia Bowl",
-    "bowlDetail": "Texas St cleared the 6-win standard with room to spare. The projection follows the Pac-12's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": "SDCCU Poinsettia Bowl",
-    "bowlDate": "Wed, Dec 23",
-    "bowlLocation": "San Diego, CA",
+    "bowlHeadline": "Famous Idaho Potato Bowl vs. Western Michigan Broncos",
+    "bowlDetail": "Mon, Dec 21 · 2:30 p.m. ET, Albertsons Stadium · Boise, ID, on ESPN. Line: TXST -13.5, over/under 56.5 (Draft Kings).",
+    "bowlName": "Famous Idaho Potato Bowl",
+    "bowlDate": "Mon, Dec 21",
+    "bowlLocation": "Boise, ID",
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Texas St isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "204",
@@ -3398,7 +3698,7 @@ window.CARGARAN_SNAPSHOT = {
    "abbr": "ORST",
    "conference": "Pac-12",
    "division": null,
-   "wins": 6,
+   "wins": 7,
    "losses": 5,
    "confWins": 4,
    "confLosses": 3,
@@ -3410,19 +3710,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": 1.93,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Pac-12 championship game is set — San Diego State Aztecs vs. Boise State Broncos, Fri, Dec 4 · 8:00 p.m. ET in Boise, ID. Oregon St finished 6-5 (4-3 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the Pac-12 title game",
+    "titleDetail": "Boise State Broncos won the Pac-12 title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 6-5 — ESPN Events pool / at-large",
-    "bowlDetail": "Oregon St cleared the 6-win standard with room to spare. The projection follows the Pac-12's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": null,
-    "bowlDate": null,
-    "bowlLocation": null,
+    "bowlHeadline": "San Diego County Credit Union Poinsettia Bowl vs. Stanford Cardinal",
+    "bowlDetail": "Wed, Dec 23 · 7:30 p.m. ET, Snapdragon Stadium · San Diego, CA, on CW. Line: ORST -2.5, over/under 66.5 (Draft Kings).",
+    "bowlName": "San Diego County Credit Union Poinsettia Bowl",
+    "bowlDate": "Wed, Dec 23",
+    "bowlLocation": "San Diego, CA",
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Oregon St isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "278",
@@ -3431,8 +3734,8 @@ window.CARGARAN_SNAPSHOT = {
    "abbr": "FRES",
    "conference": "Pac-12",
    "division": null,
-   "wins": 6,
-   "losses": 5,
+   "wins": 7,
+   "losses": 6,
    "confWins": 3,
    "confLosses": 4,
    "cfpRank": null,
@@ -3443,19 +3746,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": 1.37,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Pac-12 championship game is set — San Diego State Aztecs vs. Boise State Broncos, Fri, Dec 4 · 8:00 p.m. ET in Boise, ID. Fresno St finished 6-5 (3-4 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the Pac-12 title game",
+    "titleDetail": "Boise State Broncos won the Pac-12 title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 6-5 — ESPN Events pool / at-large",
-    "bowlDetail": "Fresno St cleared the 6-win standard with room to spare. The projection follows the Pac-12's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": null,
-    "bowlDate": null,
-    "bowlLocation": null,
+    "bowlHeadline": "TransPerfect San Juan Bowl vs. South Alabama Jaguars",
+    "bowlDetail": "Fresno St beat South Alabama Jaguars 38-7.",
+    "bowlName": "TransPerfect San Juan Bowl",
+    "bowlDate": "Wed, Dec 16",
+    "bowlLocation": "San Juan",
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Fresno St isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "21",
@@ -3465,30 +3771,33 @@ window.CARGARAN_SNAPSHOT = {
    "conference": "Pac-12",
    "division": null,
    "wins": 6,
-   "losses": 6,
+   "losses": 7,
    "confWins": 5,
    "confLosses": 2,
    "cfpRank": null,
-   "titleStatus": "in",
+   "titleStatus": "eliminated",
    "bowlStatus": "eligible",
-   "playoffStatus": "bubble",
+   "playoffStatus": "out",
    "cargaranRank": 97,
    "cargaranRating": -3.2,
    "path": {
-    "titleStatus": "in",
-    "titleHeadline": "In the Pac-12 title game",
-    "titleDetail": "San Diego State Aztecs (6-6) vs. Boise State Broncos — Fri, Dec 4 · 8:00 p.m. ET, Albertsons Stadium · Boise, ID, on CBS. Win it and San Diego St is the Pac-12 champion. Hosted by Boise State. A rematch of San Diego State's 22-20 upset at Boise on Nov 21 — the win that put the Aztecs in on the head-to-head tiebreaker over Texas State.",
+    "titleStatus": "eliminated",
+    "titleHeadline": "Lost the Pac-12 title game",
+    "titleDetail": "San Diego St lost to Boise State Broncos 17-28 in the Pac-12 Championship on Fri, Dec 4 at Albertsons Stadium · Boise, ID.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 6-6 — ESPN Events pool / at-large",
-    "bowlDetail": "San Diego St cleared the 6-win standard with room to spare. This is the fallback if San Diego St doesn't win the Pac-12 title game. The projection follows the Pac-12's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": null,
-    "bowlDate": null,
-    "bowlLocation": null,
-    "playoffStatus": "bubble",
-    "playoffHeadline": "Alive — needs the title and the Group of 6 bid",
-    "playoffDetail": "The Group of 6 sends its highest-ranked champion to the playoff, and that bid currently projects to Boise State. San Diego St's path: win the Pac-12 title game — which means beating Boise State head-to-head, then have the committee rank them as the top Group of 6 champion in the final rankings on Dec 6.",
+    "bowlHeadline": "Sheraton Hawaiʻi Bowl vs. UNLV Rebels",
+    "bowlDetail": "Thu, Dec 24 · 7:00 p.m. ET, Clarence T.C. Ching Athletics Complex · Honolulu, HI, on ESPN. Line: UNLV -2.5, over/under 51.5 (Draft Kings).",
+    "bowlName": "Sheraton Hawaiʻi Bowl",
+    "bowlDate": "Thu, Dec 24",
+    "bowlLocation": "Honolulu, HI",
+    "playoffStatus": "out",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "328",
@@ -3497,7 +3806,7 @@ window.CARGARAN_SNAPSHOT = {
    "abbr": "USU",
    "conference": "Pac-12",
    "division": null,
-   "wins": 4,
+   "wins": 5,
    "losses": 7,
    "confWins": 3,
    "confLosses": 4,
@@ -3509,19 +3818,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -2.93,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Pac-12 championship game is set — San Diego State Aztecs vs. Boise State Broncos, Fri, Dec 4 · 8:00 p.m. ET in Boise, ID. Utah State finished 4-7 (3-4 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the Pac-12 title game",
+    "titleDetail": "Boise State Broncos won the Pac-12 title.",
     "bowlStatus": "out",
-    "bowlHeadline": "Out at 4-7",
-    "bowlDetail": "Utah State finished 4-7, short of the 6-win eligibility standard, with the regular season complete. The postseason is out of reach this year.",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 5-7.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Utah State isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "265",
@@ -3542,19 +3854,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -5.62,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Pac-12 championship game is set — San Diego State Aztecs vs. Boise State Broncos, Fri, Dec 4 · 8:00 p.m. ET in Boise, ID. Washington St finished 3-9 (1-6 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the Pac-12 title game",
+    "titleDetail": "Boise State Broncos won the Pac-12 title.",
     "bowlStatus": "out",
-    "bowlHeadline": "Out at 3-9",
-    "bowlDetail": "Washington St finished 3-9, short of the 6-win eligibility standard, with the regular season complete. The postseason is out of reach this year.",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 3-9.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Washington St isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "36",
@@ -3575,19 +3890,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -8.13,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Pac-12 championship game is set — San Diego State Aztecs vs. Boise State Broncos, Fri, Dec 4 · 8:00 p.m. ET in Boise, ID. Colorado St finished 3-9 (1-6 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the Pac-12 title game",
+    "titleDetail": "Boise State Broncos won the Pac-12 title.",
     "bowlStatus": "out",
-    "bowlHeadline": "Out at 3-9",
-    "bowlDetail": "Colorado St finished 3-9, short of the 6-win eligibility standard, with the regular season complete. The postseason is out of reach this year.",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 3-9.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Colorado St isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "61",
@@ -3596,7 +3914,7 @@ window.CARGARAN_SNAPSHOT = {
    "abbr": "UGA",
    "conference": "SEC",
    "division": null,
-   "wins": 11,
+   "wins": 12,
    "losses": 1,
    "confWins": 8,
    "confLosses": 1,
@@ -3608,19 +3926,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": 14.61,
    "path": {
     "titleStatus": "in",
-    "titleHeadline": "In the SEC title game",
-    "titleDetail": "Georgia Bulldogs (11-1) vs. Texas Longhorns — Sat, Dec 5 · 4:00 p.m. ET, Mercedes-Benz Stadium · Atlanta, GA, on ABC. Win it and Georgia is the SEC champion. Georgia clinched with a Week 12 win over South Carolina. Texas got in Friday by beating Texas A&M 16-6 after Ole Miss's win over Mississippi State made a Texas win decisive on tiebreakers.",
+    "titleHeadline": "SEC champion",
+    "titleDetail": "Georgia beat Texas Longhorns 34-17 in the SEC Championship on Sat, Dec 5 at Mercedes-Benz Stadium · Atlanta, GA.",
     "bowlStatus": "playoff",
-    "bowlHeadline": "Playoff-bound — off the bowl board",
-    "bowlDetail": "Teams in the CFP field don't take a regular bowl slot. Georgia's postseason runs through the playoff: first round Dec 18-19 on campus, then the New Year's Six quarterfinals (Fiesta Dec 30; Cotton, Rose, Peach Jan 1).",
-    "bowlName": null,
-    "bowlDate": null,
-    "bowlLocation": null,
+    "bowlHeadline": "In the College Football Playoff",
+    "bowlDetail": "Next: Quarterfinal at the Chick-fil-A Peach Bowl vs. the first-round winner — Fri, Jan 1 · 4:00 p.m. ET, Mercedes-Benz Stadium · Atlanta, GA, on ABC, ESPN.",
+    "bowlName": "CFP Quarterfinal at the Chick-fil-A Peach Bowl",
+    "bowlDate": "Fri, Jan 1",
+    "bowlLocation": "Atlanta, GA",
     "playoffStatus": "in",
-    "playoffHeadline": "In the projected field — No. 1 seed",
-    "playoffDetail": "First-round bye. The projection is built on the Nov 24 committee rankings; the Dec 1 release and the Dec 4-5 title games set the final bracket on Selection Sunday, Dec 6.",
+    "playoffHeadline": "No. 1 seed in the College Football Playoff · first-round bye",
+    "playoffDetail": "Next: Quarterfinal at the Chick-fil-A Peach Bowl vs. the first-round winner — Fri, Jan 1 · 4:00 p.m. ET, Mercedes-Benz Stadium · Atlanta, GA, on ABC, ESPN.",
     "playoffSeed": 1
-   }
+   },
+   "apRank": 1,
+   "coachesRank": 1,
+   "playoffSeed": 1
   },
   {
    "id": "251",
@@ -3630,30 +3951,33 @@ window.CARGARAN_SNAPSHOT = {
    "conference": "SEC",
    "division": null,
    "wins": 10,
-   "losses": 2,
+   "losses": 3,
    "confWins": 7,
    "confLosses": 2,
-   "cfpRank": 3,
-   "titleStatus": "in",
+   "cfpRank": 5,
+   "titleStatus": "eliminated",
    "bowlStatus": "playoff",
    "playoffStatus": "in",
    "cargaranRank": 8,
    "cargaranRating": 10.5,
    "path": {
-    "titleStatus": "in",
-    "titleHeadline": "In the SEC title game",
-    "titleDetail": "Texas Longhorns (10-2) vs. Georgia Bulldogs — Sat, Dec 5 · 4:00 p.m. ET, Mercedes-Benz Stadium · Atlanta, GA, on ABC. Win it and Texas is the SEC champion. Georgia clinched with a Week 12 win over South Carolina. Texas got in Friday by beating Texas A&M 16-6 after Ole Miss's win over Mississippi State made a Texas win decisive on tiebreakers.",
+    "titleStatus": "eliminated",
+    "titleHeadline": "Lost the SEC title game",
+    "titleDetail": "Texas lost to Georgia Bulldogs 17-34 in the SEC Championship on Sat, Dec 5 at Mercedes-Benz Stadium · Atlanta, GA.",
     "bowlStatus": "playoff",
-    "bowlHeadline": "Playoff-bound — off the bowl board",
-    "bowlDetail": "Teams in the CFP field don't take a regular bowl slot. Texas's postseason runs through the playoff: first round Dec 18-19 on campus, then the New Year's Six quarterfinals (Fiesta Dec 30; Cotton, Rose, Peach Jan 1).",
-    "bowlName": null,
-    "bowlDate": null,
-    "bowlLocation": null,
+    "bowlHeadline": "In the College Football Playoff",
+    "bowlDetail": "Next: First Round vs. No. 12 Boise State Broncos — Sat, Dec 19 · 3:30 p.m. ET, DKR-Texas Memorial Stadium · Austin, TX, on TNT. Line: TEX -18.5, over/under 51.5 (Draft Kings).",
+    "bowlName": "CFP First Round",
+    "bowlDate": "Sat, Dec 19",
+    "bowlLocation": "Austin, TX",
     "playoffStatus": "in",
-    "playoffHeadline": "In the projected field — No. 3 seed",
-    "playoffDetail": "First-round bye. The projection is built on the Nov 24 committee rankings; the Dec 1 release and the Dec 4-5 title games set the final bracket on Selection Sunday, Dec 6.",
-    "playoffSeed": 3
-   }
+    "playoffHeadline": "No. 5 seed in the College Football Playoff",
+    "playoffDetail": "Next: First Round vs. No. 12 Boise State Broncos — Sat, Dec 19 · 3:30 p.m. ET, DKR-Texas Memorial Stadium · Austin, TX, on TNT. Line: TEX -18.5, over/under 51.5 (Draft Kings).",
+    "playoffSeed": 5
+   },
+   "apRank": 5,
+   "coachesRank": 8,
+   "playoffSeed": 5
   },
   {
    "id": "2633",
@@ -3666,7 +3990,7 @@ window.CARGARAN_SNAPSHOT = {
    "losses": 2,
    "confWins": 7,
    "confLosses": 2,
-   "cfpRank": 5,
+   "cfpRank": 6,
    "titleStatus": "eliminated",
    "bowlStatus": "playoff",
    "playoffStatus": "in",
@@ -3674,19 +3998,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": 10.93,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The SEC championship game is set — Georgia Bulldogs vs. Texas Longhorns, Sat, Dec 5 · 4:00 p.m. ET in Atlanta, GA. Tennessee finished 10-2 (7-2 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the SEC title game",
+    "titleDetail": "Georgia Bulldogs won the SEC title.",
     "bowlStatus": "playoff",
-    "bowlHeadline": "Playoff-bound — off the bowl board",
-    "bowlDetail": "Teams in the CFP field don't take a regular bowl slot. Tennessee's postseason runs through the playoff: first round Dec 18-19 on campus, then the New Year's Six quarterfinals (Fiesta Dec 30; Cotton, Rose, Peach Jan 1).",
-    "bowlName": null,
-    "bowlDate": null,
-    "bowlLocation": null,
+    "bowlHeadline": "In the College Football Playoff",
+    "bowlDetail": "Next: First Round vs. No. 11 Iowa Hawkeyes — Sat, Dec 19 · 12:00 p.m. ET, Neyland Stadium · Knoxville, TN, on ABC, ESPN. Line: TENN -4.5, over/under 36.5 (Draft Kings).",
+    "bowlName": "CFP First Round",
+    "bowlDate": "Sat, Dec 19",
+    "bowlLocation": "Knoxville, TN",
     "playoffStatus": "in",
-    "playoffHeadline": "In the projected field — No. 5 seed",
-    "playoffDetail": "Hosts No. 12 Boise State · Dec 18-19. The projection is built on the Nov 24 committee rankings; the Dec 1 release and the Dec 4-5 title games set the final bracket on Selection Sunday, Dec 6.",
-    "playoffSeed": 5
-   }
+    "playoffHeadline": "No. 6 seed in the College Football Playoff",
+    "playoffDetail": "Next: First Round vs. No. 11 Iowa Hawkeyes — Sat, Dec 19 · 12:00 p.m. ET, Neyland Stadium · Knoxville, TN, on ABC, ESPN. Line: TENN -4.5, over/under 36.5 (Draft Kings).",
+    "playoffSeed": 6
+   },
+   "apRank": 7,
+   "coachesRank": 5,
+   "playoffSeed": 6
   },
   {
    "id": "333",
@@ -3699,27 +4026,30 @@ window.CARGARAN_SNAPSHOT = {
    "losses": 3,
    "confWins": 6,
    "confLosses": 3,
-   "cfpRank": 6,
+   "cfpRank": 13,
    "titleStatus": "eliminated",
-   "bowlStatus": "playoff",
-   "playoffStatus": "in",
+   "bowlStatus": "eligible",
+   "playoffStatus": "out",
    "cargaranRank": 7,
    "cargaranRating": 10.73,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The SEC championship game is set — Georgia Bulldogs vs. Texas Longhorns, Sat, Dec 5 · 4:00 p.m. ET in Atlanta, GA. Alabama finished 9-3 (6-3 in conference play), and with the regular season complete there's no path left this year.",
-    "bowlStatus": "playoff",
-    "bowlHeadline": "Playoff-bound — off the bowl board",
-    "bowlDetail": "Teams in the CFP field don't take a regular bowl slot. Alabama's postseason runs through the playoff: first round Dec 18-19 on campus, then the New Year's Six quarterfinals (Fiesta Dec 30; Cotton, Rose, Peach Jan 1).",
-    "bowlName": null,
-    "bowlDate": null,
-    "bowlLocation": null,
-    "playoffStatus": "in",
-    "playoffHeadline": "In the projected field — No. 6 seed",
-    "playoffDetail": "Hosts No. 11 Texas Tech · Dec 18-19. The projection is built on the Nov 24 committee rankings; the Dec 1 release and the Dec 4-5 title games set the final bracket on Selection Sunday, Dec 6.",
-    "playoffSeed": 6
-   }
+    "titleHeadline": "Not in the SEC title game",
+    "titleDetail": "Georgia Bulldogs won the SEC title.",
+    "bowlStatus": "eligible",
+    "bowlHeadline": "Union Home Mortgage Gasparilla Bowl vs. Cincinnati Bearcats",
+    "bowlDetail": "Fri, Dec 18 · 2:30 p.m. ET, Raymond James Stadium · Tampa, FL, on ESPN. Line: ALA -16.5, over/under 54.5 (Draft Kings).",
+    "bowlName": "Union Home Mortgage Gasparilla Bowl",
+    "bowlDate": "Fri, Dec 18",
+    "bowlLocation": "Tampa, FL",
+    "playoffStatus": "out",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "No. 13 in the final CFP rankings.",
+    "playoffSeed": null
+   },
+   "apRank": 13,
+   "coachesRank": 13,
+   "playoffSeed": null
   },
   {
    "id": "201",
@@ -3732,7 +4062,7 @@ window.CARGARAN_SNAPSHOT = {
    "losses": 4,
    "confWins": 6,
    "confLosses": 3,
-   "cfpRank": 17,
+   "cfpRank": 14,
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
@@ -3740,19 +4070,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": 4.22,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The SEC championship game is set — Georgia Bulldogs vs. Texas Longhorns, Sat, Dec 5 · 4:00 p.m. ET in Atlanta, GA. Oklahoma finished 8-4 (6-3 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the SEC title game",
+    "titleDetail": "Georgia Bulldogs won the SEC title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 8-4 — projected: Cheez-It Citrus Bowl",
-    "bowlDetail": "Oklahoma cleared the 6-win standard with room to spare. The projection follows the SEC's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": "Cheez-It Citrus Bowl",
+    "bowlHeadline": "Ethos Citrus Bowl vs. Wisconsin Badgers",
+    "bowlDetail": "Sat, Jan 2 · 12:00 p.m. ET, Camping World Stadium · Orlando, FL, on ABC. Line: OU -3, over/under 37.5 (Draft Kings).",
+    "bowlName": "Ethos Citrus Bowl",
     "bowlDate": "Sat, Jan 2",
     "bowlLocation": "Orlando, FL",
     "playoffStatus": "out",
-    "playoffHeadline": "Out — No. 17 isn't close enough",
-    "playoffDetail": "Oklahoma is No. 17 in the Nov 24 rankings with the regular season over and no title game to play. There's no realistic jump into the 12-team field left — the at-large line projects to close well above them.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "No. 14 in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": 17,
+   "coachesRank": 18,
+   "playoffSeed": null
   },
   {
    "id": "57",
@@ -3765,7 +4098,7 @@ window.CARGARAN_SNAPSHOT = {
    "losses": 4,
    "confWins": 5,
    "confLosses": 4,
-   "cfpRank": 20,
+   "cfpRank": 19,
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
@@ -3773,19 +4106,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": 4.61,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The SEC championship game is set — Georgia Bulldogs vs. Texas Longhorns, Sat, Dec 5 · 4:00 p.m. ET in Atlanta, GA. Florida finished 8-4 (5-4 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the SEC title game",
+    "titleDetail": "Georgia Bulldogs won the SEC title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 8-4 — projected: Liberty Mutual Music City Bowl",
-    "bowlDetail": "Florida cleared the 6-win standard with room to spare. The projection follows the SEC's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": "Liberty Mutual Music City Bowl",
-    "bowlDate": "Wed, Dec 30",
-    "bowlLocation": "Nashville, TN",
+    "bowlHeadline": "ReliaQuest Bowl vs. Nebraska Cornhuskers",
+    "bowlDetail": "Thu, Dec 31 · 12:00 p.m. ET, Raymond James Stadium · Tampa, FL, on ESPN. Line: FLA -2.5, over/under 46.5 (Draft Kings).",
+    "bowlName": "ReliaQuest Bowl",
+    "bowlDate": "Thu, Dec 31",
+    "bowlLocation": "Tampa, FL",
     "playoffStatus": "out",
-    "playoffHeadline": "Out — No. 20 isn't close enough",
-    "playoffDetail": "Florida is No. 20 in the Nov 24 rankings with the regular season over and no title game to play. There's no realistic jump into the 12-team field left — the at-large line projects to close well above them.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "No. 19 in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": 18,
+   "coachesRank": 19,
+   "playoffSeed": null
   },
   {
    "id": "145",
@@ -3798,7 +4134,7 @@ window.CARGARAN_SNAPSHOT = {
    "losses": 4,
    "confWins": 5,
    "confLosses": 4,
-   "cfpRank": 22,
+   "cfpRank": 21,
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
@@ -3806,19 +4142,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": 6.88,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The SEC championship game is set — Georgia Bulldogs vs. Texas Longhorns, Sat, Dec 5 · 4:00 p.m. ET in Atlanta, GA. Ole Miss finished 8-4 (5-4 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the SEC title game",
+    "titleDetail": "Georgia Bulldogs won the SEC title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 8-4 — projected: Kinder's Texas Bowl",
-    "bowlDetail": "Ole Miss cleared the 6-win standard with room to spare. The projection follows the SEC's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": "Kinder's Texas Bowl",
+    "bowlHeadline": "Las Vegas Bowl vs. USC Trojans",
+    "bowlDetail": "Thu, Dec 31 · 3:45 p.m. ET, Allegiant Stadium · Las Vegas, NV, on ESPN. Line: USC -1.5, over/under 61.5 (Draft Kings).",
+    "bowlName": "Las Vegas Bowl",
     "bowlDate": "Thu, Dec 31",
-    "bowlLocation": "Houston, TX",
+    "bowlLocation": "Las Vegas, NV",
     "playoffStatus": "out",
-    "playoffHeadline": "Out — No. 22 isn't close enough",
-    "playoffDetail": "Ole Miss is No. 22 in the Nov 24 rankings with the regular season over and no title game to play. There's no realistic jump into the 12-team field left — the at-large line projects to close well above them.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "No. 21 in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": 24,
+   "coachesRank": 17,
+   "playoffSeed": null
   },
   {
    "id": "2",
@@ -3831,7 +4170,7 @@ window.CARGARAN_SNAPSHOT = {
    "losses": 4,
    "confWins": 5,
    "confLosses": 4,
-   "cfpRank": null,
+   "cfpRank": 23,
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
@@ -3839,19 +4178,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": 4.45,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The SEC championship game is set — Georgia Bulldogs vs. Texas Longhorns, Sat, Dec 5 · 4:00 p.m. ET in Atlanta, GA. Auburn finished 8-4 (5-4 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the SEC title game",
+    "titleDetail": "Georgia Bulldogs won the SEC title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 8-4 — projected: ReliaQuest Bowl",
-    "bowlDetail": "Auburn cleared the 6-win standard with room to spare. The projection follows the SEC's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": "ReliaQuest Bowl",
-    "bowlDate": "Thu, Dec 31",
-    "bowlLocation": "Tampa, FL",
+    "bowlHeadline": "TaxSlayer Gator Bowl vs. Louisville Cardinals",
+    "bowlDetail": "Wed, Dec 30 · 11:30 a.m. ET, EverBank Stadium · Jacksonville, FL, on ESPN. Line: AUB -7, over/under 49.5 (Draft Kings).",
+    "bowlName": "TaxSlayer Gator Bowl",
+    "bowlDate": "Wed, Dec 30",
+    "bowlLocation": "Jacksonville, FL",
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Auburn isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "No. 23 in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": 23,
+   "coachesRank": 25,
+   "playoffSeed": null
   },
   {
    "id": "96",
@@ -3864,7 +4206,7 @@ window.CARGARAN_SNAPSHOT = {
    "losses": 4,
    "confWins": 5,
    "confLosses": 4,
-   "cfpRank": null,
+   "cfpRank": 24,
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
@@ -3872,19 +4214,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": 3.21,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The SEC championship game is set — Georgia Bulldogs vs. Texas Longhorns, Sat, Dec 5 · 4:00 p.m. ET in Atlanta, GA. Kentucky finished 8-4 (5-4 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the SEC title game",
+    "titleDetail": "Georgia Bulldogs won the SEC title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 8-4 — projected: TaxSlayer Gator Bowl",
-    "bowlDetail": "Kentucky cleared the 6-win standard with room to spare. The projection follows the SEC's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": "TaxSlayer Gator Bowl",
+    "bowlHeadline": "Liberty Mutual Music City Bowl vs. Penn State Nittany Lions",
+    "bowlDetail": "Wed, Dec 30 · 3:00 p.m. ET, Nissan Stadium · Nashville, TN, on ESPN. Line: UK -2.5, over/under 45.5 (Draft Kings).",
+    "bowlName": "Liberty Mutual Music City Bowl",
     "bowlDate": "Wed, Dec 30",
-    "bowlLocation": "Jacksonville, FL",
+    "bowlLocation": "Nashville, TN",
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Kentucky isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "No. 24 in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": 24,
+   "playoffSeed": null
   },
   {
    "id": "99",
@@ -3905,19 +4250,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": 9.22,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The SEC championship game is set — Georgia Bulldogs vs. Texas Longhorns, Sat, Dec 5 · 4:00 p.m. ET in Atlanta, GA. LSU finished 7-5 (4-5 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the SEC title game",
+    "titleDetail": "Georgia Bulldogs won the SEC title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 7-5 — projected: AutoZone Liberty Bowl",
-    "bowlDetail": "LSU cleared the 6-win standard with room to spare. The projection follows the SEC's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
+    "bowlHeadline": "AutoZone Liberty Bowl vs. Iowa State Cyclones",
+    "bowlDetail": "Sat, Jan 2 · 7:30 p.m. ET, Simmons Bank Liberty Stadium · Memphis, TN, on ABC. Line: LSU -7, over/under 51.5 (Draft Kings).",
     "bowlName": "AutoZone Liberty Bowl",
     "bowlDate": "Sat, Jan 2",
     "bowlLocation": "Memphis, TN",
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "LSU isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "142",
@@ -3930,7 +4278,7 @@ window.CARGARAN_SNAPSHOT = {
    "losses": 5,
    "confWins": 4,
    "confLosses": 5,
-   "cfpRank": 23,
+   "cfpRank": null,
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
@@ -3938,19 +4286,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": 4.75,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The SEC championship game is set — Georgia Bulldogs vs. Texas Longhorns, Sat, Dec 5 · 4:00 p.m. ET in Atlanta, GA. Missouri finished 7-5 (4-5 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the SEC title game",
+    "titleDetail": "Georgia Bulldogs won the SEC title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 7-5 — projected: Las Vegas Bowl",
-    "bowlDetail": "Missouri cleared the 6-win standard with room to spare. The projection follows the SEC's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": "Las Vegas Bowl",
+    "bowlHeadline": "Kinder's Texas Bowl vs. Baylor Bears",
+    "bowlDetail": "Thu, Dec 31 · 7:30 p.m. ET, Reliant Stadium · Houston, TX, on ESPN. Line: MIZ -3, over/under 41.5 (Draft Kings).",
+    "bowlName": "Kinder's Texas Bowl",
     "bowlDate": "Thu, Dec 31",
-    "bowlLocation": "Las Vegas, NV",
+    "bowlLocation": "Houston, TX",
     "playoffStatus": "out",
-    "playoffHeadline": "Out — No. 23 isn't close enough",
-    "playoffDetail": "Missouri is No. 23 in the Nov 24 rankings with the regular season over and no title game to play. There's no realistic jump into the 12-team field left — the at-large line projects to close well above them.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "2579",
@@ -3971,19 +4322,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": 2.01,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The SEC championship game is set — Georgia Bulldogs vs. Texas Longhorns, Sat, Dec 5 · 4:00 p.m. ET in Atlanta, GA. South Carolina finished 6-6 (4-5 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the SEC title game",
+    "titleDetail": "Georgia Bulldogs won the SEC title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 6-6 — projected: JLab Birmingham Bowl",
-    "bowlDetail": "South Carolina cleared the 6-win standard with room to spare. The projection follows the SEC's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
+    "bowlHeadline": "JLab Birmingham Bowl vs. East Carolina Pirates",
+    "bowlDetail": "Tue, Dec 29 · 2:00 p.m. ET, Protective Stadium · Birmingham, AL, on ESPN. Line: SC -14.5, over/under 45.5 (Draft Kings).",
     "bowlName": "JLab Birmingham Bowl",
     "bowlDate": "Tue, Dec 29",
     "bowlLocation": "Birmingham, AL",
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "South Carolina isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "344",
@@ -3998,25 +4352,28 @@ window.CARGARAN_SNAPSHOT = {
    "confLosses": 7,
    "cfpRank": null,
    "titleStatus": "eliminated",
-   "bowlStatus": "bubble",
+   "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 82,
    "cargaranRating": -1.8,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The SEC championship game is set — Georgia Bulldogs vs. Texas Longhorns, Sat, Dec 5 · 4:00 p.m. ET in Atlanta, GA. Mississippi St finished 5-7 (2-7 in conference play), and with the regular season complete there's no path left this year.",
-    "bowlStatus": "bubble",
-    "bowlHeadline": "On the bubble at 5-7 — needs the backfill",
-    "bowlDetail": "Five wins is one short of the standard, so Mississippi St needs help: if the 36 bowls can't all fill with 6-win teams, 5-7 teams get the call. New for 2026, those backfill picks are no longer made in APR order — bowls and conferences choose among qualifying 5-7 alternates, so there's no published line to watch. It resolves on Selection Sunday, Dec 6.",
+    "titleHeadline": "Not in the SEC title game",
+    "titleDetail": "Georgia Bulldogs won the SEC title.",
+    "bowlStatus": "out",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 5-7.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Mississippi St isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "8",
@@ -4037,19 +4394,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -0.91,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The SEC championship game is set — Georgia Bulldogs vs. Texas Longhorns, Sat, Dec 5 · 4:00 p.m. ET in Atlanta, GA. Arkansas finished 4-8 (2-7 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the SEC title game",
+    "titleDetail": "Georgia Bulldogs won the SEC title.",
     "bowlStatus": "out",
-    "bowlHeadline": "Out at 4-8",
-    "bowlDetail": "Arkansas finished 4-8, short of the 6-win eligibility standard, with the regular season complete. The postseason is out of reach this year.",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 4-8.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Arkansas isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "245",
@@ -4070,19 +4430,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": 0.45,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The SEC championship game is set — Georgia Bulldogs vs. Texas Longhorns, Sat, Dec 5 · 4:00 p.m. ET in Atlanta, GA. Texas A&M finished 4-8 (1-8 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the SEC title game",
+    "titleDetail": "Georgia Bulldogs won the SEC title.",
     "bowlStatus": "out",
-    "bowlHeadline": "Out at 4-8",
-    "bowlDetail": "Texas A&M finished 4-8, short of the 6-win eligibility standard, with the regular season complete. The postseason is out of reach this year.",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 4-8.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Texas A&M isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "238",
@@ -4103,19 +4466,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -3.26,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The SEC championship game is set — Georgia Bulldogs vs. Texas Longhorns, Sat, Dec 5 · 4:00 p.m. ET in Atlanta, GA. Vanderbilt finished 4-8 (1-8 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the SEC title game",
+    "titleDetail": "Georgia Bulldogs won the SEC title.",
     "bowlStatus": "out",
-    "bowlHeadline": "Out at 4-8",
-    "bowlDetail": "Vanderbilt finished 4-8, short of the 6-win eligibility standard, with the regular season complete. The postseason is out of reach this year.",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 4-8.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Vanderbilt isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "256",
@@ -4136,19 +4502,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": 5.38,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "Eliminated on the season's final day: Georgia Southern's 41-3 win over Louisiana Tech on Nov 28 clinched the Sun Belt East and hosting rights, shutting James Madison out of the title game despite a 9-3 season.",
+    "titleHeadline": "Not in the Sun Belt title game",
+    "titleDetail": "Georgia Southern Eagles won the Sun Belt title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 9-3 — ESPN Events pool / at-large",
-    "bowlDetail": "James Madison cleared the 6-win standard with room to spare. The projection follows the Sun Belt's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": null,
-    "bowlDate": null,
-    "bowlLocation": null,
+    "bowlHeadline": "Wasabi Fenway Bowl vs. Pittsburgh Panthers",
+    "bowlDetail": "Sat, Dec 26 · 2:00 p.m. ET, Fenway Park · Boston, MA, on ESPN. Line: JMU -4.5, over/under 51.5 (Draft Kings).",
+    "bowlName": "Wasabi Fenway Bowl",
+    "bowlDate": "Sat, Dec 26",
+    "bowlLocation": "Boston, MA",
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "James Madison isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "290",
@@ -4157,31 +4526,34 @@ window.CARGARAN_SNAPSHOT = {
    "abbr": "GASO",
    "conference": "Sun Belt",
    "division": "East",
-   "wins": 8,
+   "wins": 9,
    "losses": 4,
    "confWins": 7,
    "confLosses": 1,
    "cfpRank": null,
    "titleStatus": "in",
    "bowlStatus": "eligible",
-   "playoffStatus": "bubble",
+   "playoffStatus": "out",
    "cargaranRank": 30,
    "cargaranRating": 4.75,
    "path": {
     "titleStatus": "in",
-    "titleHeadline": "In the Sun Belt title game",
-    "titleDetail": "Georgia Southern Eagles (8-4) vs. Louisiana Tech Bulldogs — Fri, Dec 4 · 7:00 p.m. ET, Allen E. Paulson Stadium · Statesboro, GA, on ESPN. Win it and GA Southern is the Sun Belt champion. An immediate rematch: Georgia Southern won the regular-season meeting 41-3 on Nov 28, clinching the East and hosting rights. Louisiana Tech had the West locked up before the finale.",
+    "titleHeadline": "Sun Belt champion",
+    "titleDetail": "GA Southern beat Louisiana Tech Bulldogs 41-17 in the Sun Belt Championship on Fri, Dec 4 at Allen E. Paulson Stadium · Statesboro, GA.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 8-4 — projected: 68 Ventures Bowl",
-    "bowlDetail": "GA Southern cleared the 6-win standard with room to spare. This is the fallback if GA Southern doesn't win the Sun Belt title game. The projection follows the Sun Belt's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": "68 Ventures Bowl",
-    "bowlDate": "Sat, Dec 26",
-    "bowlLocation": "Mobile, AL",
-    "playoffStatus": "bubble",
-    "playoffHeadline": "Alive — needs the title and the Group of 6 bid",
-    "playoffDetail": "The Group of 6 sends its highest-ranked champion to the playoff, and that bid currently projects to Boise State. GA Southern's path: win the Sun Belt title game and have Boise State lose the Pac-12 title game to San Diego State, then have the committee rank them as the top Group of 6 champion in the final rankings on Dec 6.",
+    "bowlHeadline": "StaffDNA Cure Bowl vs. Toledo Rockets",
+    "bowlDetail": "Tue, Dec 22 · 5:00 p.m. ET, Acrisure Bounce House · Orlando, FL, on ESPN. Line: GASO -10.5, over/under 53.5 (Draft Kings).",
+    "bowlName": "StaffDNA Cure Bowl",
+    "bowlDate": "Tue, Dec 22",
+    "bowlLocation": "Orlando, FL",
+    "playoffStatus": "out",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "2026",
@@ -4202,19 +4574,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -4.65,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Sun Belt championship game is set — Louisiana Tech Bulldogs vs. Georgia Southern Eagles, Fri, Dec 4 · 7:00 p.m. ET in Statesboro, GA. App State finished 7-5 (4-4 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the Sun Belt title game",
+    "titleDetail": "Georgia Southern Eagles won the Sun Belt title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 7-5 — ESPN Events pool / at-large",
-    "bowlDetail": "App State cleared the 6-win standard with room to spare. The projection follows the Sun Belt's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": null,
-    "bowlDate": null,
-    "bowlLocation": null,
+    "bowlHeadline": "Myrtle Beach Bowl vs. Middle Tennessee Blue Raiders",
+    "bowlDetail": "Mon, Dec 21 · 11:00 a.m. ET, Brooks Stadium (SC) · Conway, SC, on ESPN. Line: APP -6.5, over/under 51.5 (Draft Kings).",
+    "bowlName": "Myrtle Beach Bowl",
+    "bowlDate": "Mon, Dec 21",
+    "bowlLocation": "Conway, SC",
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "App State isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "276",
@@ -4235,19 +4610,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -5.22,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Sun Belt championship game is set — Louisiana Tech Bulldogs vs. Georgia Southern Eagles, Fri, Dec 4 · 7:00 p.m. ET in Statesboro, GA. Marshall finished 7-5 (4-4 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the Sun Belt title game",
+    "titleDetail": "Georgia Southern Eagles won the Sun Belt title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 7-5 — ESPN Events pool / at-large",
-    "bowlDetail": "Marshall cleared the 6-win standard with room to spare. The projection follows the Sun Belt's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": null,
-    "bowlDate": null,
-    "bowlLocation": null,
+    "bowlHeadline": "68 Ventures Bowl vs. Central Michigan Chippewas",
+    "bowlDetail": "Sat, Dec 26 · 5:30 p.m. ET, Hancock Whitney Stadium · Mobile, AL, on ESPN. Line: MRSH -3.5, over/under 47.5 (Draft Kings).",
+    "bowlName": "68 Ventures Bowl",
+    "bowlDate": "Sat, Dec 26",
+    "bowlLocation": "Mobile, AL",
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Marshall isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "2247",
@@ -4262,25 +4640,28 @@ window.CARGARAN_SNAPSHOT = {
    "confLosses": 6,
    "cfpRank": null,
    "titleStatus": "eliminated",
-   "bowlStatus": "bubble",
+   "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 81,
    "cargaranRating": -1.74,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Sun Belt championship game is set — Louisiana Tech Bulldogs vs. Georgia Southern Eagles, Fri, Dec 4 · 7:00 p.m. ET in Statesboro, GA. Georgia St finished 5-7 (2-6 in conference play), and with the regular season complete there's no path left this year.",
-    "bowlStatus": "bubble",
-    "bowlHeadline": "On the bubble at 5-7 — needs the backfill",
-    "bowlDetail": "Five wins is one short of the standard, so Georgia St needs help: if the 36 bowls can't all fill with 6-win teams, 5-7 teams get the call. New for 2026, those backfill picks are no longer made in APR order — bowls and conferences choose among qualifying 5-7 alternates, so there's no published line to watch. It resolves on Selection Sunday, Dec 6.",
+    "titleHeadline": "Not in the Sun Belt title game",
+    "titleDetail": "Georgia Southern Eagles won the Sun Belt title.",
+    "bowlStatus": "out",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 5-7.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Georgia St isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "324",
@@ -4301,19 +4682,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -4.88,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Sun Belt championship game is set — Louisiana Tech Bulldogs vs. Georgia Southern Eagles, Fri, Dec 4 · 7:00 p.m. ET in Statesboro, GA. Coastal finished 4-8 (3-5 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the Sun Belt title game",
+    "titleDetail": "Georgia Southern Eagles won the Sun Belt title.",
     "bowlStatus": "out",
-    "bowlHeadline": "Out at 4-8",
-    "bowlDetail": "Coastal finished 4-8, short of the 6-win eligibility standard, with the regular season complete. The postseason is out of reach this year.",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 4-8.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Coastal isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "295",
@@ -4334,19 +4718,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -8.52,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Sun Belt championship game is set — Louisiana Tech Bulldogs vs. Georgia Southern Eagles, Fri, Dec 4 · 7:00 p.m. ET in Statesboro, GA. Old Dominion finished 3-9 (2-6 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the Sun Belt title game",
+    "titleDetail": "Georgia Southern Eagles won the Sun Belt title.",
     "bowlStatus": "out",
-    "bowlHeadline": "Out at 3-9",
-    "bowlDetail": "Old Dominion finished 3-9, short of the 6-win eligibility standard, with the regular season complete. The postseason is out of reach this year.",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 3-9.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Old Dominion isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "2348",
@@ -4356,30 +4743,33 @@ window.CARGARAN_SNAPSHOT = {
    "conference": "Sun Belt",
    "division": "West",
    "wins": 9,
-   "losses": 3,
+   "losses": 4,
    "confWins": 7,
    "confLosses": 1,
    "cfpRank": null,
-   "titleStatus": "in",
+   "titleStatus": "eliminated",
    "bowlStatus": "eligible",
-   "playoffStatus": "bubble",
+   "playoffStatus": "out",
    "cargaranRank": 40,
    "cargaranRating": 3.38,
    "path": {
-    "titleStatus": "in",
-    "titleHeadline": "In the Sun Belt title game",
-    "titleDetail": "Louisiana Tech Bulldogs (9-3) vs. Georgia Southern Eagles — Fri, Dec 4 · 7:00 p.m. ET, Allen E. Paulson Stadium · Statesboro, GA, on ESPN. Win it and Louisiana Tech is the Sun Belt champion. An immediate rematch: Georgia Southern won the regular-season meeting 41-3 on Nov 28, clinching the East and hosting rights. Louisiana Tech had the West locked up before the finale.",
+    "titleStatus": "eliminated",
+    "titleHeadline": "Lost the Sun Belt title game",
+    "titleDetail": "Louisiana Tech lost to Georgia Southern Eagles 17-41 in the Sun Belt Championship on Fri, Dec 4 at Allen E. Paulson Stadium · Statesboro, GA.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 9-3 — projected: R&L Carriers New Orleans Bowl",
-    "bowlDetail": "Louisiana Tech cleared the 6-win standard with room to spare. This is the fallback if Louisiana Tech doesn't win the Sun Belt title game. The projection follows the Sun Belt's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": "R&L Carriers New Orleans Bowl",
-    "bowlDate": "Wed, Dec 23",
-    "bowlLocation": "New Orleans, LA",
-    "playoffStatus": "bubble",
-    "playoffHeadline": "Alive — needs the title and the Group of 6 bid",
-    "playoffDetail": "The Group of 6 sends its highest-ranked champion to the playoff, and that bid currently projects to Boise State. Louisiana Tech's path: win the Sun Belt title game and have Boise State lose the Pac-12 title game to San Diego State, then have the committee rank them as the top Group of 6 champion in the final rankings on Dec 6.",
+    "bowlHeadline": "SERVPRO First Responder Bowl vs. Memphis Tigers",
+    "bowlDetail": "Sat, Jan 2 · 3:30 p.m. ET, Gerald J. Ford Stadium · Dallas, TX, on ABC. Line: MEM -7.5, over/under 55.5 (Draft Kings).",
+    "bowlName": "SERVPRO First Responder Bowl",
+    "bowlDate": "Sat, Jan 2",
+    "bowlLocation": "Dallas, TX",
+    "playoffStatus": "out",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "309",
@@ -4400,19 +4790,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": 1.73,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Sun Belt championship game is set — Louisiana Tech Bulldogs vs. Georgia Southern Eagles, Fri, Dec 4 · 7:00 p.m. ET in Statesboro, GA. Louisiana finished 9-3 (6-2 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the Sun Belt title game",
+    "titleDetail": "Georgia Southern Eagles won the Sun Belt title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 9-3 — ESPN Events pool / at-large",
-    "bowlDetail": "Louisiana cleared the 6-win standard with room to spare. The projection follows the Sun Belt's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": null,
-    "bowlDate": null,
-    "bowlLocation": null,
+    "bowlHeadline": "AWM New Orleans Bowl vs. Jacksonville State Gamecocks",
+    "bowlDetail": "Wed, Dec 23 · 2:00 p.m. ET, Caesars Superdome · New Orleans, LA, on ESPN. Line: UL -2.5, over/under 49.5 (Draft Kings).",
+    "bowlName": "AWM New Orleans Bowl",
+    "bowlDate": "Wed, Dec 23",
+    "bowlLocation": "New Orleans, LA",
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Louisiana isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "6",
@@ -4422,7 +4815,7 @@ window.CARGARAN_SNAPSHOT = {
    "conference": "Sun Belt",
    "division": "West",
    "wins": 7,
-   "losses": 5,
+   "losses": 6,
    "confWins": 5,
    "confLosses": 3,
    "cfpRank": null,
@@ -4433,19 +4826,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -2.06,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Sun Belt championship game is set — Louisiana Tech Bulldogs vs. Georgia Southern Eagles, Fri, Dec 4 · 7:00 p.m. ET in Statesboro, GA. South Alabama finished 7-5 (5-3 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the Sun Belt title game",
+    "titleDetail": "Georgia Southern Eagles won the Sun Belt title.",
     "bowlStatus": "eligible",
-    "bowlHeadline": "Bowl-eligible at 7-5 — ESPN Events pool / at-large",
-    "bowlDetail": "South Alabama cleared the 6-win standard with room to spare. The projection follows the Sun Belt's tie-in selection order (see the bowl ladder below); conferences and ESPN Events routinely trade slots, and everything is final on Selection Sunday, Dec 6.",
-    "bowlName": null,
-    "bowlDate": null,
-    "bowlLocation": null,
+    "bowlHeadline": "TransPerfect San Juan Bowl vs. Fresno State Bulldogs",
+    "bowlDetail": "South Alabama lost to Fresno State Bulldogs 7-38.",
+    "bowlName": "TransPerfect San Juan Bowl",
+    "bowlDate": "Wed, Dec 16",
+    "bowlLocation": "San Juan",
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "South Alabama isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "2032",
@@ -4460,25 +4856,28 @@ window.CARGARAN_SNAPSHOT = {
    "confLosses": 5,
    "cfpRank": null,
    "titleStatus": "eliminated",
-   "bowlStatus": "bubble",
+   "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 111,
    "cargaranRating": -4.93,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Sun Belt championship game is set — Louisiana Tech Bulldogs vs. Georgia Southern Eagles, Fri, Dec 4 · 7:00 p.m. ET in Statesboro, GA. Arkansas St finished 5-7 (3-5 in conference play), and with the regular season complete there's no path left this year.",
-    "bowlStatus": "bubble",
-    "bowlHeadline": "On the bubble at 5-7 — needs the backfill",
-    "bowlDetail": "Five wins is one short of the standard, so Arkansas St needs help: if the 36 bowls can't all fill with 6-win teams, 5-7 teams get the call. New for 2026, those backfill picks are no longer made in APR order — bowls and conferences choose among qualifying 5-7 alternates, so there's no published line to watch. It resolves on Selection Sunday, Dec 6.",
+    "titleHeadline": "Not in the Sun Belt title game",
+    "titleDetail": "Georgia Southern Eagles won the Sun Belt title.",
+    "bowlStatus": "out",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 5-7.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Arkansas St isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "2572",
@@ -4499,19 +4898,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -7.44,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Sun Belt championship game is set — Louisiana Tech Bulldogs vs. Georgia Southern Eagles, Fri, Dec 4 · 7:00 p.m. ET in Statesboro, GA. Southern Miss finished 4-8 (3-5 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the Sun Belt title game",
+    "titleDetail": "Georgia Southern Eagles won the Sun Belt title.",
     "bowlStatus": "out",
-    "bowlHeadline": "Out at 4-8",
-    "bowlDetail": "Southern Miss finished 4-8, short of the 6-win eligibility standard, with the regular season complete. The postseason is out of reach this year.",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 4-8.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Southern Miss isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "2653",
@@ -4532,19 +4934,22 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -7.7,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Sun Belt championship game is set — Louisiana Tech Bulldogs vs. Georgia Southern Eagles, Fri, Dec 4 · 7:00 p.m. ET in Statesboro, GA. Troy finished 4-8 (2-6 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the Sun Belt title game",
+    "titleDetail": "Georgia Southern Eagles won the Sun Belt title.",
     "bowlStatus": "out",
-    "bowlHeadline": "Out at 4-8",
-    "bowlDetail": "Troy finished 4-8, short of the 6-win eligibility standard, with the regular season complete. The postseason is out of reach this year.",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 4-8.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "Troy isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   },
   {
    "id": "2433",
@@ -4565,26 +4970,104 @@ window.CARGARAN_SNAPSHOT = {
    "cargaranRating": -11.45,
    "path": {
     "titleStatus": "eliminated",
-    "titleHeadline": "Eliminated from the title race",
-    "titleDetail": "The Sun Belt championship game is set — Louisiana Tech Bulldogs vs. Georgia Southern Eagles, Fri, Dec 4 · 7:00 p.m. ET in Statesboro, GA. UL Monroe finished 2-10 (2-6 in conference play), and with the regular season complete there's no path left this year.",
+    "titleHeadline": "Not in the Sun Belt title game",
+    "titleDetail": "Georgia Southern Eagles won the Sun Belt title.",
     "bowlStatus": "out",
-    "bowlHeadline": "Out at 2-10",
-    "bowlDetail": "UL Monroe finished 2-10, short of the 6-win eligibility standard, with the regular season complete. The postseason is out of reach this year.",
+    "bowlHeadline": "No bowl game this season",
+    "bowlDetail": "Finished 2-10.",
     "bowlName": null,
     "bowlDate": null,
     "bowlLocation": null,
     "playoffStatus": "out",
-    "playoffHeadline": "Out of the playoff picture",
-    "playoffDetail": "UL Monroe isn't in the committee's top 25 and has no championship game left to play, so both doors — at-large and automatic bid — are closed for this year.",
+    "playoffHeadline": "Not in the 12-team field",
+    "playoffDetail": "Unranked in the final CFP rankings.",
     "playoffSeed": null
-   }
+   },
+   "apRank": null,
+   "coachesRank": null,
+   "playoffSeed": null
   }
  ],
  "overview": {
-  "asOf": "Saturday, November 28, 2026",
-  "weekLabel": "Championship Week · Title games Dec 4-5",
-  "rankingsLabel": "CFP rankings: committee release of Tuesday, Nov 24, 2026 (next: Tue, Dec 1, 7 p.m. ET; final: Selection Sunday, Dec 6)",
+  "asOf": "Thursday, December 17, 2026",
+  "weekLabel": "Postseason · bowls and the College Football Playoff",
+  "rankingsLabel": "CFP rankings: CFP Rankings Week 15",
   "titleGames": [
+   {
+    "conference": "Big 12",
+    "teamA": "Utah Utes",
+    "teamB": "Texas Tech Red Raiders",
+    "dateLabel": "Fri, Dec 4 · 8:00 p.m. ET",
+    "site": "AT&T Stadium · Arlington, TX",
+    "tv": "ABC",
+    "note": "Final: Utah Utes 34, Texas Tech Red Raiders 33.",
+    "cargaranEstimate": {
+     "winProbA": 57,
+     "winProbB": 43,
+     "projectedMargin": 2.5,
+     "basis": "Cargaran Ratings"
+    },
+    "cargaranPendingNote": null
+   },
+   {
+    "conference": "Conference USA",
+    "teamA": "Liberty Flames",
+    "teamB": "Jacksonville State Gamecocks",
+    "dateLabel": "Fri, Dec 4 · 6:00 p.m. ET",
+    "site": "Williams Stadium (VA) · Lynchburg, VA",
+    "tv": "CBSSN",
+    "note": "Final: Jacksonville State Gamecocks 20, Liberty Flames 17.",
+    "cargaranEstimate": {
+     "winProbA": 24,
+     "winProbB": 76,
+     "projectedMargin": -10.5,
+     "basis": "Cargaran Ratings"
+    },
+    "cargaranPendingNote": null
+   },
+   {
+    "conference": "Sun Belt",
+    "teamA": "Georgia Southern Eagles",
+    "teamB": "Louisiana Tech Bulldogs",
+    "dateLabel": "Fri, Dec 4 · 7:00 p.m. ET",
+    "site": "Allen E. Paulson Stadium · Statesboro, GA",
+    "tv": "ESPN",
+    "note": "Final: Georgia Southern Eagles 41, Louisiana Tech Bulldogs 17.",
+    "cargaranEstimate": {
+     "winProbA": 36,
+     "winProbB": 64,
+     "projectedMargin": -5.3,
+     "basis": "Cargaran Ratings"
+    },
+    "cargaranPendingNote": null
+   },
+   {
+    "conference": "Pac-12",
+    "teamA": "Boise State Broncos",
+    "teamB": "San Diego State Aztecs",
+    "dateLabel": "Fri, Dec 4 · 8:00 p.m. ET",
+    "site": "Albertsons Stadium · Boise, ID",
+    "tv": "CBS",
+    "note": "Final: Boise State Broncos 28, San Diego State Aztecs 17.",
+    "cargaranEstimate": {
+     "winProbA": 17,
+     "winProbB": 83,
+     "projectedMargin": -14.2,
+     "basis": "Cargaran Ratings"
+    },
+    "cargaranPendingNote": null
+   },
+   {
+    "conference": "Mountain West",
+    "teamA": "New Mexico Lobos",
+    "teamB": "North Dakota State Bison",
+    "dateLabel": "Fri, Dec 4 · 9:00 p.m. ET",
+    "site": "University Stadium (NM) · Albuquerque, NM",
+    "tv": "Fox",
+    "note": "Final: New Mexico Lobos 30, North Dakota State Bison 27.",
+    "cargaranEstimate": null,
+    "cargaranPendingNote": "Cargaran Ratings: New Mexico 65% vs. North Dakota State (the highest-rated of the three tied candidates) — 80% vs. Wyoming, 75% vs. UNLV. Priced before the league's Nov 29 tiebreaker named the visitor."
+   },
    {
     "conference": "SEC",
     "teamA": "Georgia Bulldogs",
@@ -4592,27 +5075,11 @@ window.CARGARAN_SNAPSHOT = {
     "dateLabel": "Sat, Dec 5 · 4:00 p.m. ET",
     "site": "Mercedes-Benz Stadium · Atlanta, GA",
     "tv": "ABC",
-    "note": "Georgia clinched with a Week 12 win over South Carolina. Texas got in Friday by beating Texas A&M 16-6 after Ole Miss's win over Mississippi State made a Texas win decisive on tiebreakers.",
+    "note": "Final: Georgia Bulldogs 34, Texas Longhorns 17.",
     "cargaranEstimate": {
      "winProbA": 61,
      "winProbB": 39,
      "projectedMargin": 4.1,
-     "basis": "Cargaran Ratings"
-    },
-    "cargaranPendingNote": null
-   },
-   {
-    "conference": "Big Ten",
-    "teamA": "Indiana Hoosiers",
-    "teamB": "UCLA Bruins",
-    "dateLabel": "Sat, Dec 5 · 8:00 p.m. ET",
-    "site": "Lucas Oil Stadium · Indianapolis, IN",
-    "tv": "FOX",
-    "note": "Decided in the final minutes of the regular season: Indiana beat Purdue, USC beat UCLA, and Washington's 2-OT win over Oregon put Indiana and UCLA in on tiebreakers. Iowa (also 10-2, 7-2) is the odd team out. Billed as the 16th and final Big Ten title game.",
-    "cargaranEstimate": {
-     "winProbA": 54,
-     "winProbB": 46,
-     "projectedMargin": 1.7,
      "basis": "Cargaran Ratings"
     },
     "cargaranPendingNote": null
@@ -4624,7 +5091,7 @@ window.CARGARAN_SNAPSHOT = {
     "dateLabel": "Sat, Dec 5 · 12:00 p.m. ET",
     "site": "Bank of America Stadium · Charlotte, NC",
     "tv": "ABC",
-    "note": "Clinched a week early. A rematch of Miami's 33-20 win at Wake Forest on Sep 18.",
+    "note": "Final: Wake Forest Demon Deacons 34, Miami Hurricanes 31.",
     "cargaranEstimate": {
      "winProbA": 51,
      "winProbB": 49,
@@ -4634,76 +5101,17 @@ window.CARGARAN_SNAPSHOT = {
     "cargaranPendingNote": null
    },
    {
-    "conference": "Big 12",
-    "teamA": "Utah Utes",
-    "teamB": "Texas Tech Red Raiders",
-    "dateLabel": "Fri, Dec 4 · 8:00 p.m. ET",
-    "site": "AT&T Stadium · Arlington, TX",
-    "tv": "ABC",
-    "note": "First meeting between them this season, with one combined loss — the first title game like that since 1998. Utah finished 12-0; Texas Tech's Thanksgiving-night win over TCU locked its spot and eliminated BYU. The Big 12's 25th and final championship game.",
-    "cargaranEstimate": {
-     "winProbA": 57,
-     "winProbB": 43,
-     "projectedMargin": 2.5,
-     "basis": "Cargaran Ratings"
-    },
-    "cargaranPendingNote": null
-   },
-   {
-    "conference": "Pac-12",
-    "teamA": "San Diego State Aztecs",
-    "teamB": "Boise State Broncos",
-    "dateLabel": "Fri, Dec 4 · 8:00 p.m. ET",
-    "site": "Albertsons Stadium · Boise, ID",
-    "tv": "CBS",
-    "note": "Hosted by Boise State. A rematch of San Diego State's 22-20 upset at Boise on Nov 21 — the win that put the Aztecs in on the head-to-head tiebreaker over Texas State.",
-    "cargaranEstimate": {
-     "winProbA": 17,
-     "winProbB": 83,
-     "projectedMargin": -14.2,
-     "basis": "Cargaran Ratings"
-    },
-    "cargaranPendingNote": null
-   },
-   {
-    "conference": "American",
-    "teamA": "North Texas Mean Green",
-    "teamB": "UTSA Roadrunners",
+    "conference": "Big Ten",
+    "teamA": "Indiana Hoosiers",
+    "teamB": "UCLA Bruins",
     "dateLabel": "Sat, Dec 5 · 8:00 p.m. ET",
-    "site": "Alamodome · San Antonio, TX",
-    "tv": "ABC",
-    "note": "UTSA clinched the host spot Friday by beating Tulsa. The last spot was a seven-team Saturday scramble — North Texas got it when Florida Atlantic upset East Carolina and the Mean Green beat UAB.",
+    "site": "Lucas Oil Stadium · Indianapolis, IN",
+    "tv": "Fox",
+    "note": "Final: Indiana Hoosiers 31, UCLA Bruins 21.",
     "cargaranEstimate": {
-     "winProbA": 40,
-     "winProbB": 60,
-     "projectedMargin": -3.8,
-     "basis": "Cargaran Ratings"
-    },
-    "cargaranPendingNote": null
-   },
-   {
-    "conference": "Mountain West",
-    "teamA": null,
-    "teamB": "New Mexico Lobos",
-    "dateLabel": "Fri, Dec 4 · 9:00 p.m. ET",
-    "site": "University Stadium · Albuquerque, NM",
-    "tv": "FOX",
-    "note": "New Mexico clinched the top spot and hosting rights — its first Mountain West title-game appearance ever. The visitor comes out of a three-way 6-2 tie (North Dakota State, Wyoming, UNLV) decided by the conference's computer-rankings tiebreaker, to be announced Sunday, Nov 29. Public metrics favor North Dakota State, but the league has not confirmed it.",
-    "cargaranEstimate": null,
-    "cargaranPendingNote": "Cargaran Ratings: New Mexico 65% vs. North Dakota State (the highest-rated of the three tied candidates) — 80% vs. Wyoming, 75% vs. UNLV. Priced before the league's Nov 29 tiebreaker named the visitor."
-   },
-   {
-    "conference": "Sun Belt",
-    "teamA": "Louisiana Tech Bulldogs",
-    "teamB": "Georgia Southern Eagles",
-    "dateLabel": "Fri, Dec 4 · 7:00 p.m. ET",
-    "site": "Allen E. Paulson Stadium · Statesboro, GA",
-    "tv": "ESPN",
-    "note": "An immediate rematch: Georgia Southern won the regular-season meeting 41-3 on Nov 28, clinching the East and hosting rights. Louisiana Tech had the West locked up before the finale.",
-    "cargaranEstimate": {
-     "winProbA": 36,
-     "winProbB": 64,
-     "projectedMargin": -5.3,
+     "winProbA": 54,
+     "winProbB": 46,
+     "projectedMargin": 1.7,
      "basis": "Cargaran Ratings"
     },
     "cargaranPendingNote": null
@@ -4715,7 +5123,7 @@ window.CARGARAN_SNAPSHOT = {
     "dateLabel": "Sat, Dec 5 · 12:00 p.m. ET",
     "site": "Ford Field · Detroit, MI",
     "tv": "ESPN",
-    "note": "Both clinched on Friday, Nov 27 — Buffalo won at Akron, Toledo won at Ohio on a walk-off field goal. Five MAC teams were alive in the final week.",
+    "note": "Final: Toledo Rockets 17, Buffalo Bulls 16.",
     "cargaranEstimate": {
      "winProbA": 44,
      "winProbB": 56,
@@ -4725,17 +5133,17 @@ window.CARGARAN_SNAPSHOT = {
     "cargaranPendingNote": null
    },
    {
-    "conference": "Conference USA",
-    "teamA": "Jacksonville State Gamecocks",
-    "teamB": "Liberty Flames",
-    "dateLabel": "Fri, Dec 4 · 6:00 p.m. ET",
-    "site": "Williams Stadium · Lynchburg, VA",
-    "tv": "CBS Sports Network",
-    "note": "Liberty went 8-0 in league play and hosts. Jacksonville State is in its third straight CUSA title game. The two did not meet in the regular season.",
+    "conference": "American",
+    "teamA": "UTSA Roadrunners",
+    "teamB": "North Texas Mean Green",
+    "dateLabel": "Sat, Dec 5 · 8:00 p.m. ET",
+    "site": "Alamodome · San Antonio, TX",
+    "tv": "ABC",
+    "note": "Final: UTSA Roadrunners 39, North Texas Mean Green 38.",
     "cargaranEstimate": {
-     "winProbA": 24,
-     "winProbB": 76,
-     "projectedMargin": -10.5,
+     "winProbA": 40,
+     "winProbB": 60,
+     "projectedMargin": -3.8,
      "basis": "Cargaran Ratings"
     },
     "cargaranPendingNote": null
@@ -4746,7 +5154,7 @@ window.CARGARAN_SNAPSHOT = {
     "rank": 1,
     "team": "Georgia Bulldogs",
     "rating": 14.61,
-    "record": "11-1"
+    "record": "12-1"
    },
    {
     "rank": 2,
@@ -4758,19 +5166,19 @@ window.CARGARAN_SNAPSHOT = {
     "rank": 3,
     "team": "Miami Hurricanes",
     "rating": 11.85,
-    "record": "11-1"
+    "record": "11-2"
    },
    {
     "rank": 4,
     "team": "Utah Utes",
     "rating": 11.74,
-    "record": "12-0"
+    "record": "13-0"
    },
    {
     "rank": 5,
     "team": "Wake Forest Demon Deacons",
     "rating": 11.37,
-    "record": "11-1"
+    "record": "12-1"
    },
    {
     "rank": 6,
@@ -4788,7 +5196,7 @@ window.CARGARAN_SNAPSHOT = {
     "rank": 8,
     "team": "Texas Longhorns",
     "rating": 10.5,
-    "record": "10-2"
+    "record": "10-3"
    },
    {
     "rank": 9,
@@ -4800,7 +5208,7 @@ window.CARGARAN_SNAPSHOT = {
     "rank": 10,
     "team": "Texas Tech Red Raiders",
     "rating": 9.21,
-    "record": "11-1"
+    "record": "11-2"
    },
    {
     "rank": 11,
@@ -4824,13 +5232,13 @@ window.CARGARAN_SNAPSHOT = {
     "rank": 14,
     "team": "Indiana Hoosiers",
     "rating": 8.05,
-    "record": "10-2"
+    "record": "11-2"
    },
    {
     "rank": 15,
     "team": "Liberty Flames",
     "rating": 7.63,
-    "record": "11-1"
+    "record": "11-2"
    },
    {
     "rank": 16,
@@ -4842,7 +5250,7 @@ window.CARGARAN_SNAPSHOT = {
     "rank": 17,
     "team": "Arizona Wildcats",
     "rating": 7.19,
-    "record": "8-3"
+    "record": "9-3"
    },
    {
     "rank": 18,
@@ -4854,7 +5262,7 @@ window.CARGARAN_SNAPSHOT = {
     "rank": 19,
     "team": "Boise State Broncos",
     "rating": 7.11,
-    "record": "10-2"
+    "record": "11-2"
    },
    {
     "rank": 20,
@@ -4872,19 +5280,19 @@ window.CARGARAN_SNAPSHOT = {
     "rank": 22,
     "team": "Houston Cougars",
     "rating": 6.46,
-    "record": "8-3"
+    "record": "9-3"
    },
    {
     "rank": 23,
     "team": "UCLA Bruins",
     "rating": 6.39,
-    "record": "10-2"
+    "record": "10-3"
    },
    {
     "rank": 24,
     "team": "New Mexico Lobos",
     "rating": 5.95,
-    "record": "10-2"
+    "record": "11-2"
    },
    {
     "rank": 25,
@@ -4897,259 +5305,510 @@ window.CARGARAN_SNAPSHOT = {
    {
     "rank": 1,
     "team": "Georgia Bulldogs",
-    "record": "10-1"
+    "record": "12-1"
    },
    {
     "rank": 2,
     "team": "Utah Utes",
-    "record": "11-0"
+    "record": "13-0"
    },
    {
     "rank": 3,
-    "team": "Texas Longhorns",
-    "record": "9-2"
+    "team": "Notre Dame Fighting Irish",
+    "record": "11-1"
    },
    {
     "rank": 4,
-    "team": "Notre Dame Fighting Irish",
-    "record": "10-1"
+    "team": "Wake Forest Demon Deacons",
+    "record": "12-1"
    },
    {
     "rank": 5,
-    "team": "Tennessee Volunteers",
-    "record": "9-2"
+    "team": "Texas Longhorns",
+    "record": "10-3"
    },
    {
     "rank": 6,
-    "team": "Alabama Crimson Tide",
-    "record": "9-2"
+    "team": "Tennessee Volunteers",
+    "record": "10-2"
    },
    {
     "rank": 7,
     "team": "Miami Hurricanes",
-    "record": "10-1"
+    "record": "11-2"
    },
    {
     "rank": 8,
-    "team": "Wake Forest Demon Deacons",
-    "record": "10-1"
+    "team": "BYU Cougars",
+    "record": "10-2"
    },
    {
     "rank": 9,
-    "team": "UCLA Bruins",
-    "record": "10-1"
+    "team": "Indiana Hoosiers",
+    "record": "11-2"
    },
    {
     "rank": 10,
-    "team": "BYU Cougars",
-    "record": "9-2"
+    "team": "Texas Tech Red Raiders",
+    "record": "11-2"
    },
    {
     "rank": 11,
-    "team": "Texas Tech Red Raiders",
-    "record": "10-1"
+    "team": "Iowa Hawkeyes",
+    "record": "10-2"
    },
    {
     "rank": 12,
-    "team": "Oregon Ducks",
-    "record": "8-3"
+    "team": "USC Trojans",
+    "record": "9-3"
    },
    {
     "rank": 13,
-    "team": "Iowa Hawkeyes",
-    "record": "9-2"
+    "team": "Alabama Crimson Tide",
+    "record": "9-3"
    },
    {
     "rank": 14,
-    "team": "Indiana Hoosiers",
-    "record": "9-2"
+    "team": "Oklahoma Sooners",
+    "record": "8-4"
    },
    {
     "rank": 15,
-    "team": "USC Trojans",
-    "record": "8-3"
+    "team": "UCLA Bruins",
+    "record": "10-3"
    },
    {
     "rank": 16,
     "team": "Arizona Wildcats",
-    "record": "8-3"
+    "record": "9-3"
    },
    {
     "rank": 17,
-    "team": "Oklahoma Sooners",
-    "record": "7-4"
+    "team": "Oregon Ducks",
+    "record": "8-4"
    },
    {
     "rank": 18,
     "team": "Houston Cougars",
-    "record": "8-3"
+    "record": "9-3"
    },
    {
     "rank": 19,
-    "team": "Louisville Cardinals",
-    "record": "8-3"
+    "team": "Florida Gators",
+    "record": "8-4"
    },
    {
     "rank": 20,
-    "team": "Florida Gators",
-    "record": "7-4"
+    "team": "Ohio State Buckeyes",
+    "record": "8-4"
    },
    {
     "rank": 21,
-    "team": "Ohio State Buckeyes",
-    "record": "7-4"
+    "team": "Ole Miss Rebels",
+    "record": "8-4"
    },
    {
     "rank": 22,
-    "team": "Ole Miss Rebels",
-    "record": "7-4"
+    "team": "Washington Huskies",
+    "record": "8-4"
    },
    {
     "rank": 23,
-    "team": "Missouri Tigers",
-    "record": "7-4"
+    "team": "Auburn Tigers",
+    "record": "8-4"
    },
    {
     "rank": 24,
-    "team": "Washington Huskies",
-    "record": "7-4"
+    "team": "Kentucky Wildcats",
+    "record": "8-4"
    },
    {
     "rank": 25,
-    "team": "Nebraska Cornhuskers",
-    "record": "7-4"
+    "team": "Wisconsin Badgers",
+    "record": "8-4"
    }
   ],
   "projectedField": [
    {
     "seed": 1,
     "team": "Georgia Bulldogs",
-    "note": "First-round bye"
+    "note": "12-1 · SEC champion"
    },
    {
     "seed": 2,
     "team": "Utah Utes",
-    "note": "First-round bye"
+    "note": "13-0 · Big 12 champion"
    },
    {
     "seed": 3,
-    "team": "Texas Longhorns",
-    "note": "First-round bye"
+    "team": "Notre Dame Fighting Irish",
+    "note": "11-1"
    },
    {
     "seed": 4,
-    "team": "Notre Dame Fighting Irish",
-    "note": "First-round bye · top-12 finish also triggers Notre Dame's guaranteed bid"
+    "team": "Wake Forest Demon Deacons",
+    "note": "12-1 · ACC champion"
    },
    {
     "seed": 5,
-    "team": "Tennessee Volunteers",
-    "note": "Hosts No. 12 Boise State · Dec 18-19"
+    "team": "Texas Longhorns",
+    "note": "10-3"
    },
    {
     "seed": 6,
-    "team": "Alabama Crimson Tide",
-    "note": "Hosts No. 11 Texas Tech · Dec 18-19"
+    "team": "Tennessee Volunteers",
+    "note": "10-2"
    },
    {
     "seed": 7,
     "team": "Miami Hurricanes",
-    "note": "Hosts No. 10 BYU · Dec 18-19"
+    "note": "11-2"
    },
    {
     "seed": 8,
-    "team": "Wake Forest Demon Deacons",
-    "note": "Hosts No. 9 UCLA · Dec 18-19"
+    "team": "BYU Cougars",
+    "note": "10-2"
    },
    {
     "seed": 9,
-    "team": "UCLA Bruins",
-    "note": "At No. 8 Wake Forest · Dec 18-19"
+    "team": "Indiana Hoosiers",
+    "note": "11-2 · Big Ten champion"
    },
    {
     "seed": 10,
-    "team": "BYU Cougars",
-    "note": "At No. 7 Miami · Dec 18-19"
+    "team": "Texas Tech Red Raiders",
+    "note": "11-2"
    },
    {
     "seed": 11,
-    "team": "Texas Tech Red Raiders",
-    "note": "At No. 6 Alabama · Dec 18-19"
+    "team": "Iowa Hawkeyes",
+    "note": "10-2"
    },
    {
     "seed": 12,
     "team": "Boise State Broncos",
-    "note": "Group of 6 auto bid (highest-ranked G6 team) · at No. 5 Tennessee"
+    "note": "11-2 · Pac-12 champion"
    }
   ],
   "firstOut": [
    {
-    "team": "Oregon Ducks",
-    "note": "Ranked No. 12 but bumped out by Boise State's Group of 6 auto bid — the key bubble fact of the Nov 24 rankings."
-   },
-   {
-    "team": "Iowa Hawkeyes",
-    "note": "No. 13 — the first team out on ranking alone."
-   },
-   {
-    "team": "Indiana Hoosiers",
-    "note": "No. 14 — but Indiana holds an automatic path: win the Big Ten title game."
-   },
-   {
     "team": "USC Trojans",
-    "note": "No. 15 — needs a big jump and help on Dec 1 and Dec 6."
+    "note": "No. 12 in the final CFP rankings."
    },
    {
-    "team": "Arizona Wildcats",
-    "note": "No. 16 — longest shot of the first five out."
+    "team": "Alabama Crimson Tide",
+    "note": "No. 13 in the final CFP rankings."
+   },
+   {
+    "team": "Oklahoma Sooners",
+    "note": "No. 14 in the final CFP rankings."
    }
   ],
   "playoffMatchups": [
    {
-    "hostSeed": 5,
-    "hostTeam": "Tennessee Volunteers",
-    "visitorSeed": 12,
-    "visitorTeam": "Boise State Broncos",
+    "hostSeed": 8,
+    "hostTeam": "BYU Cougars",
+    "visitorSeed": 9,
+    "visitorTeam": "Indiana Hoosiers",
     "cargaranEstimate": {
-     "winProbA": 70,
-     "winProbB": 30,
-     "projectedMargin": 7.7
+     "winProbA": 61,
+     "winProbB": 39,
+     "projectedMargin": 4.3
     }
    },
    {
     "hostSeed": 6,
-    "hostTeam": "Alabama Crimson Tide",
+    "hostTeam": "Tennessee Volunteers",
     "visitorSeed": 11,
-    "visitorTeam": "Texas Tech Red Raiders",
+    "visitorTeam": "Iowa Hawkeyes",
     "cargaranEstimate": {
-     "winProbA": 64,
-     "winProbB": 36,
-     "projectedMargin": 5.4
+     "winProbA": 66,
+     "winProbB": 34,
+     "projectedMargin": 6.6
+    }
+   },
+   {
+    "hostSeed": 5,
+    "hostTeam": "Texas Longhorns",
+    "visitorSeed": 12,
+    "visitorTeam": "Boise State Broncos",
+    "cargaranEstimate": {
+     "winProbA": 68,
+     "winProbB": 32,
+     "projectedMargin": 7.6
     }
    },
    {
     "hostSeed": 7,
     "hostTeam": "Miami Hurricanes",
     "visitorSeed": 10,
-    "visitorTeam": "BYU Cougars",
+    "visitorTeam": "Texas Tech Red Raiders",
     "cargaranEstimate": {
-     "winProbA": 69,
-     "winProbB": 31,
-     "projectedMargin": 7.6
-    }
-   },
-   {
-    "hostSeed": 8,
-    "hostTeam": "Wake Forest Demon Deacons",
-    "visitorSeed": 9,
-    "visitorTeam": "UCLA Bruins",
-    "cargaranEstimate": {
-     "winProbA": 72,
-     "winProbB": 28,
-     "projectedMargin": 8.9
+     "winProbA": 66,
+     "winProbB": 34,
+     "projectedMargin": 6.8
     }
    }
-  ]
+  ],
+  "apTop25": [
+   {
+    "rank": 1,
+    "team": "Georgia Bulldogs",
+    "record": "12-1"
+   },
+   {
+    "rank": 2,
+    "team": "Utah Utes",
+    "record": "13-0"
+   },
+   {
+    "rank": 3,
+    "team": "Notre Dame Fighting Irish",
+    "record": "11-1"
+   },
+   {
+    "rank": 4,
+    "team": "Wake Forest Demon Deacons",
+    "record": "12-1"
+   },
+   {
+    "rank": 5,
+    "team": "Texas Longhorns",
+    "record": "10-3"
+   },
+   {
+    "rank": 6,
+    "team": "Miami Hurricanes",
+    "record": "11-2"
+   },
+   {
+    "rank": 7,
+    "team": "Tennessee Volunteers",
+    "record": "10-2"
+   },
+   {
+    "rank": 8,
+    "team": "Indiana Hoosiers",
+    "record": "11-2"
+   },
+   {
+    "rank": 9,
+    "team": "Texas Tech Red Raiders",
+    "record": "11-2"
+   },
+   {
+    "rank": 10,
+    "team": "BYU Cougars",
+    "record": "10-2"
+   },
+   {
+    "rank": 11,
+    "team": "Iowa Hawkeyes",
+    "record": "10-2"
+   },
+   {
+    "rank": 12,
+    "team": "USC Trojans",
+    "record": "9-3"
+   },
+   {
+    "rank": 13,
+    "team": "Alabama Crimson Tide",
+    "record": "9-3"
+   },
+   {
+    "rank": 14,
+    "team": "Arizona Wildcats",
+    "record": "9-3"
+   },
+   {
+    "rank": 15,
+    "team": "UCLA Bruins",
+    "record": "10-3"
+   },
+   {
+    "rank": 16,
+    "team": "Houston Cougars",
+    "record": "9-3"
+   },
+   {
+    "rank": 17,
+    "team": "Oklahoma Sooners",
+    "record": "8-4"
+   },
+   {
+    "rank": 18,
+    "team": "Florida Gators",
+    "record": "8-4"
+   },
+   {
+    "rank": 19,
+    "team": "Washington Huskies",
+    "record": "8-4"
+   },
+   {
+    "rank": 20,
+    "team": "Oregon Ducks",
+    "record": "8-4"
+   },
+   {
+    "rank": 21,
+    "team": "Boise State Broncos",
+    "record": "11-2"
+   },
+   {
+    "rank": 22,
+    "team": "Ohio State Buckeyes",
+    "record": "8-4"
+   },
+   {
+    "rank": 23,
+    "team": "Auburn Tigers",
+    "record": "8-4"
+   },
+   {
+    "rank": 24,
+    "team": "Ole Miss Rebels",
+    "record": "8-4"
+   },
+   {
+    "rank": 25,
+    "team": "New Mexico Lobos",
+    "record": "11-2"
+   }
+  ],
+  "coachesTop25": [
+   {
+    "rank": 1,
+    "team": "Georgia Bulldogs",
+    "record": "12-1"
+   },
+   {
+    "rank": 2,
+    "team": "Utah Utes",
+    "record": "13-0"
+   },
+   {
+    "rank": 3,
+    "team": "Notre Dame Fighting Irish",
+    "record": "11-1"
+   },
+   {
+    "rank": 4,
+    "team": "Wake Forest Demon Deacons",
+    "record": "12-1"
+   },
+   {
+    "rank": 5,
+    "team": "Tennessee Volunteers",
+    "record": "10-2"
+   },
+   {
+    "rank": 6,
+    "team": "Miami Hurricanes",
+    "record": "11-2"
+   },
+   {
+    "rank": 7,
+    "team": "Indiana Hoosiers",
+    "record": "11-2"
+   },
+   {
+    "rank": 8,
+    "team": "Texas Longhorns",
+    "record": "10-3"
+   },
+   {
+    "rank": 9,
+    "team": "Texas Tech Red Raiders",
+    "record": "11-2"
+   },
+   {
+    "rank": 10,
+    "team": "BYU Cougars",
+    "record": "10-2"
+   },
+   {
+    "rank": 11,
+    "team": "Iowa Hawkeyes",
+    "record": "10-2"
+   },
+   {
+    "rank": 12,
+    "team": "USC Trojans",
+    "record": "9-3"
+   },
+   {
+    "rank": 13,
+    "team": "Alabama Crimson Tide",
+    "record": "9-3"
+   },
+   {
+    "rank": 14,
+    "team": "UCLA Bruins",
+    "record": "10-3"
+   },
+   {
+    "rank": 15,
+    "team": "Arizona Wildcats",
+    "record": "9-3"
+   },
+   {
+    "rank": 16,
+    "team": "Houston Cougars",
+    "record": "9-3"
+   },
+   {
+    "rank": 17,
+    "team": "Ole Miss Rebels",
+    "record": "8-4"
+   },
+   {
+    "rank": 18,
+    "team": "Oklahoma Sooners",
+    "record": "8-4"
+   },
+   {
+    "rank": 19,
+    "team": "Florida Gators",
+    "record": "8-4"
+   },
+   {
+    "rank": 20,
+    "team": "Oregon Ducks",
+    "record": "8-4"
+   },
+   {
+    "rank": 21,
+    "team": "Washington Huskies",
+    "record": "8-4"
+   },
+   {
+    "rank": 22,
+    "team": "Ohio State Buckeyes",
+    "record": "8-4"
+   },
+   {
+    "rank": 23,
+    "team": "Boise State Broncos",
+    "record": "11-2"
+   },
+   {
+    "rank": 24,
+    "team": "Kentucky Wildcats",
+    "record": "8-4"
+   },
+   {
+    "rank": 25,
+    "team": "Auburn Tigers",
+    "record": "8-4"
+   }
+  ],
+  "captions": {
+   "titleGames": "Conference championship games and final scores. Win probabilities, where shown, are the Cargaran model estimates made before kickoff.",
+   "field": "The 12-team field from the committee's seeding — seeds 1-4 get first-round byes; seeds 5-8 host first-round games.",
+   "firstRound": "First round — Cargaran model estimates from the Cargaran Ratings (home field 4.2 points)."
+  }
  },
  "reference": {
   "ladders": [
@@ -5622,7 +6281,8 @@ window.CARGARAN_SNAPSHOT = {
     "Season rollover rule for this app: before each new season, the format, bowl tie-ins, conference membership, and eligibility rules are re-verified from scratch — nothing carries forward on assumption."
    ]
   }
- }
+ },
+ "updatedAtUtc": "2026-12-17T20:47:45Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,
