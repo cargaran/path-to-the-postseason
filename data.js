@@ -762,7 +762,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Wake Forest Demon Deacons won the ACC title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Bad Boy Mowers Pinstripe Bowl vs. Northwestern Wildcats",
-    "bowlDetail": "Sat, Dec 26 · 12:00 p.m. ET, Yankee Stadium · Bronx, NY, on ABC. Line: NU -1.5, over/under 42.5 (DraftKings).",
+    "bowlDetail": "Sat, Dec 26 · 12:00 p.m. ET, Yankee Stadium · Bronx, NY, on ABC. Line: NU -1.5, over/under 43.5 (DraftKings).",
     "bowlName": "Bad Boy Mowers Pinstripe Bowl",
     "bowlDate": "Sat, Dec 26",
     "bowlLocation": "Bronx, NY",
@@ -2022,7 +2022,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Indiana Hoosiers won the Big Ten title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Bad Boy Mowers Pinstripe Bowl vs. Virginia Cavaliers",
-    "bowlDetail": "Sat, Dec 26 · 12:00 p.m. ET, Yankee Stadium · Bronx, NY, on ABC. Line: NU -1.5, over/under 42.5 (DraftKings).",
+    "bowlDetail": "Sat, Dec 26 · 12:00 p.m. ET, Yankee Stadium · Bronx, NY, on ABC. Line: NU -1.5, over/under 43.5 (DraftKings).",
     "bowlName": "Bad Boy Mowers Pinstripe Bowl",
     "bowlDate": "Sat, Dec 26",
     "bowlLocation": "Bronx, NY",
@@ -2094,7 +2094,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Indiana Hoosiers won the Big Ten title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "ReliaQuest Bowl vs. Florida Gators",
-    "bowlDetail": "Thu, Dec 31 · 12:00 p.m. ET, Raymond James Stadium · Tampa, FL, on ESPN. Line: FLA -2.5, over/under 46.5 (DraftKings).",
+    "bowlDetail": "Thu, Dec 31 · 12:00 p.m. ET, Raymond James Stadium · Tampa, FL, on ESPN. Line: FLA -2.5, over/under 47.5 (DraftKings).",
     "bowlName": "ReliaQuest Bowl",
     "bowlDate": "Thu, Dec 31",
     "bowlLocation": "Tampa, FL",
@@ -2958,7 +2958,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Toledo Rockets won the MAC title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Famous Idaho Potato Bowl vs. Texas State Bobcats",
-    "bowlDetail": "Mon, Dec 21 · 2:30 p.m. ET, Albertsons Stadium · Boise, ID, on ESPN. Line: TXST -13.5, over/under 56.5 (DraftKings).",
+    "bowlDetail": "Mon, Dec 21 · 2:30 p.m. ET, Albertsons Stadium · Boise, ID, on ESPN. Line: TXST -13.5, over/under 55.5 (DraftKings).",
     "bowlName": "Famous Idaho Potato Bowl",
     "bowlDate": "Mon, Dec 21",
     "bowlLocation": "Boise, ID",
@@ -3678,7 +3678,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Boise State Broncos won the Pac-12 title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Famous Idaho Potato Bowl vs. Western Michigan Broncos",
-    "bowlDetail": "Mon, Dec 21 · 2:30 p.m. ET, Albertsons Stadium · Boise, ID, on ESPN. Line: TXST -13.5, over/under 56.5 (DraftKings).",
+    "bowlDetail": "Mon, Dec 21 · 2:30 p.m. ET, Albertsons Stadium · Boise, ID, on ESPN. Line: TXST -13.5, over/under 55.5 (DraftKings).",
     "bowlName": "Famous Idaho Potato Bowl",
     "bowlDate": "Mon, Dec 21",
     "bowlLocation": "Boise, ID",
@@ -4110,7 +4110,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Georgia Bulldogs won the SEC title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "ReliaQuest Bowl vs. Nebraska Cornhuskers",
-    "bowlDetail": "Thu, Dec 31 · 12:00 p.m. ET, Raymond James Stadium · Tampa, FL, on ESPN. Line: FLA -2.5, over/under 46.5 (DraftKings).",
+    "bowlDetail": "Thu, Dec 31 · 12:00 p.m. ET, Raymond James Stadium · Tampa, FL, on ESPN. Line: FLA -2.5, over/under 47.5 (DraftKings).",
     "bowlName": "ReliaQuest Bowl",
     "bowlDate": "Thu, Dec 31",
     "bowlLocation": "Tampa, FL",
@@ -6285,7 +6285,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-17T21:51:16Z"
+ "updatedAtUtc": "2026-12-17T22:46:27Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,
