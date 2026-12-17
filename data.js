@@ -1410,7 +1410,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Utah Utes won the Big 12 title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Radiance Technologies Independence Bowl vs. Washington Huskies",
-    "bowlDetail": "Tue, Dec 22 · 8:30 p.m. ET, Independence Stadium · Shreveport, LA, on ESPN. Line: WASH -7, over/under 49.5 (DraftKings).",
+    "bowlDetail": "Tue, Dec 22 · 8:30 p.m. ET, Independence Stadium · Shreveport, LA, on ESPN. Line: WASH -8.5, over/under 49.5 (DraftKings).",
     "bowlName": "Radiance Technologies Independence Bowl",
     "bowlDate": "Tue, Dec 22",
     "bowlLocation": "Shreveport, LA",
@@ -1986,7 +1986,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Indiana Hoosiers won the Big Ten title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Radiance Technologies Independence Bowl vs. Arizona State Sun Devils",
-    "bowlDetail": "Tue, Dec 22 · 8:30 p.m. ET, Independence Stadium · Shreveport, LA, on ESPN. Line: WASH -7, over/under 49.5 (DraftKings).",
+    "bowlDetail": "Tue, Dec 22 · 8:30 p.m. ET, Independence Stadium · Shreveport, LA, on ESPN. Line: WASH -8.5, over/under 49.5 (DraftKings).",
     "bowlName": "Radiance Technologies Independence Bowl",
     "bowlDate": "Tue, Dec 22",
     "bowlLocation": "Shreveport, LA",
@@ -2382,7 +2382,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Liberty lost to Jacksonville State Gamecocks 17-20 in the Conference USA Championship on Fri, Dec 4 at Williams Stadium (VA) · Lynchburg, VA.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Frisco Bowl vs. New Mexico Lobos",
-    "bowlDetail": "Wed, Dec 23 · 9:00 p.m. ET, Ford Center At The Star · Frisco, TX, on ESPN. Line: LIB -3, over/under 44.5 (DraftKings).",
+    "bowlDetail": "Wed, Dec 23 · 9:00 p.m. ET, Ford Center At The Star · Frisco, TX, on ESPN. Line: LIB -3, over/under 43.5 (DraftKings).",
     "bowlName": "Frisco Bowl",
     "bowlDate": "Wed, Dec 23",
     "bowlLocation": "Frisco, TX",
@@ -3282,7 +3282,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "New Mexico beat North Dakota State Bison 30-27 in the Mountain West Championship on Fri, Dec 4 at University Stadium (NM) · Albuquerque, NM.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Frisco Bowl vs. Liberty Flames",
-    "bowlDetail": "Wed, Dec 23 · 9:00 p.m. ET, Ford Center At The Star · Frisco, TX, on ESPN. Line: LIB -3, over/under 44.5 (DraftKings).",
+    "bowlDetail": "Wed, Dec 23 · 9:00 p.m. ET, Ford Center At The Star · Frisco, TX, on ESPN. Line: LIB -3, over/under 43.5 (DraftKings).",
     "bowlName": "Frisco Bowl",
     "bowlDate": "Wed, Dec 23",
     "bowlLocation": "Frisco, TX",
@@ -6285,7 +6285,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-17T21:34:47Z"
+ "updatedAtUtc": "2026-12-17T21:51:16Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,
