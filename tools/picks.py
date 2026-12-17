@@ -1,7 +1,7 @@
 """picks.py - lock a Cargaran pick for every bowl and CFP game BEFORE kickoff, grade it after the final.
 
 Run after update_data.py (GitHub Actions, hourly):   python tools/picks.py data.js picks.json
-- A pick is written once, while the game is still "pre" (not started), and is never changed afterward.
+- A pick is written once, in the last 24 hours before kickoff (game still "pre"), from that day's ratings, and is never changed afterward.
 - Games already under way or over with no pick are never back-filled (no after-the-fact picks).
 - Pick = pure Cargaran Rating difference (+ home-field 4.2 when not a neutral site); no Vegas line in it.
   The line at lock time is stored only so the record can be compared with Vegas.
@@ -14,6 +14,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from update_data import SITE, SEASON, HFA, get, game, wp, rnd, load  # noqa: E402
 
 CLOSE_PTS = 3.0
+LOCK_HOURS = 24  # lock window before kickoff: every earlier game is in the ratings, and the hourly job has many chances to catch it
 
 
 def main(data_path, picks_path):
@@ -23,14 +24,19 @@ def main(data_path, picks_path):
     have = {p["gameId"]: p for p in book["picks"]}
     ev = get(f"{SITE}/scoreboard?seasontype=3&week=1&groups=80&limit=300").get("events", [])
     now = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
-    locked = graded = 0
+    locked = graded = 0; upcoming = []
     for e in ev:
         g = game(e)
         if len(g["teams"]) != 2:
             continue
         a, b = g["teams"]
         p = have.get(g["id"])
-        if p is None and g["state"] == "pre" and rating.get(a["id"]) is not None and rating.get(b["id"]) is not None:
+        soon = dt.datetime.fromisoformat(g["iso"].replace("Z", "+00:00")) - dt.datetime.now(dt.timezone.utc) <= dt.timedelta(hours=LOCK_HOURS)
+        if p is None and g["state"] == "pre" and not soon and rating.get(a["id"]) is not None and rating.get(b["id"]) is not None:
+            home, away = (a, b) if a["home"] else (b, a); m2 = round(rating[home["id"]] - rating[away["id"]] + (0 if g["neutral"] else HFA), 1)
+            f2, d2 = (home, away) if m2 >= 0 else (away, home)
+            upcoming.append((g["iso"], rnd(g["name"]) if "Playoff" in g["name"] else g["name"], f2["name"], d2["name"], wp(abs(m2)), abs(m2)))
+        if p is None and g["state"] == "pre" and soon and rating.get(a["id"]) is not None and rating.get(b["id"]) is not None:
             home, away = (a, b) if a["home"] else (b, a)
             mg = round(rating[home["id"]] - rating[away["id"]] + (0 if g["neutral"] else HFA), 1)
             fav, dog = (home, away) if mg >= 0 else (away, home)
@@ -60,12 +66,16 @@ def main(data_path, picks_path):
     md = [f"# Cargaran locked picks - {SEASON} bowls and CFP", "",
           f"Record: **{r['right']}-{r['wrong']} in {r['games']} games** (close calls, winner and margin within {CLOSE_PTS:g} points: {r['close']})"
           + (f"; average miss on the margin {r['avgMarginMiss']} points." if done else "; grading starts with the first final."),
-          "Every pick was locked before kickoff and is never edited. Picks use the Cargaran Rating only, no betting lines.", "",
-          "| Kickoff (UTC) | Game | Pick | Win % | Margin | Vegas at lock | Result | Grade |", "|---|---|---|---|---|---|---|---| "]
+          "Every pick is locked in the last 24 hours before kickoff and never edited afterward. Picks use the Cargaran Rating only (rerun after every game), no betting lines.", "",
+          "| Kickoff (UTC) | Game | Pick | Win % | Margin | Vegas at lock | Result | Grade |", "|---|---|---|---|---|---|---|---|"]
     for p in book["picks"]:
         res = p.get("result")
         md.append(f"| {p['kickoffUtc'][:16]} | {p['game']} | {p['pick']} over {p['over']} | {p['winProb']}% | {p['projectedMargin']:g} | {p['vegasLineAtLock'] or '-'} | "
                   + (f"{p['pick']} {res['pickScore']:g}-{res['overScore']:g} | {res['grade']}" if res else "pending | -") + " |")
+    if upcoming:
+        md += ["", "## Coming up - current projection, NOT locked yet (locks 24 hours before kickoff; may change as ratings update)", "",
+               "| Kickoff (UTC) | Game | Projected winner | Win % | Margin |", "|---|---|---|---|---|"]
+        md += [f"| {k[:16]} | {gm} | {fa} over {da} | {pr}% | {mg:g} |" for k, gm, fa, da, pr, mg in sorted(upcoming)]
     open(os.path.join(os.path.dirname(os.path.abspath(picks_path)), "picks-record.md"), "w", encoding="utf-8").write("\n".join(md) + "\n")
     print(f"picks: {locked} newly locked, {graded} newly graded, {len(book['picks'])} total; record {r['right']}-{r['wrong']} in {r['games']}")
 
