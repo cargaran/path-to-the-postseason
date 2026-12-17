@@ -262,9 +262,18 @@ if(!root) return;
 var data=null, selectedId="252", searchQuery="", activeTab="picture";
 var followSet={};
 try{ (JSON.parse(localStorage.getItem(LS_FOLLOW)||"[]")).forEach(function(id){followSet[id]=1;}); }catch(e){}
-try{ var cached=localStorage.getItem(LS_CACHE); if(cached) data=JSON.parse(cached); }catch(e){}
+try{ var cached=localStorage.getItem(LS_CACHE); if(cached){ var cd=JSON.parse(cached); var snapAt=window.CARGARAN_SNAPSHOT&&window.CARGARAN_SNAPSHOT.updatedAtUtc; if(cd&&snapAt&&cd.updatedAtUtc===snapAt) data=cd; } }catch(e){} /* saved copy only if it came from this same data.js (auto-refresh v1) */
 if(!data) data=window.CARGARAN_SNAPSHOT;
 if(!data.teams.some(function(t){return t.id===selectedId;})) selectedId=data.teams[0].id;
+/* team-links-v1: ?team=BYU (abbr, short name, full name or ESPN id) opens that team; the address follows the picked team so it can be shared */
+function teamFromParam(v){ if(!v) return null; v=String(v).trim().toLowerCase().replace(/[-_+]/g," "); for(var i=0;i<data.teams.length;i++){ var t=data.teams[i]; if(t.id===v||t.abbr.toLowerCase()===v||t.short.toLowerCase()===v||t.name.toLowerCase()===v) return t; } return null; }
+try{ var qp=new URLSearchParams(location.search).get("team"); var qt=teamFromParam(qp); if(qt) selectedId=qt.id; }catch(e){}
+function teamLink(t){ return location.origin+location.pathname+"?team="+encodeURIComponent(t.abbr); }
+function syncTeamUrl(t){ try{ if(t&&history.replaceState&&location.protocol.indexOf("http")===0) history.replaceState(null,"","?team="+encodeURIComponent(t.abbr)); }catch(e){} }
+function shareTeam(t){ var url=teamLink(t), title=t.name+" — Path to the Postseason", text=t.name+": "+((t.path&&t.path.playoffHeadline)||"postseason path")+" · Cargaran";
+  if(navigator.share){ navigator.share({title:title,text:text,url:url}).catch(function(){}); return; }
+  var done=function(){ var b=document.getElementById("share-team"); if(b){ b.textContent="Link copied"; setTimeout(function(){ b.textContent="Share"; },2000); } };
+  if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(url).then(done,function(){ prompt("Copy this link:",url); }); } else { prompt("Copy this link:",url); } }
 
 /* sports-search-fix-v1: Search button / Enter jump to the matched team's board, via the same destination a row tap produces. Typing still filters live; the conference browse flow is untouched. */
 function applySearch(){
@@ -287,7 +296,7 @@ function render(){
   var h="";
   h+='<header><p class="kicker">Path to the Postseason</p><h1>'+esc((weekParts[0]||"Championship Week").trim())+'</h1>'
     +(weekParts[1]?'<p class="font-display" style="font-size:18px;text-transform:uppercase;color:var(--dim);margin:4px 0 0">'+esc(weekParts[1].trim())+'</p>':"")
-    +'<div class="small dim" style="margin-top:12px;display:flex;flex-wrap:wrap;gap:16px"><span>Data as of <strong style="color:var(--text)">'+esc(data.asOf)+'</strong></span><span>Championship week: title games Dec 4-5 · next CFP rankings Tue Dec 1 · final selection Sun Dec 6</span></div>'
+    +'<div class="small dim" style="margin-top:12px;display:flex;flex-wrap:wrap;gap:16px"><span>Data as of <strong style="color:var(--text)">'+esc(data.asOf)+'</strong></span><span>'+esc(ov.headerNote||"Championship week: title games Dec 4-5 · next CFP rankings Tue Dec 1 · final selection Sun Dec 6")+'</span></div>'
     +(ov.rankingsLabel?'<p class="xs dim" style="margin-top:8px;line-height:1.6">'+esc(ov.rankingsLabel)+'</p>':"")+'</header>';
 
   /* Tabs — Postseason Picture (everything below) | Bowl Game Predictions */
@@ -304,10 +313,11 @@ function render(){
 
   /* Verdict board */
   var t=null; data.teams.forEach(function(x){ if(x.id===selectedId) t=x; });
+  syncTeamUrl(t);
   if(t){
     var p=t.path||{titleStatus:t.titleStatus,bowlStatus:t.bowlStatus,playoffStatus:t.playoffStatus};
     var tg=titleGameFor(t.conference), lad=ladderFor(t.conference);
-    h+='<div id="board" style="margin-top:28px"><div class="hero"><div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center">'+teamLogoHTML(t.id, t.abbr, "lg")+'<h2 class="font-display" style="margin:0;font-size:30px;text-transform:uppercase;line-height:1">'+esc(t.name)+'</h2>'
+    h+='<div id="board" style="margin-top:28px"><div class="hero"><div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center">'+teamLogoHTML(t.id, t.abbr, "lg")+'<h2 class="font-display" style="margin:0;font-size:30px;text-transform:uppercase;line-height:1">'+esc(t.name)+'</h2><button type="button" class="btn" id="share-team" aria-label="Share a link to this team">Share</button>'
       +(t.cfpRank!=null?'<span class="pill pill-cfp">CFP No. '+t.cfpRank+'</span>':"")
       +'<button type="button" class="star'+(followSet[t.id]?' on':'')+'" data-follow="'+esc(t.id)+'" aria-label="Follow '+esc(t.name)+'" style="font-size:22px">'+(followSet[t.id]?"★":"☆")+'</button></div>'
       +'<p class="sub">'+esc(t.conference)+(t.division?' · '+esc(t.division):"")+' · '+t.wins+'-'+t.losses+' overall · '+t.confWins+'-'+t.confLosses+' in conference'+(p.playoffSeed!=null?' · Projected playoff seed No. '+p.playoffSeed:"")+'</p></div>';
@@ -392,6 +402,7 @@ function bind(){
   var input=document.getElementById("team-search");
   if(input){ input.addEventListener("input",function(){ var pos=input.selectionStart; searchQuery=input.value; var list=document.getElementById("team-list"); if(list){ list.innerHTML=renderTeamsHTML(data,selectedId,followSet,searchQuery); bindList(list); } var ni=document.getElementById("team-search"); if(ni){ ni.focus(); try{ni.setSelectionRange(pos,pos);}catch(e){} } });
     input.addEventListener("keydown",function(e){ if(e.key==="Enter"){ e.preventDefault(); applySearch(); } }); }
+  var shb=document.getElementById("share-team"); if(shb){ shb.addEventListener("click",function(){ var st=null; data.teams.forEach(function(x){ if(x.id===selectedId) st=x; }); if(st) shareTeam(st); }); }
   var sbtn=document.getElementById("team-search-btn");
   if(sbtn){ sbtn.addEventListener("click",function(){ applySearch(); }); }
   var cbtn=document.getElementById("team-clear-btn");
