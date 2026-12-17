@@ -150,7 +150,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "UTSA Roadrunners won the American title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "CURE Auto Insurance Boca Raton Bowl vs. UConn Huskies",
-    "bowlDetail": "Fri, Dec 18 · 11:00 a.m. ET, Flagler Credit Union Stadium · Boca Raton, FL, on ESPN. Line: CONN -1.5, over/under 68.5 (DraftKings).",
+    "bowlDetail": "Fri, Dec 18 · 11:00 a.m. ET, Flagler Credit Union Stadium · Boca Raton, FL, on ESPN. Line: CONN -1.5, over/under 69.5 (DraftKings).",
     "bowlName": "CURE Auto Insurance Boca Raton Bowl",
     "bowlDate": "Fri, Dec 18",
     "bowlLocation": "Boca Raton, FL",
@@ -2778,7 +2778,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Independents do not play for a conference title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "CURE Auto Insurance Boca Raton Bowl vs. Florida Atlantic Owls",
-    "bowlDetail": "Fri, Dec 18 · 11:00 a.m. ET, Flagler Credit Union Stadium · Boca Raton, FL, on ESPN. Line: CONN -1.5, over/under 68.5 (DraftKings).",
+    "bowlDetail": "Fri, Dec 18 · 11:00 a.m. ET, Flagler Credit Union Stadium · Boca Raton, FL, on ESPN. Line: CONN -1.5, over/under 69.5 (DraftKings).",
     "bowlName": "CURE Auto Insurance Boca Raton Bowl",
     "bowlDate": "Fri, Dec 18",
     "bowlLocation": "Boca Raton, FL",
@@ -6285,7 +6285,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-17T22:46:27Z"
+ "updatedAtUtc": "2026-12-17T23:44:11Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,
