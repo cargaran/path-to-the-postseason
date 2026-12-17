@@ -25,11 +25,14 @@ jobs:
           python-version: "3.12"
       - name: Refresh data.js from ESPN
         run: python tools/update_data.py data.js
+      - name: Lock picks before kickoff, grade finals
+        run: python tools/picks.py data.js picks.json
       - name: Commit if changed
         run: |
-          if git diff --quiet -- data.js; then echo "no change"; exit 0; fi
+          git add -N picks.json picks-record.md 2>/dev/null || true
+          if git diff --quiet -- data.js picks.json picks-record.md; then echo "no change"; exit 0; fi
           git config user.name "postseason-refresh-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data.js
+          git add data.js picks.json picks-record.md
           git commit -m "Auto-refresh data.js from ESPN ($(date -u +%Y-%m-%dT%H:%MZ))"
           git push
