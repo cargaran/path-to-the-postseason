@@ -42,6 +42,20 @@
    "neutral": false,
    "vegasLineAtLock": "IU -1.5",
    "lockedAtUtc": "2026-12-18T01:13Z"
+  },
+  {
+   "gameId": "401874296",
+   "game": "First Round",
+   "kickoffUtc": "2026-12-19T17:00Z",
+   "pick": "Tennessee Volunteers",
+   "pickId": "2633",
+   "over": "Iowa Hawkeyes",
+   "overId": "2294",
+   "winProb": 66,
+   "projectedMargin": 6.5,
+   "neutral": false,
+   "vegasLineAtLock": "TENN -4",
+   "lockedAtUtc": "2026-12-18T17:46Z"
   }
  ],
  "record": {
@@ -50,6 +64,6 @@
   "wrong": 0,
   "close": 0,
   "avgMarginMiss": null,
-  "updatedAtUtc": "2026-12-18T16:50Z"
+  "updatedAtUtc": "2026-12-18T17:46Z"
  }
 }
