@@ -35,7 +35,15 @@
    "projectedMargin": 14.9,
    "neutral": true,
    "vegasLineAtLock": "ALA -16.5",
-   "lockedAtUtc": "2026-12-17T21:27Z"
+   "lockedAtUtc": "2026-12-17T21:27Z",
+   "result": {
+    "pickScore": 37.0,
+    "overScore": 27.0,
+    "actualMargin": 10.0,
+    "marginMiss": 4.9,
+    "grade": "HIT",
+    "gradedAtUtc": "2026-12-18T23:44Z"
+   }
   },
   {
    "gameId": "401874295",
@@ -45,8 +53,8 @@
    "pickId": "252",
    "over": "Indiana Hoosiers",
    "overId": "84",
-   "winProb": 59,
-   "projectedMargin": 3.6,
+   "winProb": 53,
+   "projectedMargin": 1,
    "neutral": false,
    "vegasLineAtLock": "IU -1.5",
    "lockedAtUtc": "2026-12-18T01:13Z"
@@ -59,8 +67,8 @@
    "pickId": "2633",
    "over": "Iowa Hawkeyes",
    "overId": "2294",
-   "winProb": 66,
-   "projectedMargin": 6.5,
+   "winProb": 65,
+   "projectedMargin": 6,
    "neutral": false,
    "vegasLineAtLock": "TENN -4",
    "lockedAtUtc": "2026-12-18T17:46Z"
@@ -73,19 +81,19 @@
    "pickId": "251",
    "over": "Boise State Broncos",
    "overId": "68",
-   "winProb": 71,
-   "projectedMargin": 9.1,
+   "winProb": 72,
+   "projectedMargin": 8,
    "neutral": false,
    "vegasLineAtLock": "TEX -17.5",
    "lockedAtUtc": "2026-12-18T20:49Z"
   }
  ],
  "record": {
-  "games": 1,
-  "right": 0,
+  "games": 2,
+  "right": 1,
   "wrong": 1,
   "close": 0,
-  "avgMarginMiss": 29.3,
-  "updatedAtUtc": "2026-12-18T22:46Z"
+  "avgMarginMiss": 17.1,
+  "updatedAtUtc": "2026-12-18T23:44Z"
  }
 }
