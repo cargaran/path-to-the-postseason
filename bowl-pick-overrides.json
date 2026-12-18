@@ -1,0 +1,601 @@
+{
+ "purpose": "Danny's ruling Dec 18, 2026: the locked bowl predictions are the record; picks for these games must equal them.",
+ "locked": "2026-12-18",
+ "games": {
+  "401874295": {
+   "gameId": "401874295",
+   "game": "First Round",
+   "kickoffUtc": "2026-12-19T01:00Z",
+   "pick": "BYU Cougars",
+   "pickId": "252",
+   "over": "Indiana Hoosiers",
+   "overId": "84",
+   "winProb": 53,
+   "projectedMargin": 1,
+   "predScore": {
+    "BYU Cougars": 22,
+    "Indiana Hoosiers": 21
+   },
+   "neutral": false,
+   "source": "predictions-2026-bowl-season-real.json (locked Dec 18, 2026)"
+  },
+  "401874296": {
+   "gameId": "401874296",
+   "game": "First Round",
+   "kickoffUtc": "2026-12-19T17:00Z",
+   "pick": "Tennessee Volunteers",
+   "pickId": "2633",
+   "over": "Iowa Hawkeyes",
+   "overId": "2294",
+   "winProb": 65,
+   "projectedMargin": 6,
+   "predScore": {
+    "Tennessee Volunteers": 22,
+    "Iowa Hawkeyes": 16
+   },
+   "neutral": false,
+   "source": "predictions-2026-bowl-season-real.json (locked Dec 18, 2026)"
+  },
+  "401874297": {
+   "gameId": "401874297",
+   "game": "First Round",
+   "kickoffUtc": "2026-12-19T20:30Z",
+   "pick": "Texas Longhorns",
+   "pickId": "251",
+   "over": "Boise State Broncos",
+   "overId": "68",
+   "winProb": 72,
+   "projectedMargin": 8,
+   "predScore": {
+    "Texas Longhorns": 32,
+    "Boise State Broncos": 24
+   },
+   "neutral": false,
+   "source": "predictions-2026-bowl-season-real.json (locked Dec 18, 2026)"
+  },
+  "401874298": {
+   "gameId": "401874298",
+   "game": "First Round",
+   "kickoffUtc": "2026-12-20T00:30Z",
+   "pick": "Miami Hurricanes",
+   "pickId": "2390",
+   "over": "Texas Tech Red Raiders",
+   "overId": "2641",
+   "winProb": 74,
+   "projectedMargin": 10,
+   "predScore": {
+    "Miami Hurricanes": 40,
+    "Texas Tech Red Raiders": 30
+   },
+   "neutral": false,
+   "source": "predictions-2026-bowl-season-real.json (locked Dec 18, 2026)"
+  },
+  "401874407": {
+   "gameId": "401874407",
+   "game": "Myrtle Beach Bowl",
+   "kickoffUtc": "2026-12-21T16:00Z",
+   "pick": "App State Mountaineers",
+   "pickId": "2026",
+   "over": "Middle Tennessee Blue Raiders",
+   "overId": "2393",
+   "winProb": 52,
+   "projectedMargin": 1,
+   "predScore": {
+    "App State Mountaineers": 29,
+    "Middle Tennessee Blue Raiders": 28
+   },
+   "neutral": true,
+   "source": "predictions-2026-bowl-season-real.json (locked Dec 18, 2026)"
+  },
+  "401874408": {
+   "gameId": "401874408",
+   "game": "Famous Idaho Potato Bowl",
+   "kickoffUtc": "2026-12-21T19:30Z",
+   "pick": "Texas State Bobcats",
+   "pickId": "326",
+   "over": "Western Michigan Broncos",
+   "overId": "2711",
+   "winProb": 68,
+   "projectedMargin": 7,
+   "predScore": {
+    "Texas State Bobcats": 35,
+    "Western Michigan Broncos": 28
+   },
+   "neutral": true,
+   "source": "predictions-2026-bowl-season-real.json (locked Dec 18, 2026)"
+  },
+  "401874409": {
+   "gameId": "401874409",
+   "game": "Sanders Grossman Law Puerto Rico Bowl",
+   "kickoffUtc": "2026-12-22T18:30Z",
+   "pick": "Miami (OH) RedHawks",
+   "pickId": "193",
+   "over": "Delaware Blue Hens",
+   "overId": "48",
+   "winProb": 63,
+   "projectedMargin": 5,
+   "predScore": {
+    "Miami (OH) RedHawks": 32,
+    "Delaware Blue Hens": 27
+   },
+   "neutral": true,
+   "source": "predictions-2026-bowl-season-real.json (locked Dec 18, 2026)"
+  },
+  "401874410": {
+   "gameId": "401874410",
+   "game": "StaffDNA Cure Bowl",
+   "kickoffUtc": "2026-12-22T22:00Z",
+   "pick": "Georgia Southern Eagles",
+   "pickId": "290",
+   "over": "Toledo Rockets",
+   "overId": "2649",
+   "winProb": 51,
+   "projectedMargin": 1,
+   "predScore": {
+    "Georgia Southern Eagles": 28,
+    "Toledo Rockets": 27
+   },
+   "neutral": true,
+   "source": "predictions-2026-bowl-season-real.json (locked Dec 18, 2026)"
+  },
+  "401874411": {
+   "gameId": "401874411",
+   "game": "Radiance Technologies Independence Bowl",
+   "kickoffUtc": "2026-12-23T01:30Z",
+   "pick": "Washington Huskies",
+   "pickId": "264",
+   "over": "Arizona State Sun Devils",
+   "overId": "9",
+   "winProb": 59,
+   "projectedMargin": 3,
+   "predScore": {
+    "Washington Huskies": 29,
+    "Arizona State Sun Devils": 26
+   },
+   "neutral": true,
+   "source": "predictions-2026-bowl-season-real.json (locked Dec 18, 2026)"
+  },
+  "401874412": {
+   "gameId": "401874412",
+   "game": "AWM New Orleans Bowl",
+   "kickoffUtc": "2026-12-23T19:00Z",
+   "pick": "Jacksonville State Gamecocks",
+   "pickId": "55",
+   "over": "Louisiana Ragin' Cajuns",
+   "overId": "309",
+   "winProb": 52,
+   "projectedMargin": 1,
+   "predScore": {
+    "Jacksonville State Gamecocks": 27,
+    "Louisiana Ragin' Cajuns": 26
+   },
+   "neutral": true,
+   "source": "predictions-2026-bowl-season-real.json (locked Dec 18, 2026)"
+  },
+  "401874413": {
+   "gameId": "401874413",
+   "game": "Lockheed Martin Armed Forces Bowl",
+   "kickoffUtc": "2026-12-23T22:30Z",
+   "pick": "Air Force Falcons",
+   "pickId": "2005",
+   "over": "UTSA Roadrunners",
+   "overId": "2636",
+   "winProb": 52,
+   "projectedMargin": 1,
+   "predScore": {
+    "Air Force Falcons": 28,
+    "UTSA Roadrunners": 27
+   },
+   "neutral": true,
+   "source": "predictions-2026-bowl-season-real.json (locked Dec 18, 2026)"
+  },
+  "401915245": {
+   "gameId": "401915245",
+   "game": "San Diego County Credit Union Poinsettia Bowl",
+   "kickoffUtc": "2026-12-24T00:30Z",
+   "pick": "Oregon State Beavers",
+   "pickId": "204",
+   "over": "Stanford Cardinal",
+   "overId": "24",
+   "winProb": 70,
+   "projectedMargin": 8,
+   "predScore": {
+    "Oregon State Beavers": 39,
+    "Stanford Cardinal": 31
+   },
+   "neutral": true,
+   "source": "predictions-2026-bowl-season-real.json (locked Dec 18, 2026)"
+  },
+  "401874414": {
+   "gameId": "401874414",
+   "game": "Frisco Bowl",
+   "kickoffUtc": "2026-12-24T02:00Z",
+   "pick": "Liberty Flames",
+   "pickId": "2335",
+   "over": "New Mexico Lobos",
+   "overId": "167",
+   "winProb": 62,
+   "projectedMargin": 4,
+   "predScore": {
+    "Liberty Flames": 27,
+    "New Mexico Lobos": 23
+   },
+   "neutral": true,
+   "source": "predictions-2026-bowl-season-real.json (locked Dec 18, 2026)"
+  },
+  "401874415": {
+   "gameId": "401874415",
+   "game": "Isleta New Mexico Bowl",
+   "kickoffUtc": "2026-12-24T19:30Z",
+   "pick": "Wyoming Cowboys",
+   "pickId": "2751",
+   "over": "Tulane Green Wave",
+   "overId": "2655",
+   "winProb": 62,
+   "projectedMargin": 5,
+   "predScore": {
+    "Wyoming Cowboys": 23,
+    "Tulane Green Wave": 18
+   },
+   "neutral": true,
+   "source": "predictions-2026-bowl-season-real.json (locked Dec 18, 2026)"
+  },
+  "401874416": {
+   "gameId": "401874416",
+   "game": "Sheraton Hawaiʻi Bowl",
+   "kickoffUtc": "2026-12-25T00:00Z",
+   "pick": "UNLV Rebels",
+   "pickId": "2439",
+   "over": "San Diego State Aztecs",
+   "overId": "21",
+   "winProb": 65,
+   "projectedMargin": 6,
+   "predScore": {
+    "UNLV Rebels": 29,
+    "San Diego State Aztecs": 23
+   },
+   "neutral": true,
+   "source": "predictions-2026-bowl-season-real.json (locked Dec 18, 2026)"
+  },
+  "401874417": {
+   "gameId": "401874417",
+   "game": "Bad Boy Mowers Pinstripe Bowl",
+   "kickoffUtc": "2026-12-26T17:00Z",
+   "pick": "Northwestern Wildcats",
+   "pickId": "77",
+   "over": "Virginia Cavaliers",
+   "overId": "258",
+   "winProb": 63,
+   "projectedMargin": 5,
+   "predScore": {
+    "Northwestern Wildcats": 27,
+    "Virginia Cavaliers": 22
+   },
+   "neutral": true,
+   "source": "predictions-2026-bowl-season-real.json (locked Dec 18, 2026)"
+  },
+  "401874418": {
+   "gameId": "401874418",
+   "game": "Wasabi Fenway Bowl",
+   "kickoffUtc": "2026-12-26T19:00Z",
+   "pick": "James Madison Dukes",
+   "pickId": "256",
+   "over": "Pittsburgh Panthers",
+   "overId": "221",
+   "winProb": 70,
+   "projectedMargin": 7,
+   "predScore": {
+    "James Madison Dukes": 33,
+    "Pittsburgh Panthers": 26
+   },
+   "neutral": true,
+   "source": "predictions-2026-bowl-season-real.json (locked Dec 18, 2026)"
+  },
+  "401874419": {
+   "gameId": "401874419",
+   "game": "Duke's Mayo Bowl",
+   "kickoffUtc": "2026-12-26T20:30Z",
+   "pick": "North Carolina Tar Heels",
+   "pickId": "153",
+   "over": "Illinois Fighting Illini",
+   "overId": "356",
+   "winProb": 62,
+   "projectedMargin": 5,
+   "predScore": {
+    "North Carolina Tar Heels": 29,
+    "Illinois Fighting Illini": 24
+   },
+   "neutral": true,
+   "source": "predictions-2026-bowl-season-real.json (locked Dec 18, 2026)"
+  },
+  "401874420": {
+   "gameId": "401874420",
+   "game": "68 Ventures Bowl",
+   "kickoffUtc": "2026-12-26T22:30Z",
+   "pick": "Central Michigan Chippewas",
+   "pickId": "2117",
+   "over": "Marshall Thundering Herd",
+   "overId": "276",
+   "winProb": 60,
+   "projectedMargin": 4,
+   "predScore": {
+    "Central Michigan Chippewas": 25,
+    "Marshall Thundering Herd": 21
+   },
+   "neutral": true,
+   "source": "predictions-2026-bowl-season-real.json (locked Dec 18, 2026)"
+  },
+  "401874422": {
+   "gameId": "401874422",
+   "game": "Cactus Bowl",
+   "kickoffUtc": "2026-12-27T00:30Z",
+   "pick": "UCF Knights",
+   "pickId": "2116",
+   "over": "Minnesota Golden Gophers",
+   "overId": "135",
+   "winProb": 67,
+   "projectedMargin": 6,
+   "predScore": {
+    "UCF Knights": 30,
+    "Minnesota Golden Gophers": 24
+   },
+   "neutral": true,
+   "source": "predictions-2026-bowl-season-real.json (locked Dec 18, 2026)"
+  },
+  "401874423": {
+   "gameId": "401874423",
+   "game": "Freedom Mortgage Military Bowl",
+   "kickoffUtc": "2026-12-28T19:00Z",
+   "pick": "Army Black Knights",
+   "pickId": "349",
+   "over": "Virginia Tech Hokies",
+   "overId": "259",
+   "winProb": 52,
+   "projectedMargin": 1,
+   "predScore": {
+    "Army Black Knights": 29,
+    "Virginia Tech Hokies": 28
+   },
+   "neutral": true,
+   "source": "predictions-2026-bowl-season-real.json (locked Dec 18, 2026)"
+  },
+  "401915453": {
+   "gameId": "401915453",
+   "game": "The Onion Holiday Bowl",
+   "kickoffUtc": "2026-12-28T22:00Z",
+   "pick": "Arizona Wildcats",
+   "pickId": "12",
+   "over": "Duke Blue Devils",
+   "overId": "150",
+   "winProb": 60,
+   "projectedMargin": 4,
+   "predScore": {
+    "Arizona Wildcats": 28,
+    "Duke Blue Devils": 24
+   },
+   "neutral": true,
+   "source": "predictions-2026-bowl-season-real.json (locked Dec 18, 2026)"
+  },
+  "401874424": {
+   "gameId": "401874424",
+   "game": "JLab Birmingham Bowl",
+   "kickoffUtc": "2026-12-29T19:00Z",
+   "pick": "South Carolina Gamecocks",
+   "pickId": "2579",
+   "over": "East Carolina Pirates",
+   "overId": "151",
+   "winProb": 72,
+   "projectedMargin": 9,
+   "predScore": {
+    "South Carolina Gamecocks": 30,
+    "East Carolina Pirates": 21
+   },
+   "neutral": true,
+   "source": "predictions-2026-bowl-season-real.json (locked Dec 18, 2026)"
+  },
+  "401874425": {
+   "gameId": "401874425",
+   "game": "Pop-Tarts Bowl",
+   "kickoffUtc": "2026-12-29T22:30Z",
+   "pick": "Oklahoma State Cowboys",
+   "pickId": "197",
+   "over": "Clemson Tigers",
+   "overId": "228",
+   "winProb": 67,
+   "projectedMargin": 7,
+   "predScore": {
+    "Oklahoma State Cowboys": 33,
+    "Clemson Tigers": 26
+   },
+   "neutral": true,
+   "source": "predictions-2026-bowl-season-real.json (locked Dec 18, 2026)"
+  },
+  "401874426": {
+   "gameId": "401874426",
+   "game": "Valero Alamo Bowl",
+   "kickoffUtc": "2026-12-30T02:00Z",
+   "pick": "Oregon Ducks",
+   "pickId": "2483",
+   "over": "Houston Cougars",
+   "overId": "248",
+   "winProb": 53,
+   "projectedMargin": 1,
+   "predScore": {
+    "Oregon Ducks": 29,
+    "Houston Cougars": 28
+   },
+   "neutral": true,
+   "source": "predictions-2026-bowl-season-real.json (locked Dec 18, 2026)"
+  },
+  "401874427": {
+   "gameId": "401874427",
+   "game": "TaxSlayer Gator Bowl",
+   "kickoffUtc": "2026-12-30T16:30Z",
+   "pick": "Louisville Cardinals",
+   "pickId": "97",
+   "over": "Auburn Tigers",
+   "overId": "2",
+   "winProb": 67,
+   "projectedMargin": 7,
+   "predScore": {
+    "Louisville Cardinals": 33,
+    "Auburn Tigers": 26
+   },
+   "neutral": true,
+   "source": "predictions-2026-bowl-season-real.json (locked Dec 18, 2026)"
+  },
+  "401874428": {
+   "gameId": "401874428",
+   "game": "Liberty Mutual Music City Bowl",
+   "kickoffUtc": "2026-12-30T20:00Z",
+   "pick": "Penn State Nittany Lions",
+   "pickId": "213",
+   "over": "Kentucky Wildcats",
+   "overId": "96",
+   "winProb": 55,
+   "projectedMargin": 2,
+   "predScore": {
+    "Penn State Nittany Lions": 27,
+    "Kentucky Wildcats": 25
+   },
+   "neutral": true,
+   "source": "predictions-2026-bowl-season-real.json (locked Dec 18, 2026)"
+  },
+  "401874429": {
+   "gameId": "401874429",
+   "game": "ReliaQuest Bowl",
+   "kickoffUtc": "2026-12-31T17:00Z",
+   "pick": "Nebraska Cornhuskers",
+   "pickId": "158",
+   "over": "Florida Gators",
+   "overId": "57",
+   "winProb": 56,
+   "projectedMargin": 2,
+   "predScore": {
+    "Nebraska Cornhuskers": 27,
+    "Florida Gators": 25
+   },
+   "neutral": true,
+   "source": "predictions-2026-bowl-season-real.json (locked Dec 18, 2026)"
+  },
+  "401874396": {
+   "gameId": "401874396",
+   "game": "Old El Paso Sun Bowl",
+   "kickoffUtc": "2026-12-31T19:00Z",
+   "pick": "UCLA Bruins",
+   "pickId": "26",
+   "over": "SMU Mustangs",
+   "overId": "2567",
+   "winProb": 71,
+   "projectedMargin": 8,
+   "predScore": {
+    "UCLA Bruins": 31,
+    "SMU Mustangs": 23
+   },
+   "neutral": true,
+   "source": "predictions-2026-bowl-season-real.json (locked Dec 18, 2026)"
+  },
+  "401874430": {
+   "gameId": "401874430",
+   "game": "Las Vegas Bowl",
+   "kickoffUtc": "2026-12-31T20:45Z",
+   "pick": "Ole Miss Rebels",
+   "pickId": "145",
+   "over": "USC Trojans",
+   "overId": "30",
+   "winProb": 52,
+   "projectedMargin": 1,
+   "predScore": {
+    "Ole Miss Rebels": 33,
+    "USC Trojans": 32
+   },
+   "neutral": true,
+   "source": "predictions-2026-bowl-season-real.json (locked Dec 18, 2026)"
+  },
+  "401874431": {
+   "gameId": "401874431",
+   "game": "Kinder's Texas Bowl",
+   "kickoffUtc": "2027-01-01T00:30Z",
+   "pick": "Missouri Tigers",
+   "pickId": "142",
+   "over": "Baylor Bears",
+   "overId": "239",
+   "winProb": 55,
+   "projectedMargin": 2,
+   "predScore": {
+    "Missouri Tigers": 26,
+    "Baylor Bears": 24
+   },
+   "neutral": true,
+   "source": "predictions-2026-bowl-season-real.json (locked Dec 18, 2026)"
+  },
+  "401874432": {
+   "gameId": "401874432",
+   "game": "Ethos Citrus Bowl",
+   "kickoffUtc": "2027-01-02T17:00Z",
+   "pick": "Wisconsin Badgers",
+   "pickId": "275",
+   "over": "Oklahoma Sooners",
+   "overId": "201",
+   "winProb": 64,
+   "projectedMargin": 5,
+   "predScore": {
+    "Wisconsin Badgers": 22,
+    "Oklahoma Sooners": 17
+   },
+   "neutral": true,
+   "source": "predictions-2026-bowl-season-real.json (locked Dec 18, 2026)"
+  },
+  "401874433": {
+   "gameId": "401874433",
+   "game": "SERVPRO First Responder Bowl",
+   "kickoffUtc": "2027-01-02T20:30Z",
+   "pick": "Memphis Tigers",
+   "pickId": "235",
+   "over": "Louisiana Tech Bulldogs",
+   "overId": "2348",
+   "winProb": 51,
+   "projectedMargin": 1,
+   "predScore": {
+    "Memphis Tigers": 36,
+    "Louisiana Tech Bulldogs": 35
+   },
+   "neutral": true,
+   "source": "predictions-2026-bowl-season-real.json (locked Dec 18, 2026)"
+  },
+  "401923399": {
+   "gameId": "401923399",
+   "game": "Snoop Dogg Arizona Bowl",
+   "kickoffUtc": "2027-01-02T21:30Z",
+   "pick": "North Dakota State Bison",
+   "pickId": "2449",
+   "over": "Ohio Bobcats",
+   "overId": "195",
+   "winProb": 72,
+   "projectedMargin": 8,
+   "predScore": {
+    "North Dakota State Bison": 30,
+    "Ohio Bobcats": 22
+   },
+   "neutral": true,
+   "source": "predictions-2026-bowl-season-real.json (locked Dec 18, 2026)"
+  },
+  "401874395": {
+   "gameId": "401874395",
+   "game": "AutoZone Liberty Bowl",
+   "kickoffUtc": "2027-01-03T00:30Z",
+   "pick": "LSU Tigers",
+   "pickId": "99",
+   "over": "Iowa State Cyclones",
+   "overId": "66",
+   "winProb": 79,
+   "projectedMargin": 12,
+   "predScore": {
+    "LSU Tigers": 35,
+    "Iowa State Cyclones": 23
+   },
+   "neutral": true,
+   "source": "predictions-2026-bowl-season-real.json (locked Dec 18, 2026)"
+  }
+ }
+}
