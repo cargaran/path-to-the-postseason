@@ -28,6 +28,20 @@
    "neutral": true,
    "vegasLineAtLock": "ALA -16.5",
    "lockedAtUtc": "2026-12-17T21:27Z"
+  },
+  {
+   "gameId": "401874295",
+   "game": "First Round",
+   "kickoffUtc": "2026-12-19T01:00Z",
+   "pick": "BYU Cougars",
+   "pickId": "252",
+   "over": "Indiana Hoosiers",
+   "overId": "84",
+   "winProb": 59,
+   "projectedMargin": 3.6,
+   "neutral": false,
+   "vegasLineAtLock": "IU -1.5",
+   "lockedAtUtc": "2026-12-18T01:13Z"
   }
  ],
  "record": {
@@ -36,6 +50,6 @@
   "wrong": 0,
   "close": 0,
   "avgMarginMiss": null,
-  "updatedAtUtc": "2026-12-17T23:44Z"
+  "updatedAtUtc": "2026-12-18T01:13Z"
  }
 }
