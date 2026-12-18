@@ -150,7 +150,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "UTSA Roadrunners won the American title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "CURE Auto Insurance Boca Raton Bowl vs. UConn Huskies",
-    "bowlDetail": "Fri, Dec 18 · 11:00 a.m. ET, Flagler Credit Union Stadium · Boca Raton, FL, on ESPN. Line: CONN -1.5, over/under 68.5 (Draft Kings).",
+    "bowlDetail": "Fri, Dec 18 · 11:00 a.m. ET, Flagler Credit Union Stadium · Boca Raton, FL, on ESPN. Line: CONN -1.5, over/under 69.5 (Draft Kings).",
     "bowlName": "CURE Auto Insurance Boca Raton Bowl",
     "bowlDate": "Fri, Dec 18",
     "bowlLocation": "Boca Raton, FL",
@@ -2418,7 +2418,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Jax State beat Liberty Flames 20-17 in the Conference USA Championship on Fri, Dec 4 at Williams Stadium (VA) · Lynchburg, VA.",
     "bowlStatus": "eligible",
     "bowlHeadline": "AWM New Orleans Bowl vs. Louisiana Ragin' Cajuns",
-    "bowlDetail": "Wed, Dec 23 · 2:00 p.m. ET, Caesars Superdome · New Orleans, LA, on ESPN. Line: UL -2.5, over/under 49.5 (Draft Kings).",
+    "bowlDetail": "Wed, Dec 23 · 2:00 p.m. ET, Caesars Superdome · New Orleans, LA, on ESPN. Line: UL -3, over/under 49.5 (Draft Kings).",
     "bowlName": "AWM New Orleans Bowl",
     "bowlDate": "Wed, Dec 23",
     "bowlLocation": "New Orleans, LA",
@@ -2778,7 +2778,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Independents do not play for a conference title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "CURE Auto Insurance Boca Raton Bowl vs. Florida Atlantic Owls",
-    "bowlDetail": "Fri, Dec 18 · 11:00 a.m. ET, Flagler Credit Union Stadium · Boca Raton, FL, on ESPN. Line: CONN -1.5, over/under 68.5 (Draft Kings).",
+    "bowlDetail": "Fri, Dec 18 · 11:00 a.m. ET, Flagler Credit Union Stadium · Boca Raton, FL, on ESPN. Line: CONN -1.5, over/under 69.5 (Draft Kings).",
     "bowlName": "CURE Auto Insurance Boca Raton Bowl",
     "bowlDate": "Fri, Dec 18",
     "bowlLocation": "Boca Raton, FL",
@@ -4794,7 +4794,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Georgia Southern Eagles won the Sun Belt title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "AWM New Orleans Bowl vs. Jacksonville State Gamecocks",
-    "bowlDetail": "Wed, Dec 23 · 2:00 p.m. ET, Caesars Superdome · New Orleans, LA, on ESPN. Line: UL -2.5, over/under 49.5 (Draft Kings).",
+    "bowlDetail": "Wed, Dec 23 · 2:00 p.m. ET, Caesars Superdome · New Orleans, LA, on ESPN. Line: UL -3, over/under 49.5 (Draft Kings).",
     "bowlName": "AWM New Orleans Bowl",
     "bowlDate": "Wed, Dec 23",
     "bowlLocation": "New Orleans, LA",
@@ -6285,7 +6285,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-18T14:57:37Z"
+ "updatedAtUtc": "2026-12-18T15:50:07Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,
