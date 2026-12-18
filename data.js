@@ -546,13 +546,13 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Miami lost to Wake Forest Demon Deacons 31-34 in the ACC Championship on Sat, Dec 5 at Bank of America Stadium · Charlotte, NC.",
     "bowlStatus": "playoff",
     "bowlHeadline": "In the College Football Playoff",
-    "bowlDetail": "Next: First Round vs. No. 10 Texas Tech Red Raiders — Sat, Dec 19 · 7:30 p.m. ET, Hard Rock Stadium · Miami Gardens, FL, on TNT. Line: MIA -7.5, over/under 63.5 (Draft Kings).",
+    "bowlDetail": "Next: First Round vs. No. 10 Texas Tech Red Raiders — Sat, Dec 19 · 7:30 p.m. ET, Hard Rock Stadium · Miami Gardens, FL, on TNT. Line: MIA -8.5, over/under 63.5 (Draft Kings).",
     "bowlName": "CFP First Round",
     "bowlDate": "Sat, Dec 19",
     "bowlLocation": "Miami Gardens, FL",
     "playoffStatus": "in",
     "playoffHeadline": "No. 7 seed in the College Football Playoff",
-    "playoffDetail": "Next: First Round vs. No. 10 Texas Tech Red Raiders — Sat, Dec 19 · 7:30 p.m. ET, Hard Rock Stadium · Miami Gardens, FL, on TNT. Line: MIA -7.5, over/under 63.5 (Draft Kings).",
+    "playoffDetail": "Next: First Round vs. No. 10 Texas Tech Red Raiders — Sat, Dec 19 · 7:30 p.m. ET, Hard Rock Stadium · Miami Gardens, FL, on TNT. Line: MIA -8.5, over/under 63.5 (Draft Kings).",
     "playoffSeed": 7
    },
    "apRank": 6,
@@ -1194,13 +1194,13 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Texas Tech lost to Utah Utes 33-34 in the Edward Jones Big 12 Championship on Fri, Dec 4 at AT&T Stadium · Arlington, TX.",
     "bowlStatus": "playoff",
     "bowlHeadline": "In the College Football Playoff",
-    "bowlDetail": "Next: First Round vs. No. 7 Miami Hurricanes — Sat, Dec 19 · 7:30 p.m. ET, Hard Rock Stadium · Miami Gardens, FL, on TNT. Line: MIA -7.5, over/under 63.5 (Draft Kings).",
+    "bowlDetail": "Next: First Round vs. No. 7 Miami Hurricanes — Sat, Dec 19 · 7:30 p.m. ET, Hard Rock Stadium · Miami Gardens, FL, on TNT. Line: MIA -8.5, over/under 63.5 (Draft Kings).",
     "bowlName": "CFP First Round",
     "bowlDate": "Sat, Dec 19",
     "bowlLocation": "Miami Gardens, FL",
     "playoffStatus": "in",
     "playoffHeadline": "No. 10 seed in the College Football Playoff",
-    "playoffDetail": "Next: First Round vs. No. 7 Miami Hurricanes — Sat, Dec 19 · 7:30 p.m. ET, Hard Rock Stadium · Miami Gardens, FL, on TNT. Line: MIA -7.5, over/under 63.5 (Draft Kings).",
+    "playoffDetail": "Next: First Round vs. No. 7 Miami Hurricanes — Sat, Dec 19 · 7:30 p.m. ET, Hard Rock Stadium · Miami Gardens, FL, on TNT. Line: MIA -8.5, over/under 63.5 (Draft Kings).",
     "playoffSeed": 10
    },
    "apRank": 9,
@@ -1410,7 +1410,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Utah Utes won the Big 12 title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Radiance Technologies Independence Bowl vs. Washington Huskies",
-    "bowlDetail": "Tue, Dec 22 · 8:30 p.m. ET, Independence Stadium · Shreveport, LA, on ESPN. Line: WASH -8.5, over/under 49.5 (Draft Kings).",
+    "bowlDetail": "Tue, Dec 22 · 8:30 p.m. ET, Independence Stadium · Shreveport, LA, on ESPN. Line: WASH -9.5, over/under 49.5 (Draft Kings).",
     "bowlName": "Radiance Technologies Independence Bowl",
     "bowlDate": "Tue, Dec 22",
     "bowlLocation": "Shreveport, LA",
@@ -1986,7 +1986,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Indiana Hoosiers won the Big Ten title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Radiance Technologies Independence Bowl vs. Arizona State Sun Devils",
-    "bowlDetail": "Tue, Dec 22 · 8:30 p.m. ET, Independence Stadium · Shreveport, LA, on ESPN. Line: WASH -8.5, over/under 49.5 (Draft Kings).",
+    "bowlDetail": "Tue, Dec 22 · 8:30 p.m. ET, Independence Stadium · Shreveport, LA, on ESPN. Line: WASH -9.5, over/under 49.5 (Draft Kings).",
     "bowlName": "Radiance Technologies Independence Bowl",
     "bowlDate": "Tue, Dec 22",
     "bowlLocation": "Shreveport, LA",
@@ -6285,7 +6285,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-18T21:47:51Z"
+ "updatedAtUtc": "2026-12-18T22:46:32Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,
