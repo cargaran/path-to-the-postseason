@@ -546,13 +546,13 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Miami lost to Wake Forest Demon Deacons 31-34 in the ACC Championship on Sat, Dec 5 at Bank of America Stadium · Charlotte, NC.",
     "bowlStatus": "playoff",
     "bowlHeadline": "In the College Football Playoff",
-    "bowlDetail": "Next: First Round vs. No. 10 Texas Tech Red Raiders — Sat, Dec 19 · 7:30 p.m. ET, Hard Rock Stadium · Miami Gardens, FL, on TNT. Line: MIA -7, over/under 64.5 (DraftKings).",
+    "bowlDetail": "Next: First Round vs. No. 10 Texas Tech Red Raiders — Sat, Dec 19 · 7:30 p.m. ET, Hard Rock Stadium · Miami Gardens, FL, on TNT. Line: MIA -7.5, over/under 63.5 (DraftKings).",
     "bowlName": "CFP First Round",
     "bowlDate": "Sat, Dec 19",
     "bowlLocation": "Miami Gardens, FL",
     "playoffStatus": "in",
     "playoffHeadline": "No. 7 seed in the College Football Playoff",
-    "playoffDetail": "Next: First Round vs. No. 10 Texas Tech Red Raiders — Sat, Dec 19 · 7:30 p.m. ET, Hard Rock Stadium · Miami Gardens, FL, on TNT. Line: MIA -7, over/under 64.5 (DraftKings).",
+    "playoffDetail": "Next: First Round vs. No. 10 Texas Tech Red Raiders — Sat, Dec 19 · 7:30 p.m. ET, Hard Rock Stadium · Miami Gardens, FL, on TNT. Line: MIA -7.5, over/under 63.5 (DraftKings).",
     "playoffSeed": 7
    },
    "apRank": 6,
@@ -762,7 +762,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Wake Forest Demon Deacons won the ACC title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Bad Boy Mowers Pinstripe Bowl vs. Northwestern Wildcats",
-    "bowlDetail": "Sat, Dec 26 · 12:00 p.m. ET, Yankee Stadium · Bronx, NY, on ABC. Line: NU -1.5, over/under 43.5 (DraftKings).",
+    "bowlDetail": "Sat, Dec 26 · 12:00 p.m. ET, Yankee Stadium · Bronx, NY, on ABC. Line: NU -2.5, over/under 43.5 (DraftKings).",
     "bowlName": "Bad Boy Mowers Pinstripe Bowl",
     "bowlDate": "Sat, Dec 26",
     "bowlLocation": "Bronx, NY",
@@ -1194,13 +1194,13 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Texas Tech lost to Utah Utes 33-34 in the Edward Jones Big 12 Championship on Fri, Dec 4 at AT&T Stadium · Arlington, TX.",
     "bowlStatus": "playoff",
     "bowlHeadline": "In the College Football Playoff",
-    "bowlDetail": "Next: First Round vs. No. 7 Miami Hurricanes — Sat, Dec 19 · 7:30 p.m. ET, Hard Rock Stadium · Miami Gardens, FL, on TNT. Line: MIA -7, over/under 64.5 (DraftKings).",
+    "bowlDetail": "Next: First Round vs. No. 7 Miami Hurricanes — Sat, Dec 19 · 7:30 p.m. ET, Hard Rock Stadium · Miami Gardens, FL, on TNT. Line: MIA -7.5, over/under 63.5 (DraftKings).",
     "bowlName": "CFP First Round",
     "bowlDate": "Sat, Dec 19",
     "bowlLocation": "Miami Gardens, FL",
     "playoffStatus": "in",
     "playoffHeadline": "No. 10 seed in the College Football Playoff",
-    "playoffDetail": "Next: First Round vs. No. 7 Miami Hurricanes — Sat, Dec 19 · 7:30 p.m. ET, Hard Rock Stadium · Miami Gardens, FL, on TNT. Line: MIA -7, over/under 64.5 (DraftKings).",
+    "playoffDetail": "Next: First Round vs. No. 7 Miami Hurricanes — Sat, Dec 19 · 7:30 p.m. ET, Hard Rock Stadium · Miami Gardens, FL, on TNT. Line: MIA -7.5, over/under 63.5 (DraftKings).",
     "playoffSeed": 10
    },
    "apRank": 9,
@@ -2022,7 +2022,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Indiana Hoosiers won the Big Ten title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Bad Boy Mowers Pinstripe Bowl vs. Virginia Cavaliers",
-    "bowlDetail": "Sat, Dec 26 · 12:00 p.m. ET, Yankee Stadium · Bronx, NY, on ABC. Line: NU -1.5, over/under 43.5 (DraftKings).",
+    "bowlDetail": "Sat, Dec 26 · 12:00 p.m. ET, Yankee Stadium · Bronx, NY, on ABC. Line: NU -2.5, over/under 43.5 (DraftKings).",
     "bowlName": "Bad Boy Mowers Pinstripe Bowl",
     "bowlDate": "Sat, Dec 26",
     "bowlLocation": "Bronx, NY",
@@ -6285,7 +6285,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-18T19:54:41Z"
+ "updatedAtUtc": "2026-12-18T20:49:54Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,

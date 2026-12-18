@@ -9,12 +9,12 @@ Every pick is locked in the last 24 hours before kickoff and never edited afterw
 | 2026-12-18T19:30 | Union Home Mortgage Gasparilla Bowl | Alabama Crimson Tide over Cincinnati Bearcats | 82% | 14.9 | ALA -16.5 | pending | - |
 | 2026-12-19T01:00 | First Round | BYU Cougars over Indiana Hoosiers | 59% | 3.6 | IU -1.5 | pending | - |
 | 2026-12-19T17:00 | First Round | Tennessee Volunteers over Iowa Hawkeyes | 66% | 6.5 | TENN -4 | pending | - |
+| 2026-12-19T20:30 | First Round | Texas Longhorns over Boise State Broncos | 71% | 9.1 | TEX -17.5 | pending | - |
 
 ## Coming up - current projection, NOT locked yet (locks 24 hours before kickoff; may change as ratings update)
 
 | Kickoff (UTC) | Game | Projected winner | Win % | Margin |
 |---|---|---|---|---|
-| 2026-12-19T20:30 | First Round | Texas Longhorns over Boise State Broncos | 71% | 9.1 |
 | 2026-12-20T00:30 | First Round | Miami Hurricanes over Texas Tech Red Raiders | 69% | 8 |
 | 2026-12-21T16:00 | Myrtle Beach Bowl | Middle Tennessee Blue Raiders over App State Mountaineers | 50% | 0.1 |
 | 2026-12-21T19:30 | Famous Idaho Potato Bowl | Texas State Bobcats over Western Michigan Broncos | 59% | 3.7 |
