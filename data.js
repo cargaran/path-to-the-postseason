@@ -186,7 +186,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "UTSA Roadrunners won the American title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "JLab Birmingham Bowl vs. South Carolina Gamecocks",
-    "bowlDetail": "Tue, Dec 29 · 2:00 p.m. ET, Protective Stadium · Birmingham, AL, on ESPN. Line: SC -14.5, over/under 45.5 (DraftKings).",
+    "bowlDetail": "Tue, Dec 29 · 2:00 p.m. ET, Protective Stadium · Birmingham, AL, on ESPN. Line: SC -14.5, over/under 46.5 (DraftKings).",
     "bowlName": "JLab Birmingham Bowl",
     "bowlDate": "Tue, Dec 29",
     "bowlLocation": "Birmingham, AL",
@@ -1770,13 +1770,13 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Indiana Hoosiers won the Big Ten title.",
     "bowlStatus": "playoff",
     "bowlHeadline": "In the College Football Playoff",
-    "bowlDetail": "Next: First Round vs. No. 6 Tennessee Volunteers — Sat, Dec 19 · 12:00 p.m. ET, Neyland Stadium · Knoxville, TN, on ABC, ESPN. Line: TENN -4, over/under 36.5 (DraftKings).",
+    "bowlDetail": "Next: First Round vs. No. 6 Tennessee Volunteers — Sat, Dec 19 · 12:00 p.m. ET, Neyland Stadium · Knoxville, TN, on ABC, ESPN. Line: TENN -3.5, over/under 36.5 (DraftKings).",
     "bowlName": "CFP First Round",
     "bowlDate": "Sat, Dec 19",
     "bowlLocation": "Knoxville, TN",
     "playoffStatus": "in",
     "playoffHeadline": "No. 11 seed in the College Football Playoff",
-    "playoffDetail": "Next: First Round vs. No. 6 Tennessee Volunteers — Sat, Dec 19 · 12:00 p.m. ET, Neyland Stadium · Knoxville, TN, on ABC, ESPN. Line: TENN -4, over/under 36.5 (DraftKings).",
+    "playoffDetail": "Next: First Round vs. No. 6 Tennessee Volunteers — Sat, Dec 19 · 12:00 p.m. ET, Neyland Stadium · Knoxville, TN, on ABC, ESPN. Line: TENN -3.5, over/under 36.5 (DraftKings).",
     "playoffSeed": 11
    },
    "apRank": 11,
@@ -4002,13 +4002,13 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Georgia Bulldogs won the SEC title.",
     "bowlStatus": "playoff",
     "bowlHeadline": "In the College Football Playoff",
-    "bowlDetail": "Next: First Round vs. No. 11 Iowa Hawkeyes — Sat, Dec 19 · 12:00 p.m. ET, Neyland Stadium · Knoxville, TN, on ABC, ESPN. Line: TENN -4, over/under 36.5 (DraftKings).",
+    "bowlDetail": "Next: First Round vs. No. 11 Iowa Hawkeyes — Sat, Dec 19 · 12:00 p.m. ET, Neyland Stadium · Knoxville, TN, on ABC, ESPN. Line: TENN -3.5, over/under 36.5 (DraftKings).",
     "bowlName": "CFP First Round",
     "bowlDate": "Sat, Dec 19",
     "bowlLocation": "Knoxville, TN",
     "playoffStatus": "in",
     "playoffHeadline": "No. 6 seed in the College Football Playoff",
-    "playoffDetail": "Next: First Round vs. No. 11 Iowa Hawkeyes — Sat, Dec 19 · 12:00 p.m. ET, Neyland Stadium · Knoxville, TN, on ABC, ESPN. Line: TENN -4, over/under 36.5 (DraftKings).",
+    "playoffDetail": "Next: First Round vs. No. 11 Iowa Hawkeyes — Sat, Dec 19 · 12:00 p.m. ET, Neyland Stadium · Knoxville, TN, on ABC, ESPN. Line: TENN -3.5, over/under 36.5 (DraftKings).",
     "playoffSeed": 6
    },
    "apRank": 7,
@@ -4326,7 +4326,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Georgia Bulldogs won the SEC title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "JLab Birmingham Bowl vs. East Carolina Pirates",
-    "bowlDetail": "Tue, Dec 29 · 2:00 p.m. ET, Protective Stadium · Birmingham, AL, on ESPN. Line: SC -14.5, over/under 45.5 (DraftKings).",
+    "bowlDetail": "Tue, Dec 29 · 2:00 p.m. ET, Protective Stadium · Birmingham, AL, on ESPN. Line: SC -14.5, over/under 46.5 (DraftKings).",
     "bowlName": "JLab Birmingham Bowl",
     "bowlDate": "Tue, Dec 29",
     "bowlLocation": "Birmingham, AL",
@@ -6286,7 +6286,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-19T13:50:02Z"
+ "updatedAtUtc": "2026-12-19T14:45:37Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,
