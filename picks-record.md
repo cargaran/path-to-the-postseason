@@ -1,6 +1,6 @@
 # Cargaran locked picks - 2026 bowls and CFP
 
-Record: **2-1 in 3 games** (close calls, winner and margin within 3 points: 0); average miss on the margin 14.4 points.
+Record: **2-2 in 4 games** (close calls, winner and margin within 3 points: 0); average miss on the margin 12.6 points.
 Every pick is locked in the last 24 hours before kickoff and never edited afterward. Picks use the Cargaran Rating only (rerun after every game), no betting lines.
 
 | Kickoff (UTC) | Game | Pick | Win % | Margin | Vegas at lock | Result | Grade |
@@ -8,7 +8,7 @@ Every pick is locked in the last 24 hours before kickoff and never edited afterw
 | 2026-12-18T16:00 | CURE Auto Insurance Boca Raton Bowl | Florida Atlantic Owls over UConn Huskies | 61% | 4.3 | CONN -1.5 | Florida Atlantic Owls 17-42 | MISS |
 | 2026-12-18T19:30 | Union Home Mortgage Gasparilla Bowl | Alabama Crimson Tide over Cincinnati Bearcats | 82% | 14.9 | ALA -16.5 | Alabama Crimson Tide 37-27 | HIT |
 | 2026-12-19T01:00 | First Round | BYU Cougars over Indiana Hoosiers | 53% | 1 | IU -1.5 | BYU Cougars 31-21 | HIT |
-| 2026-12-19T17:00 | First Round | Tennessee Volunteers over Iowa Hawkeyes | 65% | 6 | TENN -4 | pending | - |
+| 2026-12-19T17:00 | First Round | Tennessee Volunteers over Iowa Hawkeyes | 65% | 6 | TENN -4 | Tennessee Volunteers 24-25 | MISS |
 | 2026-12-19T20:30 | First Round | Texas Longhorns over Boise State Broncos | 72% | 8 | TEX -17.5 | pending | - |
 | 2026-12-20T00:30 | First Round | Miami Hurricanes over Texas Tech Red Raiders | 74% | 10 | MIA -7.5 | pending | - |
 
