@@ -690,7 +690,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Wake Forest Demon Deacons won the ACC title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "San Diego County Credit Union Poinsettia Bowl vs. Oregon State Beavers",
-    "bowlDetail": "Wed, Dec 23 · 7:30 p.m. ET, Snapdragon Stadium · San Diego, CA, on CW. Line: ORST -2.5, over/under 66.5 (DraftKings).",
+    "bowlDetail": "Wed, Dec 23 · 7:30 p.m. ET, Snapdragon Stadium · San Diego, CA, on CW. Line: ORST -1.5, over/under 64.5 (DraftKings).",
     "bowlName": "San Diego County Credit Union Poinsettia Bowl",
     "bowlDate": "Wed, Dec 23",
     "bowlLocation": "San Diego, CA",
@@ -1230,13 +1230,13 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Utah Utes won the Big 12 title.",
     "bowlStatus": "playoff",
     "bowlHeadline": "In the College Football Playoff",
-    "bowlDetail": "Next: First Round vs. No. 9 Indiana Hoosiers — Fri, Dec 18 · 8:00 p.m. ET, LaVell Edwards Stadium · Provo, UT, on ESPN. Line: BYU -1.5, over/under 43.5 (DraftKings).",
+    "bowlDetail": "Next: First Round vs. No. 9 Indiana Hoosiers — Fri, Dec 18 · 8:00 p.m. ET, LaVell Edwards Stadium · Provo, UT, on ESPN.",
     "bowlName": "CFP First Round",
     "bowlDate": "Fri, Dec 18",
     "bowlLocation": "Provo, UT",
     "playoffStatus": "in",
     "playoffHeadline": "No. 8 seed in the College Football Playoff",
-    "playoffDetail": "Next: First Round vs. No. 9 Indiana Hoosiers — Fri, Dec 18 · 8:00 p.m. ET, LaVell Edwards Stadium · Provo, UT, on ESPN. Line: BYU -1.5, over/under 43.5 (DraftKings).",
+    "playoffDetail": "Next: First Round vs. No. 9 Indiana Hoosiers — Fri, Dec 18 · 8:00 p.m. ET, LaVell Edwards Stadium · Provo, UT, on ESPN.",
     "playoffSeed": 8
    },
    "apRank": 10,
@@ -1734,13 +1734,13 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Indiana beat UCLA Bruins 31-21 in the Big Ten Championship on Sat, Dec 5 at Lucas Oil Stadium · Indianapolis, IN.",
     "bowlStatus": "playoff",
     "bowlHeadline": "In the College Football Playoff",
-    "bowlDetail": "Next: First Round vs. No. 8 BYU Cougars — Fri, Dec 18 · 8:00 p.m. ET, LaVell Edwards Stadium · Provo, UT, on ESPN. Line: BYU -1.5, over/under 43.5 (DraftKings).",
+    "bowlDetail": "Next: First Round vs. No. 8 BYU Cougars — Fri, Dec 18 · 8:00 p.m. ET, LaVell Edwards Stadium · Provo, UT, on ESPN.",
     "bowlName": "CFP First Round",
     "bowlDate": "Fri, Dec 18",
     "bowlLocation": "Provo, UT",
     "playoffStatus": "in",
     "playoffHeadline": "No. 9 seed in the College Football Playoff",
-    "playoffDetail": "Next: First Round vs. No. 8 BYU Cougars — Fri, Dec 18 · 8:00 p.m. ET, LaVell Edwards Stadium · Provo, UT, on ESPN. Line: BYU -1.5, over/under 43.5 (DraftKings).",
+    "playoffDetail": "Next: First Round vs. No. 8 BYU Cougars — Fri, Dec 18 · 8:00 p.m. ET, LaVell Edwards Stadium · Provo, UT, on ESPN.",
     "playoffSeed": 9
    },
    "apRank": 8,
@@ -3714,7 +3714,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Boise State Broncos won the Pac-12 title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "San Diego County Credit Union Poinsettia Bowl vs. Stanford Cardinal",
-    "bowlDetail": "Wed, Dec 23 · 7:30 p.m. ET, Snapdragon Stadium · San Diego, CA, on CW. Line: ORST -2.5, over/under 66.5 (DraftKings).",
+    "bowlDetail": "Wed, Dec 23 · 7:30 p.m. ET, Snapdragon Stadium · San Diego, CA, on CW. Line: ORST -1.5, over/under 64.5 (DraftKings).",
     "bowlName": "San Diego County Credit Union Poinsettia Bowl",
     "bowlDate": "Wed, Dec 23",
     "bowlLocation": "San Diego, CA",
@@ -6285,7 +6285,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-18T23:44:01Z"
+ "updatedAtUtc": "2026-12-19T01:14:57Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,
