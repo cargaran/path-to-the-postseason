@@ -6286,7 +6286,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-19T12:58:39Z"
+ "updatedAtUtc": "2026-12-19T13:50:02Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,
