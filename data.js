@@ -42,7 +42,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "UTSA beat North Texas Mean Green 39-38 in the American Championship on Sat, Dec 5 at Alamodome · San Antonio, TX.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Lockheed Martin Armed Forces Bowl vs. Air Force Falcons",
-    "bowlDetail": "Wed, Dec 23 · 5:30 p.m. ET, Amon G. Carter Stadium · Fort Worth, TX, on ESPN. Line: AF -9.5, over/under 54.5 (DraftKings).",
+    "bowlDetail": "Wed, Dec 23 · 5:30 p.m. ET, Amon G. Carter Stadium · Fort Worth, TX, on ESPN. Line: AF -10, over/under 54.5 (DraftKings).",
     "bowlName": "Lockheed Martin Armed Forces Bowl",
     "bowlDate": "Wed, Dec 23",
     "bowlLocation": "Fort Worth, TX",
@@ -1410,7 +1410,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Utah Utes won the Big 12 title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Radiance Technologies Independence Bowl vs. Washington Huskies",
-    "bowlDetail": "Tue, Dec 22 · 8:30 p.m. ET, Independence Stadium · Shreveport, LA, on ESPN. Line: WASH -9.5, over/under 49.5 (DraftKings).",
+    "bowlDetail": "Tue, Dec 22 · 8:30 p.m. ET, Independence Stadium · Shreveport, LA, on ESPN. Line: WASH -8.5, over/under 49.5 (DraftKings).",
     "bowlName": "Radiance Technologies Independence Bowl",
     "bowlDate": "Tue, Dec 22",
     "bowlLocation": "Shreveport, LA",
@@ -1986,7 +1986,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Indiana Hoosiers won the Big Ten title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Radiance Technologies Independence Bowl vs. Arizona State Sun Devils",
-    "bowlDetail": "Tue, Dec 22 · 8:30 p.m. ET, Independence Stadium · Shreveport, LA, on ESPN. Line: WASH -9.5, over/under 49.5 (DraftKings).",
+    "bowlDetail": "Tue, Dec 22 · 8:30 p.m. ET, Independence Stadium · Shreveport, LA, on ESPN. Line: WASH -8.5, over/under 49.5 (DraftKings).",
     "bowlName": "Radiance Technologies Independence Bowl",
     "bowlDate": "Tue, Dec 22",
     "bowlLocation": "Shreveport, LA",
@@ -3354,7 +3354,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "New Mexico Lobos won the Mountain West title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Lockheed Martin Armed Forces Bowl vs. UTSA Roadrunners",
-    "bowlDetail": "Wed, Dec 23 · 5:30 p.m. ET, Amon G. Carter Stadium · Fort Worth, TX, on ESPN. Line: AF -9.5, over/under 54.5 (DraftKings).",
+    "bowlDetail": "Wed, Dec 23 · 5:30 p.m. ET, Amon G. Carter Stadium · Fort Worth, TX, on ESPN. Line: AF -10, over/under 54.5 (DraftKings).",
     "bowlName": "Lockheed Martin Armed Forces Bowl",
     "bowlDate": "Wed, Dec 23",
     "bowlLocation": "Fort Worth, TX",
@@ -6289,7 +6289,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-20T14:57:19Z"
+ "updatedAtUtc": "2026-12-20T15:48:56Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,
