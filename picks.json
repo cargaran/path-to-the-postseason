@@ -132,6 +132,20 @@
     "grade": "HIT",
     "gradedAtUtc": "2026-12-20T05:47Z"
    }
+  },
+  {
+   "gameId": "401874407",
+   "game": "Myrtle Beach Bowl",
+   "kickoffUtc": "2026-12-21T16:00Z",
+   "pick": "App State Mountaineers",
+   "pickId": "2026",
+   "over": "Middle Tennessee Blue Raiders",
+   "overId": "2393",
+   "winProb": 52,
+   "projectedMargin": 1,
+   "neutral": true,
+   "vegasLineAtLock": "APP -7",
+   "lockedAtUtc": "2026-12-20T17:05Z"
   }
  ],
  "record": {
@@ -140,6 +154,6 @@
   "wrong": 2,
   "close": 0,
   "avgMarginMiss": 12.7,
-  "updatedAtUtc": "2026-12-20T15:48Z"
+  "updatedAtUtc": "2026-12-20T17:05Z"
  }
 }
