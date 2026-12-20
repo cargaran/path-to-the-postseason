@@ -146,6 +146,20 @@
    "neutral": true,
    "vegasLineAtLock": "APP -7",
    "lockedAtUtc": "2026-12-20T17:05Z"
+  },
+  {
+   "gameId": "401874408",
+   "game": "Famous Idaho Potato Bowl",
+   "kickoffUtc": "2026-12-21T19:30Z",
+   "pick": "Texas State Bobcats",
+   "pickId": "326",
+   "over": "Western Michigan Broncos",
+   "overId": "2711",
+   "winProb": 68,
+   "projectedMargin": 7,
+   "neutral": true,
+   "vegasLineAtLock": "TXST -13.5",
+   "lockedAtUtc": "2026-12-20T19:49Z"
   }
  ],
  "record": {
@@ -154,6 +168,6 @@
   "wrong": 2,
   "close": 0,
   "avgMarginMiss": 12.7,
-  "updatedAtUtc": "2026-12-20T18:58Z"
+  "updatedAtUtc": "2026-12-20T19:49Z"
  }
 }
