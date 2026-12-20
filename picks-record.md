@@ -1,6 +1,6 @@
 # Cargaran locked picks - 2026 bowls and CFP
 
-Record: **2-2 in 4 games** (close calls, winner and margin within 3 points: 0); average miss on the margin 12.6 points.
+Record: **3-2 in 5 games** (close calls, winner and margin within 3 points: 0); average miss on the margin 13.6 points.
 Every pick is locked in the last 24 hours before kickoff and never edited afterward. Picks use the Cargaran Rating only (rerun after every game), no betting lines.
 
 | Kickoff (UTC) | Game | Pick | Win % | Margin | Vegas at lock | Result | Grade |
@@ -9,7 +9,7 @@ Every pick is locked in the last 24 hours before kickoff and never edited afterw
 | 2026-12-18T19:30 | Union Home Mortgage Gasparilla Bowl | Alabama Crimson Tide over Cincinnati Bearcats | 82% | 14.9 | ALA -16.5 | Alabama Crimson Tide 37-27 | HIT |
 | 2026-12-19T01:00 | First Round | BYU Cougars over Indiana Hoosiers | 53% | 1 | IU -1.5 | BYU Cougars 31-21 | HIT |
 | 2026-12-19T17:00 | First Round | Tennessee Volunteers over Iowa Hawkeyes | 65% | 6 | TENN -4 | Tennessee Volunteers 24-25 | MISS |
-| 2026-12-19T20:30 | First Round | Texas Longhorns over Boise State Broncos | 72% | 8 | TEX -17.5 | pending | - |
+| 2026-12-19T20:30 | First Round | Texas Longhorns over Boise State Broncos | 72% | 8 | TEX -17.5 | Texas Longhorns 44-18 | HIT |
 | 2026-12-20T00:30 | First Round | Miami Hurricanes over Texas Tech Red Raiders | 74% | 10 | MIA -7.5 | pending | - |
 
 ## Coming up - current projection, NOT locked yet (locks 24 hours before kickoff; may change as ratings update)
@@ -44,7 +44,8 @@ Every pick is locked in the last 24 hours before kickoff and never edited afterw
 | 2026-12-31T20:45 | Las Vegas Bowl | Ole Miss Rebels over USC Trojans | 52% | 1 |
 | 2027-01-01T00:30 | Kinder's Texas Bowl | Missouri Tigers over Baylor Bears | 55% | 2 |
 | 2027-01-01T17:00 | Quarterfinal at the Goodyear Cotton Bowl Classic | Notre Dame Fighting Irish over Iowa Hawkeyes | 64% | 5.8 |
-| 2027-01-01T21:00 | Quarterfinal at the Chick-fil-A Peach Bowl | Georgia Bulldogs over BYU Cougars | 72% | 9.3 |
+| 2027-01-01T21:00 | Quarterfinal at the Chick-fil-A Peach Bowl | Georgia Bulldogs over BYU Cougars | 72% | 9.4 |
+| 2027-01-02T01:00 | Quarterfinal at the Rose Bowl | Wake Forest Demon Deacons over Texas Longhorns | 55% | 2.2 |
 | 2027-01-02T17:00 | Ethos Citrus Bowl | Wisconsin Badgers over Oklahoma Sooners | 64% | 5 |
 | 2027-01-02T20:30 | SERVPRO First Responder Bowl | Memphis Tigers over Louisiana Tech Bulldogs | 51% | 1 |
 | 2027-01-02T21:30 | Snoop Dogg Arizona Bowl | North Dakota State Bison over Ohio Bobcats | 72% | 8 |
