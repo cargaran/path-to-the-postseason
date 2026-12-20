@@ -1,6 +1,6 @@
 # Cargaran locked picks - 2026 bowls and CFP
 
-Record: **3-2 in 5 games** (close calls, winner and margin within 3 points: 0); average miss on the margin 13.6 points.
+Record: **4-2 in 6 games** (close calls, winner and margin within 3 points: 0); average miss on the margin 12.7 points.
 Every pick is locked in the last 24 hours before kickoff and never edited afterward. Picks use the Cargaran Rating only (rerun after every game), no betting lines.
 
 | Kickoff (UTC) | Game | Pick | Win % | Margin | Vegas at lock | Result | Grade |
@@ -10,7 +10,7 @@ Every pick is locked in the last 24 hours before kickoff and never edited afterw
 | 2026-12-19T01:00 | First Round | BYU Cougars over Indiana Hoosiers | 53% | 1 | IU -1.5 | BYU Cougars 31-21 | HIT |
 | 2026-12-19T17:00 | First Round | Tennessee Volunteers over Iowa Hawkeyes | 65% | 6 | TENN -4 | Tennessee Volunteers 24-25 | MISS |
 | 2026-12-19T20:30 | First Round | Texas Longhorns over Boise State Broncos | 72% | 8 | TEX -17.5 | Texas Longhorns 44-18 | HIT |
-| 2026-12-20T00:30 | First Round | Miami Hurricanes over Texas Tech Red Raiders | 74% | 10 | MIA -7.5 | pending | - |
+| 2026-12-20T00:30 | First Round | Miami Hurricanes over Texas Tech Red Raiders | 74% | 10 | MIA -7.5 | Miami Hurricanes 35-33 | HIT |
 
 ## Coming up - current projection, NOT locked yet (locks 24 hours before kickoff; may change as ratings update)
 
@@ -39,13 +39,14 @@ Every pick is locked in the last 24 hours before kickoff and never edited afterw
 | 2026-12-30T02:00 | Valero Alamo Bowl | Oregon Ducks over Houston Cougars | 53% | 1 |
 | 2026-12-30T16:30 | TaxSlayer Gator Bowl | Louisville Cardinals over Auburn Tigers | 67% | 7 |
 | 2026-12-30T20:00 | Liberty Mutual Music City Bowl | Penn State Nittany Lions over Kentucky Wildcats | 55% | 2 |
+| 2026-12-31T00:30 | Quarterfinal at the Vrbo Fiesta Bowl | Miami Hurricanes over Utah Utes | 51% | 0.4 |
 | 2026-12-31T17:00 | ReliaQuest Bowl | Nebraska Cornhuskers over Florida Gators | 56% | 2 |
 | 2026-12-31T19:00 | Old El Paso Sun Bowl | UCLA Bruins over SMU Mustangs | 71% | 8 |
 | 2026-12-31T20:45 | Las Vegas Bowl | Ole Miss Rebels over USC Trojans | 52% | 1 |
 | 2027-01-01T00:30 | Kinder's Texas Bowl | Missouri Tigers over Baylor Bears | 55% | 2 |
 | 2027-01-01T17:00 | Quarterfinal at the Goodyear Cotton Bowl Classic | Notre Dame Fighting Irish over Iowa Hawkeyes | 64% | 5.8 |
 | 2027-01-01T21:00 | Quarterfinal at the Chick-fil-A Peach Bowl | Georgia Bulldogs over BYU Cougars | 72% | 9.4 |
-| 2027-01-02T01:00 | Quarterfinal at the Rose Bowl | Wake Forest Demon Deacons over Texas Longhorns | 55% | 2.2 |
+| 2027-01-02T01:00 | Quarterfinal at the Rose Bowl | Wake Forest Demon Deacons over Texas Longhorns | 55% | 2.1 |
 | 2027-01-02T17:00 | Ethos Citrus Bowl | Wisconsin Badgers over Oklahoma Sooners | 64% | 5 |
 | 2027-01-02T20:30 | SERVPRO First Responder Bowl | Memphis Tigers over Louisiana Tech Bulldogs | 51% | 1 |
 | 2027-01-02T21:30 | Snoop Dogg Arizona Bowl | North Dakota State Bison over Ohio Bobcats | 72% | 8 |
