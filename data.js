@@ -2454,7 +2454,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Jacksonville State Gamecocks won the Conference USA title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Myrtle Beach Bowl vs. App State Mountaineers",
-    "bowlDetail": "Mon, Dec 21 · 11:00 a.m. ET, Brooks Stadium (SC) · Conway, SC, on ESPN. Line: APP -7, over/under 51.5 (DraftKings).",
+    "bowlDetail": "Mon, Dec 21 · 11:00 a.m. ET, Brooks Stadium (SC) · Conway, SC, on ESPN. Line: APP -7, over/under 49.5 (DraftKings).",
     "bowlName": "Myrtle Beach Bowl",
     "bowlDate": "Mon, Dec 21",
     "bowlLocation": "Conway, SC",
@@ -2958,7 +2958,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Toledo Rockets won the MAC title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Famous Idaho Potato Bowl vs. Texas State Bobcats",
-    "bowlDetail": "Mon, Dec 21 · 2:30 p.m. ET, Albertsons Stadium · Boise, ID, on ESPN. Line: TXST -14, over/under 57.5 (DraftKings).",
+    "bowlDetail": "Mon, Dec 21 · 2:30 p.m. ET, Albertsons Stadium · Boise, ID, on ESPN. Line: TXST -14, over/under 56.5 (DraftKings).",
     "bowlName": "Famous Idaho Potato Bowl",
     "bowlDate": "Mon, Dec 21",
     "bowlLocation": "Boise, ID",
@@ -3678,7 +3678,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Boise State Broncos won the Pac-12 title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Famous Idaho Potato Bowl vs. Western Michigan Broncos",
-    "bowlDetail": "Mon, Dec 21 · 2:30 p.m. ET, Albertsons Stadium · Boise, ID, on ESPN. Line: TXST -14, over/under 57.5 (DraftKings).",
+    "bowlDetail": "Mon, Dec 21 · 2:30 p.m. ET, Albertsons Stadium · Boise, ID, on ESPN. Line: TXST -14, over/under 56.5 (DraftKings).",
     "bowlName": "Famous Idaho Potato Bowl",
     "bowlDate": "Mon, Dec 21",
     "bowlLocation": "Boise, ID",
@@ -4578,7 +4578,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Georgia Southern Eagles won the Sun Belt title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Myrtle Beach Bowl vs. Middle Tennessee Blue Raiders",
-    "bowlDetail": "Mon, Dec 21 · 11:00 a.m. ET, Brooks Stadium (SC) · Conway, SC, on ESPN. Line: APP -7, over/under 51.5 (DraftKings).",
+    "bowlDetail": "Mon, Dec 21 · 11:00 a.m. ET, Brooks Stadium (SC) · Conway, SC, on ESPN. Line: APP -7, over/under 49.5 (DraftKings).",
     "bowlName": "Myrtle Beach Bowl",
     "bowlDate": "Mon, Dec 21",
     "bowlLocation": "Conway, SC",
@@ -6289,7 +6289,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-21T11:57:00Z"
+ "updatedAtUtc": "2026-12-21T13:19:04Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,
