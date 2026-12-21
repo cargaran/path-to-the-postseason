@@ -2958,7 +2958,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Toledo Rockets won the MAC title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Famous Idaho Potato Bowl vs. Texas State Bobcats",
-    "bowlDetail": "Mon, Dec 21 · 2:30 p.m. ET, Albertsons Stadium · Boise, ID, on ESPN. Line: TXST -13.5, over/under 56.5 (DraftKings).",
+    "bowlDetail": "Mon, Dec 21 · 2:30 p.m. ET, Albertsons Stadium · Boise, ID, on ESPN. Line: TXST -13.5, over/under 57.5 (DraftKings).",
     "bowlName": "Famous Idaho Potato Bowl",
     "bowlDate": "Mon, Dec 21",
     "bowlLocation": "Boise, ID",
@@ -3678,7 +3678,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Boise State Broncos won the Pac-12 title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Famous Idaho Potato Bowl vs. Western Michigan Broncos",
-    "bowlDetail": "Mon, Dec 21 · 2:30 p.m. ET, Albertsons Stadium · Boise, ID, on ESPN. Line: TXST -13.5, over/under 56.5 (DraftKings).",
+    "bowlDetail": "Mon, Dec 21 · 2:30 p.m. ET, Albertsons Stadium · Boise, ID, on ESPN. Line: TXST -13.5, over/under 57.5 (DraftKings).",
     "bowlName": "Famous Idaho Potato Bowl",
     "bowlDate": "Mon, Dec 21",
     "bowlLocation": "Boise, ID",
@@ -6289,7 +6289,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-21T06:11:28Z"
+ "updatedAtUtc": "2026-12-21T07:39:09Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,
