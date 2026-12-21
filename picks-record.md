@@ -1,6 +1,6 @@
 # Cargaran locked picks - 2026 bowls and CFP
 
-Record: **4-2 in 6 games** (close calls, winner and margin within 3 points: 0); average miss on the margin 12.7 points.
+Record: **5-2 in 7 games** (close calls, winner and margin within 3 points: 0); average miss on the margin 15.7 points.
 Every pick is locked in the last 24 hours before kickoff and never edited afterward. Picks use the Cargaran Rating only (rerun after every game), no betting lines.
 
 | Kickoff (UTC) | Game | Pick | Win % | Margin | Vegas at lock | Result | Grade |
@@ -11,7 +11,7 @@ Every pick is locked in the last 24 hours before kickoff and never edited afterw
 | 2026-12-19T17:00 | First Round | Tennessee Volunteers over Iowa Hawkeyes | 65% | 6 | TENN -4 | Tennessee Volunteers 24-25 | MISS |
 | 2026-12-19T20:30 | First Round | Texas Longhorns over Boise State Broncos | 72% | 8 | TEX -17.5 | Texas Longhorns 44-18 | HIT |
 | 2026-12-20T00:30 | First Round | Miami Hurricanes over Texas Tech Red Raiders | 74% | 10 | MIA -7.5 | Miami Hurricanes 35-33 | HIT |
-| 2026-12-21T16:00 | Myrtle Beach Bowl | App State Mountaineers over Middle Tennessee Blue Raiders | 52% | 1 | APP -7 | pending | - |
+| 2026-12-21T16:00 | Myrtle Beach Bowl | App State Mountaineers over Middle Tennessee Blue Raiders | 52% | 1 | APP -7 | App State Mountaineers 45-10 | HIT |
 | 2026-12-21T19:30 | Famous Idaho Potato Bowl | Texas State Bobcats over Western Michigan Broncos | 68% | 7 | TXST -13.5 | pending | - |
 | 2026-12-22T18:30 | Sanders Grossman Law Puerto Rico Bowl | Miami (OH) RedHawks over Delaware Blue Hens | 63% | 5 | DEL -2.5 | pending | - |
 
