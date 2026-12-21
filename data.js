@@ -2382,7 +2382,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Liberty lost to Jacksonville State Gamecocks 17-20 in the Conference USA Championship on Fri, Dec 4 at Williams Stadium (VA) · Lynchburg, VA.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Frisco Bowl vs. New Mexico Lobos",
-    "bowlDetail": "Wed, Dec 23 · 9:00 p.m. ET, Ford Center At The Star · Frisco, TX, on ESPN. Line: LIB -3, over/under 44.5 (DraftKings).",
+    "bowlDetail": "Wed, Dec 23 · 9:00 p.m. ET, Ford Center At The Star · Frisco, TX, on ESPN. Line: LIB -3, over/under 43.5 (DraftKings).",
     "bowlName": "Frisco Bowl",
     "bowlDate": "Wed, Dec 23",
     "bowlLocation": "Frisco, TX",
@@ -2454,7 +2454,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Jacksonville State Gamecocks won the Conference USA title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Myrtle Beach Bowl vs. App State Mountaineers",
-    "bowlDetail": "Mon, Dec 21 · 11:00 a.m. ET, Brooks Stadium (SC) · Conway, SC, on ESPN. Line: APP -7, over/under 50.5 (DraftKings).",
+    "bowlDetail": "Mon, Dec 21 · 11:00 a.m. ET, Brooks Stadium (SC) · Conway, SC, on ESPN. Line: APP -7, over/under 49.5 (DraftKings).",
     "bowlName": "Myrtle Beach Bowl",
     "bowlDate": "Mon, Dec 21",
     "bowlLocation": "Conway, SC",
@@ -2958,7 +2958,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Toledo Rockets won the MAC title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Famous Idaho Potato Bowl vs. Texas State Bobcats",
-    "bowlDetail": "Mon, Dec 21 · 2:30 p.m. ET, Albertsons Stadium · Boise, ID, on ESPN. Line: TXST -14, over/under 58.5 (DraftKings).",
+    "bowlDetail": "Mon, Dec 21 · 2:30 p.m. ET, Albertsons Stadium · Boise, ID, on ESPN. Line: TXST -13.5, over/under 58.5 (DraftKings).",
     "bowlName": "Famous Idaho Potato Bowl",
     "bowlDate": "Mon, Dec 21",
     "bowlLocation": "Boise, ID",
@@ -3282,7 +3282,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "New Mexico beat North Dakota State Bison 30-27 in the Mountain West Championship on Fri, Dec 4 at University Stadium (NM) · Albuquerque, NM.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Frisco Bowl vs. Liberty Flames",
-    "bowlDetail": "Wed, Dec 23 · 9:00 p.m. ET, Ford Center At The Star · Frisco, TX, on ESPN. Line: LIB -3, over/under 44.5 (DraftKings).",
+    "bowlDetail": "Wed, Dec 23 · 9:00 p.m. ET, Ford Center At The Star · Frisco, TX, on ESPN. Line: LIB -3, over/under 43.5 (DraftKings).",
     "bowlName": "Frisco Bowl",
     "bowlDate": "Wed, Dec 23",
     "bowlLocation": "Frisco, TX",
@@ -3678,7 +3678,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Boise State Broncos won the Pac-12 title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Famous Idaho Potato Bowl vs. Western Michigan Broncos",
-    "bowlDetail": "Mon, Dec 21 · 2:30 p.m. ET, Albertsons Stadium · Boise, ID, on ESPN. Line: TXST -14, over/under 58.5 (DraftKings).",
+    "bowlDetail": "Mon, Dec 21 · 2:30 p.m. ET, Albertsons Stadium · Boise, ID, on ESPN. Line: TXST -13.5, over/under 58.5 (DraftKings).",
     "bowlName": "Famous Idaho Potato Bowl",
     "bowlDate": "Mon, Dec 21",
     "bowlLocation": "Boise, ID",
@@ -4578,7 +4578,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Georgia Southern Eagles won the Sun Belt title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Myrtle Beach Bowl vs. Middle Tennessee Blue Raiders",
-    "bowlDetail": "Mon, Dec 21 · 11:00 a.m. ET, Brooks Stadium (SC) · Conway, SC, on ESPN. Line: APP -7, over/under 50.5 (DraftKings).",
+    "bowlDetail": "Mon, Dec 21 · 11:00 a.m. ET, Brooks Stadium (SC) · Conway, SC, on ESPN. Line: APP -7, over/under 49.5 (DraftKings).",
     "bowlName": "Myrtle Beach Bowl",
     "bowlDate": "Mon, Dec 21",
     "bowlLocation": "Conway, SC",
@@ -6289,7 +6289,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-21T15:03:25Z"
+ "updatedAtUtc": "2026-12-21T15:59:08Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,
