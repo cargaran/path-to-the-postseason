@@ -2454,7 +2454,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Jacksonville State Gamecocks won the Conference USA title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Myrtle Beach Bowl vs. App State Mountaineers",
-    "bowlDetail": "Mon, Dec 21 · 11:00 a.m. ET, Brooks Stadium (SC) · Conway, SC, on ESPN. Line: APP -7, over/under 49.5 (DraftKings).",
+    "bowlDetail": "Mon, Dec 21 · 11:00 a.m. ET, Brooks Stadium (SC) · Conway, SC, on ESPN. Line: APP -7, over/under 50.5 (DraftKings).",
     "bowlName": "Myrtle Beach Bowl",
     "bowlDate": "Mon, Dec 21",
     "bowlLocation": "Conway, SC",
@@ -2958,7 +2958,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Toledo Rockets won the MAC title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Famous Idaho Potato Bowl vs. Texas State Bobcats",
-    "bowlDetail": "Mon, Dec 21 · 2:30 p.m. ET, Albertsons Stadium · Boise, ID, on ESPN. Line: TXST -14, over/under 56.5 (DraftKings).",
+    "bowlDetail": "Mon, Dec 21 · 2:30 p.m. ET, Albertsons Stadium · Boise, ID, on ESPN. Line: TXST -14, over/under 58.5 (DraftKings).",
     "bowlName": "Famous Idaho Potato Bowl",
     "bowlDate": "Mon, Dec 21",
     "bowlLocation": "Boise, ID",
@@ -3390,7 +3390,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "New Mexico Lobos won the Mountain West title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Sheraton Hawaiʻi Bowl vs. San Diego State Aztecs",
-    "bowlDetail": "Thu, Dec 24 · 7:00 p.m. ET, Clarence T.C. Ching Athletics Complex · Honolulu, HI, on ESPN. Line: UNLV -2.5, over/under 51.5 (DraftKings).",
+    "bowlDetail": "Thu, Dec 24 · 7:00 p.m. ET, Clarence T.C. Ching Athletics Complex · Honolulu, HI, on ESPN. Line: UNLV -2.5, over/under 50.5 (DraftKings).",
     "bowlName": "Sheraton Hawaiʻi Bowl",
     "bowlDate": "Thu, Dec 24",
     "bowlLocation": "Honolulu, HI",
@@ -3678,7 +3678,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Boise State Broncos won the Pac-12 title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Famous Idaho Potato Bowl vs. Western Michigan Broncos",
-    "bowlDetail": "Mon, Dec 21 · 2:30 p.m. ET, Albertsons Stadium · Boise, ID, on ESPN. Line: TXST -14, over/under 56.5 (DraftKings).",
+    "bowlDetail": "Mon, Dec 21 · 2:30 p.m. ET, Albertsons Stadium · Boise, ID, on ESPN. Line: TXST -14, over/under 58.5 (DraftKings).",
     "bowlName": "Famous Idaho Potato Bowl",
     "bowlDate": "Mon, Dec 21",
     "bowlLocation": "Boise, ID",
@@ -3786,7 +3786,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "San Diego St lost to Boise State Broncos 17-28 in the Pac-12 Championship on Fri, Dec 4 at Albertsons Stadium · Boise, ID.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Sheraton Hawaiʻi Bowl vs. UNLV Rebels",
-    "bowlDetail": "Thu, Dec 24 · 7:00 p.m. ET, Clarence T.C. Ching Athletics Complex · Honolulu, HI, on ESPN. Line: UNLV -2.5, over/under 51.5 (DraftKings).",
+    "bowlDetail": "Thu, Dec 24 · 7:00 p.m. ET, Clarence T.C. Ching Athletics Complex · Honolulu, HI, on ESPN. Line: UNLV -2.5, over/under 50.5 (DraftKings).",
     "bowlName": "Sheraton Hawaiʻi Bowl",
     "bowlDate": "Thu, Dec 24",
     "bowlLocation": "Honolulu, HI",
@@ -4578,7 +4578,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Georgia Southern Eagles won the Sun Belt title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Myrtle Beach Bowl vs. Middle Tennessee Blue Raiders",
-    "bowlDetail": "Mon, Dec 21 · 11:00 a.m. ET, Brooks Stadium (SC) · Conway, SC, on ESPN. Line: APP -7, over/under 49.5 (DraftKings).",
+    "bowlDetail": "Mon, Dec 21 · 11:00 a.m. ET, Brooks Stadium (SC) · Conway, SC, on ESPN. Line: APP -7, over/under 50.5 (DraftKings).",
     "bowlName": "Myrtle Beach Bowl",
     "bowlDate": "Mon, Dec 21",
     "bowlLocation": "Conway, SC",
@@ -6289,7 +6289,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-21T13:19:04Z"
+ "updatedAtUtc": "2026-12-21T15:03:25Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,
