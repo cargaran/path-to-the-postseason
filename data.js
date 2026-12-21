@@ -2814,7 +2814,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Toledo beat Buffalo Bulls 17-16 in the MAC Championship on Sat, Dec 5 at Ford Field · Detroit, MI.",
     "bowlStatus": "eligible",
     "bowlHeadline": "StaffDNA Cure Bowl vs. Georgia Southern Eagles",
-    "bowlDetail": "Tue, Dec 22 · 5:00 p.m. ET, Acrisure Bounce House · Orlando, FL, on ESPN. Line: GASO -10.5, over/under 53.5 (DraftKings).",
+    "bowlDetail": "Tue, Dec 22 · 5:00 p.m. ET, Acrisure Bounce House · Orlando, FL, on ESPN. Line: GASO -10.5, over/under 52.5 (DraftKings).",
     "bowlName": "StaffDNA Cure Bowl",
     "bowlDate": "Tue, Dec 22",
     "bowlLocation": "Orlando, FL",
@@ -4542,7 +4542,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "GA Southern beat Louisiana Tech Bulldogs 41-17 in the Sun Belt Championship on Fri, Dec 4 at Allen E. Paulson Stadium · Statesboro, GA.",
     "bowlStatus": "eligible",
     "bowlHeadline": "StaffDNA Cure Bowl vs. Toledo Rockets",
-    "bowlDetail": "Tue, Dec 22 · 5:00 p.m. ET, Acrisure Bounce House · Orlando, FL, on ESPN. Line: GASO -10.5, over/under 53.5 (DraftKings).",
+    "bowlDetail": "Tue, Dec 22 · 5:00 p.m. ET, Acrisure Bounce House · Orlando, FL, on ESPN. Line: GASO -10.5, over/under 52.5 (DraftKings).",
     "bowlName": "StaffDNA Cure Bowl",
     "bowlDate": "Tue, Dec 22",
     "bowlLocation": "Orlando, FL",
@@ -6289,7 +6289,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-21T20:54:51Z"
+ "updatedAtUtc": "2026-12-21T21:52:18Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,
