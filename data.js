@@ -2,7 +2,7 @@
 // (records, CFP/AP/Coaches rankings, CFP seeds, title games, bowls and playoff games, lines, final scores).
 // Cargaran Ratings are rerun by ratings.py on every completed game; they never use polls or Vegas lines.
 window.CARGARAN_SNAPSHOT = {
- "asOf": "Sunday, December 20, 2026",
+ "asOf": "Monday, December 21, 2026",
  "weekLabel": "Postseason · bowls and the College Football Playoff",
  "rankingsLabel": "CFP rankings: CFP Rankings Week 15",
  "conferenceOrder": [
@@ -4989,7 +4989,7 @@ window.CARGARAN_SNAPSHOT = {
   }
  ],
  "overview": {
-  "asOf": "Sunday, December 20, 2026",
+  "asOf": "Monday, December 21, 2026",
   "weekLabel": "Postseason · bowls and the College Football Playoff",
   "rankingsLabel": "CFP rankings: CFP Rankings Week 15",
   "titleGames": [
@@ -6289,7 +6289,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-21T04:07:17Z"
+ "updatedAtUtc": "2026-12-21T05:12:13Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,
