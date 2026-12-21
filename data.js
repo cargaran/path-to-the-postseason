@@ -1410,7 +1410,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Utah Utes won the Big 12 title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Radiance Technologies Independence Bowl vs. Washington Huskies",
-    "bowlDetail": "Tue, Dec 22 · 8:30 p.m. ET, Independence Stadium · Shreveport, LA, on ESPN. Line: WASH -8.5, over/under 49.5 (Draft Kings).",
+    "bowlDetail": "Tue, Dec 22 · 8:30 p.m. ET, Independence Stadium · Shreveport, LA, on ESPN. Line: WASH -9.5, over/under 49.5 (Draft Kings).",
     "bowlName": "Radiance Technologies Independence Bowl",
     "bowlDate": "Tue, Dec 22",
     "bowlLocation": "Shreveport, LA",
@@ -1986,7 +1986,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Indiana Hoosiers won the Big Ten title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Radiance Technologies Independence Bowl vs. Arizona State Sun Devils",
-    "bowlDetail": "Tue, Dec 22 · 8:30 p.m. ET, Independence Stadium · Shreveport, LA, on ESPN. Line: WASH -8.5, over/under 49.5 (Draft Kings).",
+    "bowlDetail": "Tue, Dec 22 · 8:30 p.m. ET, Independence Stadium · Shreveport, LA, on ESPN. Line: WASH -9.5, over/under 49.5 (Draft Kings).",
     "bowlName": "Radiance Technologies Independence Bowl",
     "bowlDate": "Tue, Dec 22",
     "bowlLocation": "Shreveport, LA",
@@ -6289,7 +6289,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-21T03:03:20Z"
+ "updatedAtUtc": "2026-12-21T04:07:17Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,
