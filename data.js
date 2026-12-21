@@ -1770,13 +1770,13 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Indiana Hoosiers won the Big Ten title.",
     "bowlStatus": "playoff",
     "bowlHeadline": "In the College Football Playoff",
-    "bowlDetail": "Iowa beat Tennessee Volunteers 25-24 (First Round Game). Next: Quarterfinal at the Goodyear Cotton Bowl Classic vs. No. 3 Notre Dame Fighting Irish — Fri, Jan 1 · 12:00 p.m. ET, AT&T Stadium · Arlington, TX, on TNT. Line: ND -8.5, over/under 43.5 (DraftKings).",
+    "bowlDetail": "Iowa beat Tennessee Volunteers 25-24 (First Round Game). Next: Quarterfinal at the Goodyear Cotton Bowl Classic vs. No. 3 Notre Dame Fighting Irish — Fri, Jan 1 · 12:00 p.m. ET, AT&T Stadium · Arlington, TX, on TNT. Line: ND -9.5, over/under 43.5 (DraftKings).",
     "bowlName": "CFP Quarterfinal at the Goodyear Cotton Bowl Classic",
     "bowlDate": "Fri, Jan 1",
     "bowlLocation": "Arlington, TX",
     "playoffStatus": "in",
     "playoffHeadline": "No. 11 seed in the College Football Playoff",
-    "playoffDetail": "Iowa beat Tennessee Volunteers 25-24 (First Round Game). Next: Quarterfinal at the Goodyear Cotton Bowl Classic vs. No. 3 Notre Dame Fighting Irish — Fri, Jan 1 · 12:00 p.m. ET, AT&T Stadium · Arlington, TX, on TNT. Line: ND -8.5, over/under 43.5 (DraftKings).",
+    "playoffDetail": "Iowa beat Tennessee Volunteers 25-24 (First Round Game). Next: Quarterfinal at the Goodyear Cotton Bowl Classic vs. No. 3 Notre Dame Fighting Irish — Fri, Jan 1 · 12:00 p.m. ET, AT&T Stadium · Arlington, TX, on TNT. Line: ND -9.5, over/under 43.5 (DraftKings).",
     "playoffSeed": 11
    },
    "apRank": 11,
@@ -2742,13 +2742,13 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Independents do not play for a conference title.",
     "bowlStatus": "playoff",
     "bowlHeadline": "In the College Football Playoff",
-    "bowlDetail": "Next: Quarterfinal at the Goodyear Cotton Bowl Classic vs. No. 11 Iowa Hawkeyes — Fri, Jan 1 · 12:00 p.m. ET, AT&T Stadium · Arlington, TX, on TNT. Line: ND -8.5, over/under 43.5 (DraftKings).",
+    "bowlDetail": "Next: Quarterfinal at the Goodyear Cotton Bowl Classic vs. No. 11 Iowa Hawkeyes — Fri, Jan 1 · 12:00 p.m. ET, AT&T Stadium · Arlington, TX, on TNT. Line: ND -9.5, over/under 43.5 (DraftKings).",
     "bowlName": "CFP Quarterfinal at the Goodyear Cotton Bowl Classic",
     "bowlDate": "Fri, Jan 1",
     "bowlLocation": "Arlington, TX",
     "playoffStatus": "in",
     "playoffHeadline": "No. 3 seed in the College Football Playoff · first-round bye",
-    "playoffDetail": "Next: Quarterfinal at the Goodyear Cotton Bowl Classic vs. No. 11 Iowa Hawkeyes — Fri, Jan 1 · 12:00 p.m. ET, AT&T Stadium · Arlington, TX, on TNT. Line: ND -8.5, over/under 43.5 (DraftKings).",
+    "playoffDetail": "Next: Quarterfinal at the Goodyear Cotton Bowl Classic vs. No. 11 Iowa Hawkeyes — Fri, Jan 1 · 12:00 p.m. ET, AT&T Stadium · Arlington, TX, on TNT. Line: ND -9.5, over/under 43.5 (DraftKings).",
     "playoffSeed": 3
    },
    "apRank": 3,
@@ -6289,7 +6289,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-21T21:52:18Z"
+ "updatedAtUtc": "2026-12-21T22:51:58Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,

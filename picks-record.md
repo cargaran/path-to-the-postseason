@@ -14,12 +14,12 @@ Every pick is locked in the last 24 hours before kickoff and never edited afterw
 | 2026-12-21T16:00 | Myrtle Beach Bowl | App State Mountaineers over Middle Tennessee Blue Raiders | 52% | 1 | APP -7 | App State Mountaineers 45-10 | HIT |
 | 2026-12-21T19:30 | Famous Idaho Potato Bowl | Texas State Bobcats over Western Michigan Broncos | 68% | 7 | TXST -13.5 | pending | - |
 | 2026-12-22T18:30 | Sanders Grossman Law Puerto Rico Bowl | Miami (OH) RedHawks over Delaware Blue Hens | 63% | 5 | DEL -2.5 | pending | - |
+| 2026-12-22T22:00 | StaffDNA Cure Bowl | Georgia Southern Eagles over Toledo Rockets | 51% | 1 | GASO -10.5 | pending | - |
 
 ## Coming up - current projection, NOT locked yet (locks 24 hours before kickoff; may change as ratings update)
 
 | Kickoff (UTC) | Game | Projected winner | Win % | Margin |
 |---|---|---|---|---|
-| 2026-12-22T22:00 | StaffDNA Cure Bowl | Georgia Southern Eagles over Toledo Rockets | 51% | 1 |
 | 2026-12-23T01:30 | Radiance Technologies Independence Bowl | Washington Huskies over Arizona State Sun Devils | 59% | 3 |
 | 2026-12-23T19:00 | AWM New Orleans Bowl | Jacksonville State Gamecocks over Louisiana Ragin' Cajuns | 52% | 1 |
 | 2026-12-23T22:30 | Lockheed Martin Armed Forces Bowl | Air Force Falcons over UTSA Roadrunners | 52% | 1 |

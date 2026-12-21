@@ -182,6 +182,20 @@
    "neutral": true,
    "vegasLineAtLock": "DEL -2.5",
    "lockedAtUtc": "2026-12-21T19:01Z"
+  },
+  {
+   "gameId": "401874410",
+   "game": "StaffDNA Cure Bowl",
+   "kickoffUtc": "2026-12-22T22:00Z",
+   "pick": "Georgia Southern Eagles",
+   "pickId": "290",
+   "over": "Toledo Rockets",
+   "overId": "2649",
+   "winProb": 51,
+   "projectedMargin": 1,
+   "neutral": true,
+   "vegasLineAtLock": "GASO -10.5",
+   "lockedAtUtc": "2026-12-21T22:51Z"
   }
  ],
  "record": {
@@ -190,6 +204,6 @@
   "wrong": 2,
   "close": 0,
   "avgMarginMiss": 15.7,
-  "updatedAtUtc": "2026-12-21T21:52Z"
+  "updatedAtUtc": "2026-12-21T22:51Z"
  }
 }
