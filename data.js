@@ -2526,7 +2526,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Jacksonville State Gamecocks won the Conference USA title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Sanders Grossman Law Puerto Rico Bowl vs. Miami (OH) RedHawks",
-    "bowlDetail": "Tue, Dec 22 · 1:30 p.m. ET, Juan Ramón Loubriel Stadium · Bayamon, on ESPN. Line: DEL -2.5, over/under 55.5 (Draft Kings).",
+    "bowlDetail": "Tue, Dec 22 · 1:30 p.m. ET, Juan Ramón Loubriel Stadium · Bayamon, on ESPN. Line: DEL -2.5, over/under 56.5 (Draft Kings).",
     "bowlName": "Sanders Grossman Law Puerto Rico Bowl",
     "bowlDate": "Tue, Dec 22",
     "bowlLocation": "Bayamon",
@@ -2886,7 +2886,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Toledo Rockets won the MAC title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Sanders Grossman Law Puerto Rico Bowl vs. Delaware Blue Hens",
-    "bowlDetail": "Tue, Dec 22 · 1:30 p.m. ET, Juan Ramón Loubriel Stadium · Bayamon, on ESPN. Line: DEL -2.5, over/under 55.5 (Draft Kings).",
+    "bowlDetail": "Tue, Dec 22 · 1:30 p.m. ET, Juan Ramón Loubriel Stadium · Bayamon, on ESPN. Line: DEL -2.5, over/under 56.5 (Draft Kings).",
     "bowlName": "Sanders Grossman Law Puerto Rico Bowl",
     "bowlDate": "Tue, Dec 22",
     "bowlLocation": "Bayamon",
@@ -6289,7 +6289,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-22T05:02:33Z"
+ "updatedAtUtc": "2026-12-22T05:58:55Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,
