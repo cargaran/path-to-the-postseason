@@ -218,6 +218,20 @@
    "neutral": true,
    "vegasLineAtLock": "WASH -9.5",
    "lockedAtUtc": "2026-12-22T03:01Z"
+  },
+  {
+   "gameId": "401874412",
+   "game": "AWM New Orleans Bowl",
+   "kickoffUtc": "2026-12-23T19:00Z",
+   "pick": "Jacksonville State Gamecocks",
+   "pickId": "55",
+   "over": "Louisiana Ragin' Cajuns",
+   "overId": "309",
+   "winProb": 52,
+   "projectedMargin": 1,
+   "neutral": true,
+   "vegasLineAtLock": "UL -3",
+   "lockedAtUtc": "2026-12-22T19:07Z"
   }
  ],
  "record": {
@@ -226,6 +240,6 @@
   "wrong": 2,
   "close": 0,
   "avgMarginMiss": 18.9,
-  "updatedAtUtc": "2026-12-22T17:54Z"
+  "updatedAtUtc": "2026-12-22T19:07Z"
  }
 }
