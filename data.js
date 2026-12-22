@@ -1410,7 +1410,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Utah Utes won the Big 12 title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Radiance Technologies Independence Bowl vs. Washington Huskies",
-    "bowlDetail": "Tue, Dec 22 · 8:30 p.m. ET, Independence Stadium · Shreveport, LA, on ESPN. Line: WASH -9.5, over/under 48.5 (Draft Kings).",
+    "bowlDetail": "Tue, Dec 22 · 8:30 p.m. ET, Independence Stadium · Shreveport, LA, on ESPN. Line: WASH -9.5, over/under 47.5 (Draft Kings).",
     "bowlName": "Radiance Technologies Independence Bowl",
     "bowlDate": "Tue, Dec 22",
     "bowlLocation": "Shreveport, LA",
@@ -1986,7 +1986,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Indiana Hoosiers won the Big Ten title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Radiance Technologies Independence Bowl vs. Arizona State Sun Devils",
-    "bowlDetail": "Tue, Dec 22 · 8:30 p.m. ET, Independence Stadium · Shreveport, LA, on ESPN. Line: WASH -9.5, over/under 48.5 (Draft Kings).",
+    "bowlDetail": "Tue, Dec 22 · 8:30 p.m. ET, Independence Stadium · Shreveport, LA, on ESPN. Line: WASH -9.5, over/under 47.5 (Draft Kings).",
     "bowlName": "Radiance Technologies Independence Bowl",
     "bowlDate": "Tue, Dec 22",
     "bowlLocation": "Shreveport, LA",
@@ -2526,7 +2526,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Jacksonville State Gamecocks won the Conference USA title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Sanders Grossman Law Puerto Rico Bowl vs. Miami (OH) RedHawks",
-    "bowlDetail": "Tue, Dec 22 · 1:30 p.m. ET, Juan Ramón Loubriel Stadium · Bayamon, on ESPN. Line: DEL -3, over/under 57.5 (Draft Kings).",
+    "bowlDetail": "Tue, Dec 22 · 1:30 p.m. ET, Juan Ramón Loubriel Stadium · Bayamon, on ESPN. Line: DEL -3.5, over/under 57.5 (Draft Kings).",
     "bowlName": "Sanders Grossman Law Puerto Rico Bowl",
     "bowlDate": "Tue, Dec 22",
     "bowlLocation": "Bayamon",
@@ -2886,7 +2886,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Toledo Rockets won the MAC title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Sanders Grossman Law Puerto Rico Bowl vs. Delaware Blue Hens",
-    "bowlDetail": "Tue, Dec 22 · 1:30 p.m. ET, Juan Ramón Loubriel Stadium · Bayamon, on ESPN. Line: DEL -3, over/under 57.5 (Draft Kings).",
+    "bowlDetail": "Tue, Dec 22 · 1:30 p.m. ET, Juan Ramón Loubriel Stadium · Bayamon, on ESPN. Line: DEL -3.5, over/under 57.5 (Draft Kings).",
     "bowlName": "Sanders Grossman Law Puerto Rico Bowl",
     "bowlDate": "Tue, Dec 22",
     "bowlLocation": "Bayamon",
@@ -6289,7 +6289,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-22T15:59:04Z"
+ "updatedAtUtc": "2026-12-22T17:01:44Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,
