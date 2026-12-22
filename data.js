@@ -3390,7 +3390,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "New Mexico Lobos won the Mountain West title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Sheraton Hawaiʻi Bowl vs. San Diego State Aztecs",
-    "bowlDetail": "Thu, Dec 24 · 7:00 p.m. ET, Clarence T.C. Ching Athletics Complex · Honolulu, HI, on ESPN. Line: UNLV -2.5, over/under 51.5 (DraftKings).",
+    "bowlDetail": "Thu, Dec 24 · 7:00 p.m. ET, Clarence T.C. Ching Athletics Complex · Honolulu, HI, on ESPN. Line: UNLV -2.5, over/under 50.5 (DraftKings).",
     "bowlName": "Sheraton Hawaiʻi Bowl",
     "bowlDate": "Thu, Dec 24",
     "bowlLocation": "Honolulu, HI",
@@ -3786,7 +3786,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "San Diego St lost to Boise State Broncos 17-28 in the Pac-12 Championship on Fri, Dec 4 at Albertsons Stadium · Boise, ID.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Sheraton Hawaiʻi Bowl vs. UNLV Rebels",
-    "bowlDetail": "Thu, Dec 24 · 7:00 p.m. ET, Clarence T.C. Ching Athletics Complex · Honolulu, HI, on ESPN. Line: UNLV -2.5, over/under 51.5 (DraftKings).",
+    "bowlDetail": "Thu, Dec 24 · 7:00 p.m. ET, Clarence T.C. Ching Athletics Complex · Honolulu, HI, on ESPN. Line: UNLV -2.5, over/under 50.5 (DraftKings).",
     "bowlName": "Sheraton Hawaiʻi Bowl",
     "bowlDate": "Thu, Dec 24",
     "bowlLocation": "Honolulu, HI",
@@ -6289,7 +6289,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-22T03:01:48Z"
+ "updatedAtUtc": "2026-12-22T04:00:19Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,
