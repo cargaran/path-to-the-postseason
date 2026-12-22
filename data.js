@@ -2418,7 +2418,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Jax State beat Liberty Flames 20-17 in the Conference USA Championship on Fri, Dec 4 at Williams Stadium (VA) · Lynchburg, VA.",
     "bowlStatus": "eligible",
     "bowlHeadline": "AWM New Orleans Bowl vs. Louisiana Ragin' Cajuns",
-    "bowlDetail": "Wed, Dec 23 · 2:00 p.m. ET, Caesars Superdome · New Orleans, LA, on ESPN. Line: UL -3, over/under 48.5 (DraftKings).",
+    "bowlDetail": "Wed, Dec 23 · 2:00 p.m. ET, Caesars Superdome · New Orleans, LA, on ESPN. Line: UL -3, over/under 49.5 (DraftKings).",
     "bowlName": "AWM New Orleans Bowl",
     "bowlDate": "Wed, Dec 23",
     "bowlLocation": "New Orleans, LA",
@@ -2814,7 +2814,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Toledo beat Buffalo Bulls 17-16 in the MAC Championship on Sat, Dec 5 at Ford Field · Detroit, MI.",
     "bowlStatus": "eligible",
     "bowlHeadline": "StaffDNA Cure Bowl vs. Georgia Southern Eagles",
-    "bowlDetail": "Tue, Dec 22 · 5:00 p.m. ET, Acrisure Bounce House · Orlando, FL, on ESPN. Line: GASO -10.5, over/under 50.5 (DraftKings).",
+    "bowlDetail": "Tue, Dec 22 · 5:00 p.m. ET, Acrisure Bounce House · Orlando, FL, on ESPN. Line: GASO -14, over/under 51.5 (DraftKings).",
     "bowlName": "StaffDNA Cure Bowl",
     "bowlDate": "Tue, Dec 22",
     "bowlLocation": "Orlando, FL",
@@ -4542,7 +4542,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "GA Southern beat Louisiana Tech Bulldogs 41-17 in the Sun Belt Championship on Fri, Dec 4 at Allen E. Paulson Stadium · Statesboro, GA.",
     "bowlStatus": "eligible",
     "bowlHeadline": "StaffDNA Cure Bowl vs. Toledo Rockets",
-    "bowlDetail": "Tue, Dec 22 · 5:00 p.m. ET, Acrisure Bounce House · Orlando, FL, on ESPN. Line: GASO -10.5, over/under 50.5 (DraftKings).",
+    "bowlDetail": "Tue, Dec 22 · 5:00 p.m. ET, Acrisure Bounce House · Orlando, FL, on ESPN. Line: GASO -14, over/under 51.5 (DraftKings).",
     "bowlName": "StaffDNA Cure Bowl",
     "bowlDate": "Tue, Dec 22",
     "bowlLocation": "Orlando, FL",
@@ -4794,7 +4794,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Georgia Southern Eagles won the Sun Belt title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "AWM New Orleans Bowl vs. Jacksonville State Gamecocks",
-    "bowlDetail": "Wed, Dec 23 · 2:00 p.m. ET, Caesars Superdome · New Orleans, LA, on ESPN. Line: UL -3, over/under 48.5 (DraftKings).",
+    "bowlDetail": "Wed, Dec 23 · 2:00 p.m. ET, Caesars Superdome · New Orleans, LA, on ESPN. Line: UL -3, over/under 49.5 (DraftKings).",
     "bowlName": "AWM New Orleans Bowl",
     "bowlDate": "Wed, Dec 23",
     "bowlLocation": "New Orleans, LA",
@@ -6289,7 +6289,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-22T20:56:09Z"
+ "updatedAtUtc": "2026-12-22T21:50:30Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,
