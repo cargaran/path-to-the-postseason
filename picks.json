@@ -189,7 +189,15 @@
    "projectedMargin": 5,
    "neutral": true,
    "vegasLineAtLock": "DEL -2.5",
-   "lockedAtUtc": "2026-12-21T19:01Z"
+   "lockedAtUtc": "2026-12-21T19:01Z",
+   "result": {
+    "pickScore": 28.0,
+    "overScore": 9.0,
+    "actualMargin": 19.0,
+    "marginMiss": 14.0,
+    "grade": "HIT",
+    "gradedAtUtc": "2026-12-22T22:49Z"
+   }
   },
   {
    "gameId": "401874410",
@@ -232,14 +240,28 @@
    "neutral": true,
    "vegasLineAtLock": "UL -3",
    "lockedAtUtc": "2026-12-22T19:07Z"
+  },
+  {
+   "gameId": "401874413",
+   "game": "Lockheed Martin Armed Forces Bowl",
+   "kickoffUtc": "2026-12-23T22:30Z",
+   "pick": "Air Force Falcons",
+   "pickId": "2005",
+   "over": "UTSA Roadrunners",
+   "overId": "2636",
+   "winProb": 52,
+   "projectedMargin": 1,
+   "neutral": true,
+   "vegasLineAtLock": "AF -10",
+   "lockedAtUtc": "2026-12-22T22:49Z"
   }
  ],
  "record": {
-  "games": 8,
-  "right": 6,
+  "games": 9,
+  "right": 7,
   "wrong": 2,
   "close": 0,
-  "avgMarginMiss": 18.9,
-  "updatedAtUtc": "2026-12-22T21:50Z"
+  "avgMarginMiss": 18.4,
+  "updatedAtUtc": "2026-12-22T22:49Z"
  }
 }
