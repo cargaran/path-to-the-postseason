@@ -2382,7 +2382,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Liberty lost to Jacksonville State Gamecocks 17-20 in the Conference USA Championship on Fri, Dec 4 at Williams Stadium (VA) · Lynchburg, VA.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Frisco Bowl vs. New Mexico Lobos",
-    "bowlDetail": "Wed, Dec 23 · 9:00 p.m. ET, Ford Center At The Star · Frisco, TX, on ESPN. Line: LIB -3.5, over/under 43.5 (Draft Kings).",
+    "bowlDetail": "Wed, Dec 23 · 9:00 p.m. ET, Ford Center At The Star · Frisco, TX, on ESPN. Line: LIB -3.5, over/under 44.5 (Draft Kings).",
     "bowlName": "Frisco Bowl",
     "bowlDate": "Wed, Dec 23",
     "bowlLocation": "Frisco, TX",
@@ -3282,7 +3282,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "New Mexico beat North Dakota State Bison 30-27 in the Mountain West Championship on Fri, Dec 4 at University Stadium (NM) · Albuquerque, NM.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Frisco Bowl vs. Liberty Flames",
-    "bowlDetail": "Wed, Dec 23 · 9:00 p.m. ET, Ford Center At The Star · Frisco, TX, on ESPN. Line: LIB -3.5, over/under 43.5 (Draft Kings).",
+    "bowlDetail": "Wed, Dec 23 · 9:00 p.m. ET, Ford Center At The Star · Frisco, TX, on ESPN. Line: LIB -3.5, over/under 44.5 (Draft Kings).",
     "bowlName": "Frisco Bowl",
     "bowlDate": "Wed, Dec 23",
     "bowlLocation": "Frisco, TX",
@@ -6289,7 +6289,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-22T09:59:53Z"
+ "updatedAtUtc": "2026-12-22T10:57:39Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,
