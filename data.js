@@ -2994,7 +2994,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Toledo Rockets won the MAC title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "68 Ventures Bowl vs. Marshall Thundering Herd",
-    "bowlDetail": "Sat, Dec 26 · 5:30 p.m. ET, Hancock Whitney Stadium · Mobile, AL, on ESPN. Line: MRSH -3.5, over/under 45.5 (Draft Kings).",
+    "bowlDetail": "Sat, Dec 26 · 5:30 p.m. ET, Hancock Whitney Stadium · Mobile, AL, on ESPN. Line: MRSH -3.5, over/under 46.5 (Draft Kings).",
     "bowlName": "68 Ventures Bowl",
     "bowlDate": "Sat, Dec 26",
     "bowlLocation": "Mobile, AL",
@@ -4614,7 +4614,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Georgia Southern Eagles won the Sun Belt title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "68 Ventures Bowl vs. Central Michigan Chippewas",
-    "bowlDetail": "Sat, Dec 26 · 5:30 p.m. ET, Hancock Whitney Stadium · Mobile, AL, on ESPN. Line: MRSH -3.5, over/under 45.5 (Draft Kings).",
+    "bowlDetail": "Sat, Dec 26 · 5:30 p.m. ET, Hancock Whitney Stadium · Mobile, AL, on ESPN. Line: MRSH -3.5, over/under 46.5 (Draft Kings).",
     "bowlName": "68 Ventures Bowl",
     "bowlDate": "Sat, Dec 26",
     "bowlLocation": "Mobile, AL",
@@ -6289,7 +6289,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-22T15:07:43Z"
+ "updatedAtUtc": "2026-12-22T15:59:04Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,
