@@ -254,6 +254,20 @@
    "neutral": true,
    "vegasLineAtLock": "AF -10",
    "lockedAtUtc": "2026-12-22T22:49Z"
+  },
+  {
+   "gameId": "401915245",
+   "game": "San Diego County Credit Union Poinsettia Bowl",
+   "kickoffUtc": "2026-12-24T00:30Z",
+   "pick": "Oregon State Beavers",
+   "pickId": "204",
+   "over": "Stanford Cardinal",
+   "overId": "24",
+   "winProb": 70,
+   "projectedMargin": 8,
+   "neutral": true,
+   "vegasLineAtLock": "ORST -1.5",
+   "lockedAtUtc": "2026-12-23T01:21Z"
   }
  ],
  "record": {
@@ -262,6 +276,6 @@
   "wrong": 2,
   "close": 0,
   "avgMarginMiss": 18.4,
-  "updatedAtUtc": "2026-12-22T23:47Z"
+  "updatedAtUtc": "2026-12-23T01:21Z"
  }
 }
