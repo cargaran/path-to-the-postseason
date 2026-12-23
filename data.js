@@ -42,7 +42,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "UTSA beat North Texas Mean Green 39-38 in the American Championship on Sat, Dec 5 at Alamodome · San Antonio, TX.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Lockheed Martin Armed Forces Bowl vs. Air Force Falcons",
-    "bowlDetail": "Wed, Dec 23 · 5:30 p.m. ET, Amon G. Carter Stadium · Fort Worth, TX, on ESPN. Line: AF -10, over/under 54.5 (DraftKings).",
+    "bowlDetail": "Wed, Dec 23 · 5:30 p.m. ET, Amon G. Carter Stadium · Fort Worth, TX, on ESPN. Line: AF -10, over/under 53.5 (DraftKings).",
     "bowlName": "Lockheed Martin Armed Forces Bowl",
     "bowlDate": "Wed, Dec 23",
     "bowlLocation": "Fort Worth, TX",
@@ -2382,7 +2382,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Liberty lost to Jacksonville State Gamecocks 17-20 in the Conference USA Championship on Fri, Dec 4 at Williams Stadium (VA) · Lynchburg, VA.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Frisco Bowl vs. New Mexico Lobos",
-    "bowlDetail": "Wed, Dec 23 · 9:00 p.m. ET, Ford Center At The Star · Frisco, TX, on ESPN. Line: LIB -3.5, over/under 43.5 (DraftKings).",
+    "bowlDetail": "Wed, Dec 23 · 9:00 p.m. ET, Ford Center At The Star · Frisco, TX, on ESPN. Line: LIB -3.5, over/under 45.5 (DraftKings).",
     "bowlName": "Frisco Bowl",
     "bowlDate": "Wed, Dec 23",
     "bowlLocation": "Frisco, TX",
@@ -2994,7 +2994,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Toledo Rockets won the MAC title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "68 Ventures Bowl vs. Marshall Thundering Herd",
-    "bowlDetail": "Sat, Dec 26 · 5:30 p.m. ET, Hancock Whitney Stadium · Mobile, AL, on ESPN. Line: MRSH -3.5, over/under 46.5 (DraftKings).",
+    "bowlDetail": "Sat, Dec 26 · 5:30 p.m. ET, Hancock Whitney Stadium · Mobile, AL, on ESPN. Line: MRSH -3.5, over/under 45.5 (DraftKings).",
     "bowlName": "68 Ventures Bowl",
     "bowlDate": "Sat, Dec 26",
     "bowlLocation": "Mobile, AL",
@@ -3282,7 +3282,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "New Mexico beat North Dakota State Bison 30-27 in the Mountain West Championship on Fri, Dec 4 at University Stadium (NM) · Albuquerque, NM.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Frisco Bowl vs. Liberty Flames",
-    "bowlDetail": "Wed, Dec 23 · 9:00 p.m. ET, Ford Center At The Star · Frisco, TX, on ESPN. Line: LIB -3.5, over/under 43.5 (DraftKings).",
+    "bowlDetail": "Wed, Dec 23 · 9:00 p.m. ET, Ford Center At The Star · Frisco, TX, on ESPN. Line: LIB -3.5, over/under 45.5 (DraftKings).",
     "bowlName": "Frisco Bowl",
     "bowlDate": "Wed, Dec 23",
     "bowlLocation": "Frisco, TX",
@@ -3354,7 +3354,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "New Mexico Lobos won the Mountain West title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Lockheed Martin Armed Forces Bowl vs. UTSA Roadrunners",
-    "bowlDetail": "Wed, Dec 23 · 5:30 p.m. ET, Amon G. Carter Stadium · Fort Worth, TX, on ESPN. Line: AF -10, over/under 54.5 (DraftKings).",
+    "bowlDetail": "Wed, Dec 23 · 5:30 p.m. ET, Amon G. Carter Stadium · Fort Worth, TX, on ESPN. Line: AF -10, over/under 53.5 (DraftKings).",
     "bowlName": "Lockheed Martin Armed Forces Bowl",
     "bowlDate": "Wed, Dec 23",
     "bowlLocation": "Fort Worth, TX",
@@ -4614,7 +4614,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Georgia Southern Eagles won the Sun Belt title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "68 Ventures Bowl vs. Central Michigan Chippewas",
-    "bowlDetail": "Sat, Dec 26 · 5:30 p.m. ET, Hancock Whitney Stadium · Mobile, AL, on ESPN. Line: MRSH -3.5, over/under 46.5 (DraftKings).",
+    "bowlDetail": "Sat, Dec 26 · 5:30 p.m. ET, Hancock Whitney Stadium · Mobile, AL, on ESPN. Line: MRSH -3.5, over/under 45.5 (DraftKings).",
     "bowlName": "68 Ventures Bowl",
     "bowlDate": "Sat, Dec 26",
     "bowlLocation": "Mobile, AL",
@@ -6289,7 +6289,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-23T13:15:23Z"
+ "updatedAtUtc": "2026-12-23T14:17:33Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,
