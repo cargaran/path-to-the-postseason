@@ -114,7 +114,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "UTSA Roadrunners won the American title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "SERVPRO First Responder Bowl vs. Louisiana Tech Bulldogs",
-    "bowlDetail": "Sat, Jan 2 · 3:30 p.m. ET, Gerald J. Ford Stadium · Dallas, TX, on ABC. Line: MEM -7.5, over/under 55.5 (DraftKings).",
+    "bowlDetail": "Sat, Jan 2 · 3:30 p.m. ET, Gerald J. Ford Stadium · Dallas, TX, on ABC. Line: MEM -8.5, over/under 55.5 (DraftKings).",
     "bowlName": "SERVPRO First Responder Bowl",
     "bowlDate": "Sat, Jan 2",
     "bowlLocation": "Dallas, TX",
@@ -1302,7 +1302,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Utah Utes won the Big 12 title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Valero Alamo Bowl vs. Oregon Ducks",
-    "bowlDetail": "Tue, Dec 29 · 9:00 p.m. ET, Alamodome · San Antonio, TX, on ESPN. Line: ORE -3.5, over/under 57.5 (DraftKings).",
+    "bowlDetail": "Tue, Dec 29 · 9:00 p.m. ET, Alamodome · San Antonio, TX, on ESPN. Line: ORE -3.5, over/under 56.5 (DraftKings).",
     "bowlName": "Valero Alamo Bowl",
     "bowlDate": "Tue, Dec 29",
     "bowlLocation": "San Antonio, TX",
@@ -1878,7 +1878,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Indiana Hoosiers won the Big Ten title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Valero Alamo Bowl vs. Houston Cougars",
-    "bowlDetail": "Tue, Dec 29 · 9:00 p.m. ET, Alamodome · San Antonio, TX, on ESPN. Line: ORE -3.5, over/under 57.5 (DraftKings).",
+    "bowlDetail": "Tue, Dec 29 · 9:00 p.m. ET, Alamodome · San Antonio, TX, on ESPN. Line: ORE -3.5, over/under 56.5 (DraftKings).",
     "bowlName": "Valero Alamo Bowl",
     "bowlDate": "Tue, Dec 29",
     "bowlLocation": "San Antonio, TX",
@@ -2418,7 +2418,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Jax State beat Liberty Flames 20-17 in the Conference USA Championship on Fri, Dec 4 at Williams Stadium (VA) · Lynchburg, VA.",
     "bowlStatus": "eligible",
     "bowlHeadline": "AWM New Orleans Bowl vs. Louisiana Ragin' Cajuns",
-    "bowlDetail": "Wed, Dec 23 · 2:00 p.m. ET, Caesars Superdome · New Orleans, LA, on ESPN. Line: UL -3.5, over/under 48.5 (DraftKings).",
+    "bowlDetail": "Wed, Dec 23 · 2:00 p.m. ET, Caesars Superdome · New Orleans, LA, on ESPN. Line: UL -4, over/under 48.5 (DraftKings).",
     "bowlName": "AWM New Orleans Bowl",
     "bowlDate": "Wed, Dec 23",
     "bowlLocation": "New Orleans, LA",
@@ -4758,7 +4758,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Louisiana Tech lost to Georgia Southern Eagles 17-41 in the Sun Belt Championship on Fri, Dec 4 at Allen E. Paulson Stadium · Statesboro, GA.",
     "bowlStatus": "eligible",
     "bowlHeadline": "SERVPRO First Responder Bowl vs. Memphis Tigers",
-    "bowlDetail": "Sat, Jan 2 · 3:30 p.m. ET, Gerald J. Ford Stadium · Dallas, TX, on ABC. Line: MEM -7.5, over/under 55.5 (DraftKings).",
+    "bowlDetail": "Sat, Jan 2 · 3:30 p.m. ET, Gerald J. Ford Stadium · Dallas, TX, on ABC. Line: MEM -8.5, over/under 55.5 (DraftKings).",
     "bowlName": "SERVPRO First Responder Bowl",
     "bowlDate": "Sat, Jan 2",
     "bowlLocation": "Dallas, TX",
@@ -4794,7 +4794,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Georgia Southern Eagles won the Sun Belt title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "AWM New Orleans Bowl vs. Jacksonville State Gamecocks",
-    "bowlDetail": "Wed, Dec 23 · 2:00 p.m. ET, Caesars Superdome · New Orleans, LA, on ESPN. Line: UL -3.5, over/under 48.5 (DraftKings).",
+    "bowlDetail": "Wed, Dec 23 · 2:00 p.m. ET, Caesars Superdome · New Orleans, LA, on ESPN. Line: UL -4, over/under 48.5 (DraftKings).",
     "bowlName": "AWM New Orleans Bowl",
     "bowlDate": "Wed, Dec 23",
     "bowlLocation": "New Orleans, LA",
@@ -6289,7 +6289,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-23T14:17:33Z"
+ "updatedAtUtc": "2026-12-23T15:59:07Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,
