@@ -2418,7 +2418,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Jax State beat Liberty Flames 20-17 in the Conference USA Championship on Fri, Dec 4 at Williams Stadium (VA) · Lynchburg, VA.",
     "bowlStatus": "eligible",
     "bowlHeadline": "AWM New Orleans Bowl vs. Louisiana Ragin' Cajuns",
-    "bowlDetail": "Wed, Dec 23 · 2:00 p.m. ET, Caesars Superdome · New Orleans, LA, on ESPN. Line: UL -6, over/under 48.5 (Draft Kings).",
+    "bowlDetail": "Wed, Dec 23 · 2:00 p.m. ET, Caesars Superdome · New Orleans, LA, on ESPN.",
     "bowlName": "AWM New Orleans Bowl",
     "bowlDate": "Wed, Dec 23",
     "bowlLocation": "New Orleans, LA",
@@ -4794,7 +4794,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Georgia Southern Eagles won the Sun Belt title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "AWM New Orleans Bowl vs. Jacksonville State Gamecocks",
-    "bowlDetail": "Wed, Dec 23 · 2:00 p.m. ET, Caesars Superdome · New Orleans, LA, on ESPN. Line: UL -6, over/under 48.5 (Draft Kings).",
+    "bowlDetail": "Wed, Dec 23 · 2:00 p.m. ET, Caesars Superdome · New Orleans, LA, on ESPN.",
     "bowlName": "AWM New Orleans Bowl",
     "bowlDate": "Wed, Dec 23",
     "bowlLocation": "New Orleans, LA",
@@ -6289,7 +6289,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-23T17:55:34Z"
+ "updatedAtUtc": "2026-12-23T19:06:02Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,
