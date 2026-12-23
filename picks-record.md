@@ -20,12 +20,12 @@ Every pick is locked in the last 24 hours before kickoff and never edited afterw
 | 2026-12-23T22:30 | Lockheed Martin Armed Forces Bowl | Air Force Falcons over UTSA Roadrunners | 52% | 1 | AF -10 | pending | - |
 | 2026-12-24T00:30 | San Diego County Credit Union Poinsettia Bowl | Oregon State Beavers over Stanford Cardinal | 70% | 8 | ORST -1.5 | pending | - |
 | 2026-12-24T02:00 | Frisco Bowl | Liberty Flames over New Mexico Lobos | 62% | 4 | LIB -3.5 | pending | - |
+| 2026-12-24T19:30 | Isleta New Mexico Bowl | Wyoming Cowboys over Tulane Green Wave | 62% | 5 | WYO -1.5 | pending | - |
 
 ## Coming up - current projection, NOT locked yet (locks 24 hours before kickoff; may change as ratings update)
 
 | Kickoff (UTC) | Game | Projected winner | Win % | Margin |
 |---|---|---|---|---|
-| 2026-12-24T19:30 | Isleta New Mexico Bowl | Wyoming Cowboys over Tulane Green Wave | 62% | 5 |
 | 2026-12-25T00:00 | Sheraton Hawaiʻi Bowl | UNLV Rebels over San Diego State Aztecs | 65% | 6 |
 | 2026-12-26T17:00 | Bad Boy Mowers Pinstripe Bowl | Northwestern Wildcats over Virginia Cavaliers | 63% | 5 |
 | 2026-12-26T19:00 | Wasabi Fenway Bowl | James Madison Dukes over Pittsburgh Panthers | 70% | 7 |

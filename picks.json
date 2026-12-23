@@ -298,6 +298,20 @@
    "neutral": true,
    "vegasLineAtLock": "LIB -3.5",
    "lockedAtUtc": "2026-12-23T02:59Z"
+  },
+  {
+   "gameId": "401874415",
+   "game": "Isleta New Mexico Bowl",
+   "kickoffUtc": "2026-12-24T19:30Z",
+   "pick": "Wyoming Cowboys",
+   "pickId": "2751",
+   "over": "Tulane Green Wave",
+   "overId": "2655",
+   "winProb": 62,
+   "projectedMargin": 5,
+   "neutral": true,
+   "vegasLineAtLock": "WYO -1.5",
+   "lockedAtUtc": "2026-12-23T19:55Z"
   }
  ],
  "record": {
@@ -306,6 +320,6 @@
   "wrong": 2,
   "close": 0,
   "avgMarginMiss": 17.0,
-  "updatedAtUtc": "2026-12-23T19:06Z"
+  "updatedAtUtc": "2026-12-23T19:55Z"
  }
 }
