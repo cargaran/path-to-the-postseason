@@ -211,7 +211,15 @@
    "projectedMargin": 1,
    "neutral": true,
    "vegasLineAtLock": "GASO -10.5",
-   "lockedAtUtc": "2026-12-21T22:51Z"
+   "lockedAtUtc": "2026-12-21T22:51Z",
+   "result": {
+    "pickScore": 21.0,
+    "overScore": 13.0,
+    "actualMargin": 8.0,
+    "marginMiss": 7.0,
+    "grade": "HIT",
+    "gradedAtUtc": "2026-12-23T02:59Z"
+   }
   },
   {
    "gameId": "401874411",
@@ -268,14 +276,28 @@
    "neutral": true,
    "vegasLineAtLock": "ORST -1.5",
    "lockedAtUtc": "2026-12-23T01:21Z"
+  },
+  {
+   "gameId": "401874414",
+   "game": "Frisco Bowl",
+   "kickoffUtc": "2026-12-24T02:00Z",
+   "pick": "Liberty Flames",
+   "pickId": "2335",
+   "over": "New Mexico Lobos",
+   "overId": "167",
+   "winProb": 62,
+   "projectedMargin": 4,
+   "neutral": true,
+   "vegasLineAtLock": "LIB -3.5",
+   "lockedAtUtc": "2026-12-23T02:59Z"
   }
  ],
  "record": {
-  "games": 9,
-  "right": 7,
+  "games": 10,
+  "right": 8,
   "wrong": 2,
   "close": 0,
-  "avgMarginMiss": 18.4,
-  "updatedAtUtc": "2026-12-23T01:21Z"
+  "avgMarginMiss": 17.2,
+  "updatedAtUtc": "2026-12-23T02:59Z"
  }
 }

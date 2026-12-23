@@ -1,6 +1,6 @@
 # Cargaran locked picks - 2026 bowls and CFP
 
-Record: **7-2 in 9 games** (close calls, winner and margin within 3 points: 0); average miss on the margin 18.4 points.
+Record: **8-2 in 10 games** (close calls, winner and margin within 3 points: 0); average miss on the margin 17.2 points.
 Every pick is locked in the last 24 hours before kickoff and never edited afterward. Picks use the Cargaran Rating only (rerun after every game), no betting lines.
 
 | Kickoff (UTC) | Game | Pick | Win % | Margin | Vegas at lock | Result | Grade |
@@ -14,17 +14,17 @@ Every pick is locked in the last 24 hours before kickoff and never edited afterw
 | 2026-12-21T16:00 | Myrtle Beach Bowl | App State Mountaineers over Middle Tennessee Blue Raiders | 52% | 1 | APP -7 | App State Mountaineers 45-10 | HIT |
 | 2026-12-21T19:30 | Famous Idaho Potato Bowl | Texas State Bobcats over Western Michigan Broncos | 68% | 7 | TXST -13.5 | Texas State Bobcats 65-17 | HIT |
 | 2026-12-22T18:30 | Sanders Grossman Law Puerto Rico Bowl | Miami (OH) RedHawks over Delaware Blue Hens | 63% | 5 | DEL -2.5 | Miami (OH) RedHawks 28-9 | HIT |
-| 2026-12-22T22:00 | StaffDNA Cure Bowl | Georgia Southern Eagles over Toledo Rockets | 51% | 1 | GASO -10.5 | pending | - |
+| 2026-12-22T22:00 | StaffDNA Cure Bowl | Georgia Southern Eagles over Toledo Rockets | 51% | 1 | GASO -10.5 | Georgia Southern Eagles 21-13 | HIT |
 | 2026-12-23T01:30 | Radiance Technologies Independence Bowl | Washington Huskies over Arizona State Sun Devils | 59% | 3 | WASH -9.5 | pending | - |
 | 2026-12-23T19:00 | AWM New Orleans Bowl | Jacksonville State Gamecocks over Louisiana Ragin' Cajuns | 52% | 1 | UL -3 | pending | - |
 | 2026-12-23T22:30 | Lockheed Martin Armed Forces Bowl | Air Force Falcons over UTSA Roadrunners | 52% | 1 | AF -10 | pending | - |
 | 2026-12-24T00:30 | San Diego County Credit Union Poinsettia Bowl | Oregon State Beavers over Stanford Cardinal | 70% | 8 | ORST -1.5 | pending | - |
+| 2026-12-24T02:00 | Frisco Bowl | Liberty Flames over New Mexico Lobos | 62% | 4 | LIB -3.5 | pending | - |
 
 ## Coming up - current projection, NOT locked yet (locks 24 hours before kickoff; may change as ratings update)
 
 | Kickoff (UTC) | Game | Projected winner | Win % | Margin |
 |---|---|---|---|---|
-| 2026-12-24T02:00 | Frisco Bowl | Liberty Flames over New Mexico Lobos | 62% | 4 |
 | 2026-12-24T19:30 | Isleta New Mexico Bowl | Wyoming Cowboys over Tulane Green Wave | 62% | 5 |
 | 2026-12-25T00:00 | Sheraton Hawaiʻi Bowl | UNLV Rebels over San Diego State Aztecs | 65% | 6 |
 | 2026-12-26T17:00 | Bad Boy Mowers Pinstripe Bowl | Northwestern Wildcats over Virginia Cavaliers | 63% | 5 |
