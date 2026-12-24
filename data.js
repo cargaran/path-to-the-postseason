@@ -366,7 +366,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "UTSA Roadrunners won the American title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Isleta New Mexico Bowl vs. Wyoming Cowboys",
-    "bowlDetail": "Thu, Dec 24 · 2:30 p.m. ET, University Stadium (NM) · Albuquerque, NM, on ESPN. Line: WYO -1.5, over/under 45.5 (Draft Kings).",
+    "bowlDetail": "Thu, Dec 24 · 2:30 p.m. ET, University Stadium (NM) · Albuquerque, NM, on ESPN.",
     "bowlName": "Isleta New Mexico Bowl",
     "bowlDate": "Thu, Dec 24",
     "bowlLocation": "Albuquerque, NM",
@@ -3390,7 +3390,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "New Mexico Lobos won the Mountain West title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Sheraton Hawaiʻi Bowl vs. San Diego State Aztecs",
-    "bowlDetail": "Thu, Dec 24 · 7:00 p.m. ET, Clarence T.C. Ching Athletics Complex · Honolulu, HI, on ESPN. Line: UNLV -4.5, over/under 50.5 (Draft Kings).",
+    "bowlDetail": "Thu, Dec 24 · 7:00 p.m. ET, Clarence T.C. Ching Athletics Complex · Honolulu, HI, on ESPN. Line: UNLV -5.5, over/under 50.5 (Draft Kings).",
     "bowlName": "Sheraton Hawaiʻi Bowl",
     "bowlDate": "Thu, Dec 24",
     "bowlLocation": "Honolulu, HI",
@@ -3426,7 +3426,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "New Mexico Lobos won the Mountain West title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Isleta New Mexico Bowl vs. Tulane Green Wave",
-    "bowlDetail": "Thu, Dec 24 · 2:30 p.m. ET, University Stadium (NM) · Albuquerque, NM, on ESPN. Line: WYO -1.5, over/under 45.5 (Draft Kings).",
+    "bowlDetail": "Thu, Dec 24 · 2:30 p.m. ET, University Stadium (NM) · Albuquerque, NM, on ESPN.",
     "bowlName": "Isleta New Mexico Bowl",
     "bowlDate": "Thu, Dec 24",
     "bowlLocation": "Albuquerque, NM",
@@ -3786,7 +3786,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "San Diego St lost to Boise State Broncos 17-28 in the Pac-12 Championship on Fri, Dec 4 at Albertsons Stadium · Boise, ID.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Sheraton Hawaiʻi Bowl vs. UNLV Rebels",
-    "bowlDetail": "Thu, Dec 24 · 7:00 p.m. ET, Clarence T.C. Ching Athletics Complex · Honolulu, HI, on ESPN. Line: UNLV -4.5, over/under 50.5 (Draft Kings).",
+    "bowlDetail": "Thu, Dec 24 · 7:00 p.m. ET, Clarence T.C. Ching Athletics Complex · Honolulu, HI, on ESPN. Line: UNLV -5.5, over/under 50.5 (Draft Kings).",
     "bowlName": "Sheraton Hawaiʻi Bowl",
     "bowlDate": "Thu, Dec 24",
     "bowlLocation": "Honolulu, HI",
@@ -6289,7 +6289,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-24T18:59:59Z"
+ "updatedAtUtc": "2026-12-24T19:53:29Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,
