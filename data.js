@@ -582,13 +582,13 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Wake Forest beat Miami Hurricanes 34-31 in the ACC Championship on Sat, Dec 5 at Bank of America Stadium · Charlotte, NC.",
     "bowlStatus": "playoff",
     "bowlHeadline": "In the College Football Playoff",
-    "bowlDetail": "Next: Quarterfinal at the Rose Bowl Game Pres. by Prudential vs. No. 5 Texas Longhorns — Fri, Jan 1 · 8:00 p.m. ET, Rose Bowl · Pasadena, CA, on ESPN. Line: TEX -3, over/under 51.5 (DraftKings).",
+    "bowlDetail": "Next: Quarterfinal at the Rose Bowl Game Pres. by Prudential vs. No. 5 Texas Longhorns — Fri, Jan 1 · 8:00 p.m. ET, Rose Bowl · Pasadena, CA, on ESPN. Line: TEX -3, over/under 50.5 (DraftKings).",
     "bowlName": "CFP Quarterfinal at the Rose Bowl Game Pres. by Prudential",
     "bowlDate": "Fri, Jan 1",
     "bowlLocation": "Pasadena, CA",
     "playoffStatus": "in",
     "playoffHeadline": "No. 4 seed in the College Football Playoff · first-round bye",
-    "playoffDetail": "Next: Quarterfinal at the Rose Bowl Game Pres. by Prudential vs. No. 5 Texas Longhorns — Fri, Jan 1 · 8:00 p.m. ET, Rose Bowl · Pasadena, CA, on ESPN. Line: TEX -3, over/under 51.5 (DraftKings).",
+    "playoffDetail": "Next: Quarterfinal at the Rose Bowl Game Pres. by Prudential vs. No. 5 Texas Longhorns — Fri, Jan 1 · 8:00 p.m. ET, Rose Bowl · Pasadena, CA, on ESPN. Line: TEX -3, over/under 50.5 (DraftKings).",
     "playoffSeed": 4
    },
    "apRank": 4,
@@ -834,7 +834,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Wake Forest Demon Deacons won the ACC title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Duke's Mayo Bowl vs. Illinois Fighting Illini",
-    "bowlDetail": "Sat, Dec 26 · 3:30 p.m. ET, Bank of America Stadium · Charlotte, NC, on ABC. Line: UNC -6.5, over/under 47.5 (DraftKings).",
+    "bowlDetail": "Sat, Dec 26 · 3:30 p.m. ET, Bank of America Stadium · Charlotte, NC, on ABC. Line: UNC -7, over/under 47.5 (DraftKings).",
     "bowlName": "Duke's Mayo Bowl",
     "bowlDate": "Sat, Dec 26",
     "bowlLocation": "Charlotte, NC",
@@ -870,7 +870,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Wake Forest Demon Deacons won the ACC title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Wasabi Fenway Bowl vs. James Madison Dukes",
-    "bowlDetail": "Sat, Dec 26 · 2:00 p.m. ET, Fenway Park · Boston, MA, on ESPN. Line: JMU -5.5, over/under 51.5 (DraftKings).",
+    "bowlDetail": "Sat, Dec 26 · 2:00 p.m. ET, Fenway Park · Boston, MA, on ESPN. Line: JMU -5.5, over/under 50.5 (DraftKings).",
     "bowlName": "Wasabi Fenway Bowl",
     "bowlDate": "Sat, Dec 26",
     "bowlLocation": "Boston, MA",
@@ -2130,7 +2130,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Indiana Hoosiers won the Big Ten title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Duke's Mayo Bowl vs. North Carolina Tar Heels",
-    "bowlDetail": "Sat, Dec 26 · 3:30 p.m. ET, Bank of America Stadium · Charlotte, NC, on ABC. Line: UNC -6.5, over/under 47.5 (DraftKings).",
+    "bowlDetail": "Sat, Dec 26 · 3:30 p.m. ET, Bank of America Stadium · Charlotte, NC, on ABC. Line: UNC -7, over/under 47.5 (DraftKings).",
     "bowlName": "Duke's Mayo Bowl",
     "bowlDate": "Sat, Dec 26",
     "bowlLocation": "Charlotte, NC",
@@ -3966,13 +3966,13 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Texas lost to Georgia Bulldogs 17-34 in the SEC Championship on Sat, Dec 5 at Mercedes-Benz Stadium · Atlanta, GA.",
     "bowlStatus": "playoff",
     "bowlHeadline": "In the College Football Playoff",
-    "bowlDetail": "Texas beat Boise State Broncos 44-18 (First Round Game). Next: Quarterfinal at the Rose Bowl Game Pres. by Prudential vs. No. 4 Wake Forest Demon Deacons — Fri, Jan 1 · 8:00 p.m. ET, Rose Bowl · Pasadena, CA, on ESPN. Line: TEX -3, over/under 51.5 (DraftKings).",
+    "bowlDetail": "Texas beat Boise State Broncos 44-18 (First Round Game). Next: Quarterfinal at the Rose Bowl Game Pres. by Prudential vs. No. 4 Wake Forest Demon Deacons — Fri, Jan 1 · 8:00 p.m. ET, Rose Bowl · Pasadena, CA, on ESPN. Line: TEX -3, over/under 50.5 (DraftKings).",
     "bowlName": "CFP Quarterfinal at the Rose Bowl Game Pres. by Prudential",
     "bowlDate": "Fri, Jan 1",
     "bowlLocation": "Pasadena, CA",
     "playoffStatus": "in",
     "playoffHeadline": "No. 5 seed in the College Football Playoff",
-    "playoffDetail": "Texas beat Boise State Broncos 44-18 (First Round Game). Next: Quarterfinal at the Rose Bowl Game Pres. by Prudential vs. No. 4 Wake Forest Demon Deacons — Fri, Jan 1 · 8:00 p.m. ET, Rose Bowl · Pasadena, CA, on ESPN. Line: TEX -3, over/under 51.5 (DraftKings).",
+    "playoffDetail": "Texas beat Boise State Broncos 44-18 (First Round Game). Next: Quarterfinal at the Rose Bowl Game Pres. by Prudential vs. No. 4 Wake Forest Demon Deacons — Fri, Jan 1 · 8:00 p.m. ET, Rose Bowl · Pasadena, CA, on ESPN. Line: TEX -3, over/under 50.5 (DraftKings).",
     "playoffSeed": 5
    },
    "apRank": 5,
@@ -4506,7 +4506,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Georgia Southern Eagles won the Sun Belt title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Wasabi Fenway Bowl vs. Pittsburgh Panthers",
-    "bowlDetail": "Sat, Dec 26 · 2:00 p.m. ET, Fenway Park · Boston, MA, on ESPN. Line: JMU -5.5, over/under 51.5 (DraftKings).",
+    "bowlDetail": "Sat, Dec 26 · 2:00 p.m. ET, Fenway Park · Boston, MA, on ESPN. Line: JMU -5.5, over/under 50.5 (DraftKings).",
     "bowlName": "Wasabi Fenway Bowl",
     "bowlDate": "Sat, Dec 26",
     "bowlLocation": "Boston, MA",
@@ -6289,7 +6289,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-24T21:50:25Z"
+ "updatedAtUtc": "2026-12-24T22:55:22Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,
