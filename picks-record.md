@@ -1,6 +1,6 @@
 # Cargaran locked picks - 2026 bowls and CFP
 
-Record: **10-5 in 15 games** (close calls, winner and margin within 3 points: 0); average miss on the margin 17.2 points.
+Record: **11-5 in 16 games** (close calls, winner and margin within 3 points: 1); average miss on the margin 16.3 points.
 Every pick is locked in the last 24 hours before kickoff and never edited afterward. Picks use the Cargaran Rating only (rerun after every game), no betting lines.
 
 | Kickoff (UTC) | Game | Pick | Win % | Margin | Vegas at lock | Result | Grade |
@@ -20,7 +20,7 @@ Every pick is locked in the last 24 hours before kickoff and never edited afterw
 | 2026-12-23T22:30 | Lockheed Martin Armed Forces Bowl | Air Force Falcons over UTSA Roadrunners | 52% | 1 | AF -10 | Air Force Falcons 31-7 | HIT |
 | 2026-12-24T00:30 | San Diego County Credit Union Poinsettia Bowl | Oregon State Beavers over Stanford Cardinal | 70% | 8 | ORST -1.5 | Oregon State Beavers 35-50 | MISS |
 | 2026-12-24T02:00 | Frisco Bowl | Liberty Flames over New Mexico Lobos | 62% | 4 | LIB -3.5 | Liberty Flames 20-34 | MISS |
-| 2026-12-24T19:30 | Isleta New Mexico Bowl | Wyoming Cowboys over Tulane Green Wave | 62% | 5 | WYO -1.5 | pending | - |
+| 2026-12-24T19:30 | Isleta New Mexico Bowl | Wyoming Cowboys over Tulane Green Wave | 62% | 5 | WYO -1.5 | Wyoming Cowboys 34-26 | CLOSE |
 | 2026-12-25T00:00 | Sheraton Hawaiʻi Bowl | UNLV Rebels over San Diego State Aztecs | 65% | 6 | UNLV -3 | pending | - |
 
 ## Coming up - current projection, NOT locked yet (locks 24 hours before kickoff; may change as ratings update)
