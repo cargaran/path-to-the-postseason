@@ -690,7 +690,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Wake Forest Demon Deacons won the ACC title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "San Diego County Credit Union Poinsettia Bowl vs. Oregon State Beavers",
-    "bowlDetail": "Wed, Dec 23 · 7:30 p.m. ET, Snapdragon Stadium · San Diego, CA, on CW. Line: ORST -1.5, over/under 65.5 (DraftKings).",
+    "bowlDetail": "Wed, Dec 23 · 7:30 p.m. ET, Snapdragon Stadium · San Diego, CA, on CW.",
     "bowlName": "San Diego County Credit Union Poinsettia Bowl",
     "bowlDate": "Wed, Dec 23",
     "bowlLocation": "San Diego, CA",
@@ -2922,7 +2922,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Toledo Rockets won the MAC title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Snoop Dogg Arizona Bowl vs. North Dakota State Bison",
-    "bowlDetail": "Sat, Jan 2 · 4:30 p.m. ET, Casino Del Sol Stadium · Tucson, AZ, on CW. Line: NDSU -10.5, over/under 44.5 (DraftKings).",
+    "bowlDetail": "Sat, Jan 2 · 4:30 p.m. ET, Casino Del Sol Stadium · Tucson, AZ, on CW. Line: NDSU -10, over/under 44.5 (DraftKings).",
     "bowlName": "Snoop Dogg Arizona Bowl",
     "bowlDate": "Sat, Jan 2",
     "bowlLocation": "Tucson, AZ",
@@ -3318,7 +3318,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "N Dakota St lost to New Mexico Lobos 27-30 in the Mountain West Championship on Fri, Dec 4 at University Stadium (NM) · Albuquerque, NM.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Snoop Dogg Arizona Bowl vs. Ohio Bobcats",
-    "bowlDetail": "Sat, Jan 2 · 4:30 p.m. ET, Casino Del Sol Stadium · Tucson, AZ, on CW. Line: NDSU -10.5, over/under 44.5 (DraftKings).",
+    "bowlDetail": "Sat, Jan 2 · 4:30 p.m. ET, Casino Del Sol Stadium · Tucson, AZ, on CW. Line: NDSU -10, over/under 44.5 (DraftKings).",
     "bowlName": "Snoop Dogg Arizona Bowl",
     "bowlDate": "Sat, Jan 2",
     "bowlLocation": "Tucson, AZ",
@@ -3714,7 +3714,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Boise State Broncos won the Pac-12 title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "San Diego County Credit Union Poinsettia Bowl vs. Stanford Cardinal",
-    "bowlDetail": "Wed, Dec 23 · 7:30 p.m. ET, Snapdragon Stadium · San Diego, CA, on CW. Line: ORST -1.5, over/under 65.5 (DraftKings).",
+    "bowlDetail": "Wed, Dec 23 · 7:30 p.m. ET, Snapdragon Stadium · San Diego, CA, on CW.",
     "bowlName": "San Diego County Credit Union Poinsettia Bowl",
     "bowlDate": "Wed, Dec 23",
     "bowlLocation": "San Diego, CA",
@@ -6289,7 +6289,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-23T23:48:52Z"
+ "updatedAtUtc": "2026-12-24T01:19:41Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,

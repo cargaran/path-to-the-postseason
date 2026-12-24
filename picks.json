@@ -320,6 +320,20 @@
    "neutral": true,
    "vegasLineAtLock": "WYO -1.5",
    "lockedAtUtc": "2026-12-23T19:55Z"
+  },
+  {
+   "gameId": "401874416",
+   "game": "Sheraton Hawaiʻi Bowl",
+   "kickoffUtc": "2026-12-25T00:00Z",
+   "pick": "UNLV Rebels",
+   "pickId": "2439",
+   "over": "San Diego State Aztecs",
+   "overId": "21",
+   "winProb": 65,
+   "projectedMargin": 6,
+   "neutral": true,
+   "vegasLineAtLock": "UNLV -3",
+   "lockedAtUtc": "2026-12-24T01:19Z"
   }
  ],
  "record": {
@@ -328,6 +342,6 @@
   "wrong": 3,
   "close": 0,
   "avgMarginMiss": 16.2,
-  "updatedAtUtc": "2026-12-23T23:48Z"
+  "updatedAtUtc": "2026-12-24T01:19Z"
  }
 }
