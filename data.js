@@ -1446,7 +1446,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Utah Utes won the Big 12 title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Cactus Bowl vs. Minnesota Golden Gophers",
-    "bowlDetail": "Sat, Dec 26 · 7:30 p.m. ET, Mountain America Stadium · Tempe, AZ, on ABC. Line: UCF -3, over/under 41.5 (DraftKings).",
+    "bowlDetail": "Sat, Dec 26 · 7:30 p.m. ET, Mountain America Stadium · Tempe, AZ, on ABC. Line: UCF -3.5, over/under 41.5 (DraftKings).",
     "bowlName": "Cactus Bowl",
     "bowlDate": "Sat, Dec 26",
     "bowlLocation": "Tempe, AZ",
@@ -2094,7 +2094,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Indiana Hoosiers won the Big Ten title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "ReliaQuest Bowl vs. Florida Gators",
-    "bowlDetail": "Thu, Dec 31 · 12:00 p.m. ET, Raymond James Stadium · Tampa, FL, on ESPN. Line: FLA -3, over/under 47.5 (DraftKings).",
+    "bowlDetail": "Thu, Dec 31 · 12:00 p.m. ET, Raymond James Stadium · Tampa, FL, on ESPN. Line: FLA -3, over/under 46.5 (DraftKings).",
     "bowlName": "ReliaQuest Bowl",
     "bowlDate": "Thu, Dec 31",
     "bowlLocation": "Tampa, FL",
@@ -2166,7 +2166,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Indiana Hoosiers won the Big Ten title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Cactus Bowl vs. UCF Knights",
-    "bowlDetail": "Sat, Dec 26 · 7:30 p.m. ET, Mountain America Stadium · Tempe, AZ, on ABC. Line: UCF -3, over/under 41.5 (DraftKings).",
+    "bowlDetail": "Sat, Dec 26 · 7:30 p.m. ET, Mountain America Stadium · Tempe, AZ, on ABC. Line: UCF -3.5, over/under 41.5 (DraftKings).",
     "bowlName": "Cactus Bowl",
     "bowlDate": "Sat, Dec 26",
     "bowlLocation": "Tempe, AZ",
@@ -4110,7 +4110,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Georgia Bulldogs won the SEC title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "ReliaQuest Bowl vs. Nebraska Cornhuskers",
-    "bowlDetail": "Thu, Dec 31 · 12:00 p.m. ET, Raymond James Stadium · Tampa, FL, on ESPN. Line: FLA -3, over/under 47.5 (DraftKings).",
+    "bowlDetail": "Thu, Dec 31 · 12:00 p.m. ET, Raymond James Stadium · Tampa, FL, on ESPN. Line: FLA -3, over/under 46.5 (DraftKings).",
     "bowlName": "ReliaQuest Bowl",
     "bowlDate": "Thu, Dec 31",
     "bowlLocation": "Tampa, FL",
@@ -6289,7 +6289,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-24T09:02:14Z"
+ "updatedAtUtc": "2026-12-24T10:00:10Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,
