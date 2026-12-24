@@ -366,7 +366,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "UTSA Roadrunners won the American title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Isleta New Mexico Bowl vs. Wyoming Cowboys",
-    "bowlDetail": "Thu, Dec 24 · 2:30 p.m. ET, University Stadium (NM) · Albuquerque, NM, on ESPN. Line: WYO -1.5, over/under 45.5 (DraftKings).",
+    "bowlDetail": "Thu, Dec 24 · 2:30 p.m. ET, University Stadium (NM) · Albuquerque, NM, on ESPN. Line: WYO -1.5, over/under 46.5 (DraftKings).",
     "bowlName": "Isleta New Mexico Bowl",
     "bowlDate": "Thu, Dec 24",
     "bowlLocation": "Albuquerque, NM",
@@ -870,7 +870,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Wake Forest Demon Deacons won the ACC title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Wasabi Fenway Bowl vs. James Madison Dukes",
-    "bowlDetail": "Sat, Dec 26 · 2:00 p.m. ET, Fenway Park · Boston, MA, on ESPN. Line: JMU -4.5, over/under 51.5 (DraftKings).",
+    "bowlDetail": "Sat, Dec 26 · 2:00 p.m. ET, Fenway Park · Boston, MA, on ESPN. Line: JMU -5.5, over/under 51.5 (DraftKings).",
     "bowlName": "Wasabi Fenway Bowl",
     "bowlDate": "Sat, Dec 26",
     "bowlLocation": "Boston, MA",
@@ -3426,7 +3426,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "New Mexico Lobos won the Mountain West title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Isleta New Mexico Bowl vs. Tulane Green Wave",
-    "bowlDetail": "Thu, Dec 24 · 2:30 p.m. ET, University Stadium (NM) · Albuquerque, NM, on ESPN. Line: WYO -1.5, over/under 45.5 (DraftKings).",
+    "bowlDetail": "Thu, Dec 24 · 2:30 p.m. ET, University Stadium (NM) · Albuquerque, NM, on ESPN. Line: WYO -1.5, over/under 46.5 (DraftKings).",
     "bowlName": "Isleta New Mexico Bowl",
     "bowlDate": "Thu, Dec 24",
     "bowlLocation": "Albuquerque, NM",
@@ -4506,7 +4506,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Georgia Southern Eagles won the Sun Belt title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Wasabi Fenway Bowl vs. Pittsburgh Panthers",
-    "bowlDetail": "Sat, Dec 26 · 2:00 p.m. ET, Fenway Park · Boston, MA, on ESPN. Line: JMU -4.5, over/under 51.5 (DraftKings).",
+    "bowlDetail": "Sat, Dec 26 · 2:00 p.m. ET, Fenway Park · Boston, MA, on ESPN. Line: JMU -5.5, over/under 51.5 (DraftKings).",
     "bowlName": "Wasabi Fenway Bowl",
     "bowlDate": "Sat, Dec 26",
     "bowlLocation": "Boston, MA",
@@ -6289,7 +6289,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-24T15:00:37Z"
+ "updatedAtUtc": "2026-12-24T15:58:44Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,
