@@ -46,7 +46,7 @@ Every pick is locked in the last 24 hours before kickoff and never edited afterw
 | 2027-01-01T00:30 | Kinder's Texas Bowl | Missouri Tigers over Baylor Bears | 55% | 2 |
 | 2027-01-01T17:00 | Quarterfinal at the Goodyear Cotton Bowl Classic | Notre Dame Fighting Irish over Iowa Hawkeyes | 64% | 5.8 |
 | 2027-01-01T21:00 | Quarterfinal at the Chick-fil-A Peach Bowl | Georgia Bulldogs over BYU Cougars | 72% | 9.5 |
-| 2027-01-02T01:00 | Quarterfinal at the Rose Bowl | Wake Forest Demon Deacons over Texas Longhorns | 56% | 2.3 |
+| 2027-01-02T01:00 | Quarterfinal at the Rose Bowl Game Pres. by Prudential | Wake Forest Demon Deacons over Texas Longhorns | 56% | 2.3 |
 | 2027-01-02T17:00 | Ethos Citrus Bowl | Wisconsin Badgers over Oklahoma Sooners | 64% | 5 |
 | 2027-01-02T20:30 | SERVPRO First Responder Bowl | Memphis Tigers over Louisiana Tech Bulldogs | 51% | 1 |
 | 2027-01-02T21:30 | Snoop Dogg Arizona Bowl | North Dakota State Bison over Ohio Bobcats | 72% | 8 |
