@@ -366,7 +366,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "UTSA Roadrunners won the American title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Isleta New Mexico Bowl vs. Wyoming Cowboys",
-    "bowlDetail": "Thu, Dec 24 · 2:30 p.m. ET, University Stadium (NM) · Albuquerque, NM, on ESPN. Line: WYO -1.5, over/under 46.5 (Draft Kings).",
+    "bowlDetail": "Thu, Dec 24 · 2:30 p.m. ET, University Stadium (NM) · Albuquerque, NM, on ESPN. Line: WYO -1.5, over/under 45.5 (Draft Kings).",
     "bowlName": "Isleta New Mexico Bowl",
     "bowlDate": "Thu, Dec 24",
     "bowlLocation": "Albuquerque, NM",
@@ -1842,7 +1842,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Indiana Hoosiers won the Big Ten title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Las Vegas Bowl vs. Ole Miss Rebels",
-    "bowlDetail": "Thu, Dec 31 · 3:45 p.m. ET, Allegiant Stadium · Las Vegas, NV, on ESPN. Line: USC -1.5, over/under 61.5 (Draft Kings).",
+    "bowlDetail": "Thu, Dec 31 · 3:45 p.m. ET, Allegiant Stadium · Las Vegas, NV, on ESPN. Line: USC -1.5, over/under 62.5 (Draft Kings).",
     "bowlName": "Las Vegas Bowl",
     "bowlDate": "Thu, Dec 31",
     "bowlLocation": "Las Vegas, NV",
@@ -3426,7 +3426,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "New Mexico Lobos won the Mountain West title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Isleta New Mexico Bowl vs. Tulane Green Wave",
-    "bowlDetail": "Thu, Dec 24 · 2:30 p.m. ET, University Stadium (NM) · Albuquerque, NM, on ESPN. Line: WYO -1.5, over/under 46.5 (Draft Kings).",
+    "bowlDetail": "Thu, Dec 24 · 2:30 p.m. ET, University Stadium (NM) · Albuquerque, NM, on ESPN. Line: WYO -1.5, over/under 45.5 (Draft Kings).",
     "bowlName": "Isleta New Mexico Bowl",
     "bowlDate": "Thu, Dec 24",
     "bowlLocation": "Albuquerque, NM",
@@ -4146,7 +4146,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Georgia Bulldogs won the SEC title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Las Vegas Bowl vs. USC Trojans",
-    "bowlDetail": "Thu, Dec 31 · 3:45 p.m. ET, Allegiant Stadium · Las Vegas, NV, on ESPN. Line: USC -1.5, over/under 61.5 (Draft Kings).",
+    "bowlDetail": "Thu, Dec 31 · 3:45 p.m. ET, Allegiant Stadium · Las Vegas, NV, on ESPN. Line: USC -1.5, over/under 62.5 (Draft Kings).",
     "bowlName": "Las Vegas Bowl",
     "bowlDate": "Thu, Dec 31",
     "bowlLocation": "Las Vegas, NV",
@@ -6289,7 +6289,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-24T17:53:19Z"
+ "updatedAtUtc": "2026-12-24T18:59:59Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,
