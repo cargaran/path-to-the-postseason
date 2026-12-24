@@ -366,7 +366,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "UTSA Roadrunners won the American title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Isleta New Mexico Bowl vs. Wyoming Cowboys",
-    "bowlDetail": "Thu, Dec 24 · 2:30 p.m. ET, University Stadium (NM) · Albuquerque, NM, on ESPN. Line: WYO -1.5, over/under 46.5 (DraftKings).",
+    "bowlDetail": "Thu, Dec 24 · 2:30 p.m. ET, University Stadium (NM) · Albuquerque, NM, on ESPN. Line: WYO -1.5, over/under 45.5 (DraftKings).",
     "bowlName": "Isleta New Mexico Bowl",
     "bowlDate": "Thu, Dec 24",
     "bowlLocation": "Albuquerque, NM",
@@ -3426,7 +3426,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "New Mexico Lobos won the Mountain West title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Isleta New Mexico Bowl vs. Tulane Green Wave",
-    "bowlDetail": "Thu, Dec 24 · 2:30 p.m. ET, University Stadium (NM) · Albuquerque, NM, on ESPN. Line: WYO -1.5, over/under 46.5 (DraftKings).",
+    "bowlDetail": "Thu, Dec 24 · 2:30 p.m. ET, University Stadium (NM) · Albuquerque, NM, on ESPN. Line: WYO -1.5, over/under 45.5 (DraftKings).",
     "bowlName": "Isleta New Mexico Bowl",
     "bowlDate": "Thu, Dec 24",
     "bowlLocation": "Albuquerque, NM",
@@ -6289,7 +6289,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-24T07:23:48Z"
+ "updatedAtUtc": "2026-12-24T09:02:14Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,
