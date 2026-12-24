@@ -294,7 +294,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "UTSA Roadrunners won the American title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Freedom Mortgage Military Bowl vs. Virginia Tech Hokies",
-    "bowlDetail": "Mon, Dec 28 · 2:00 p.m. ET, Navy-Marine Corps Memorial Stadium · Annapolis, MD, on ESPN. Line: VT -1.5, over/under 49.5 (DraftKings).",
+    "bowlDetail": "Mon, Dec 28 · 2:00 p.m. ET, Navy-Marine Corps Memorial Stadium · Annapolis, MD, on ESPN. Line: VT -1.5, over/under 48.5 (DraftKings).",
     "bowlName": "Freedom Mortgage Military Bowl",
     "bowlDate": "Mon, Dec 28",
     "bowlLocation": "Annapolis, MD",
@@ -906,7 +906,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Wake Forest Demon Deacons won the ACC title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Freedom Mortgage Military Bowl vs. Army Black Knights",
-    "bowlDetail": "Mon, Dec 28 · 2:00 p.m. ET, Navy-Marine Corps Memorial Stadium · Annapolis, MD, on ESPN. Line: VT -1.5, over/under 49.5 (DraftKings).",
+    "bowlDetail": "Mon, Dec 28 · 2:00 p.m. ET, Navy-Marine Corps Memorial Stadium · Annapolis, MD, on ESPN. Line: VT -1.5, over/under 48.5 (DraftKings).",
     "bowlName": "Freedom Mortgage Military Bowl",
     "bowlDate": "Mon, Dec 28",
     "bowlLocation": "Annapolis, MD",
@@ -1302,7 +1302,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Utah Utes won the Big 12 title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Valero Alamo Bowl vs. Oregon Ducks",
-    "bowlDetail": "Tue, Dec 29 · 9:00 p.m. ET, Alamodome · San Antonio, TX, on ESPN. Line: ORE -3.5, over/under 56.5 (DraftKings).",
+    "bowlDetail": "Tue, Dec 29 · 9:00 p.m. ET, Alamodome · San Antonio, TX, on ESPN. Line: ORE -3.5, over/under 57.5 (DraftKings).",
     "bowlName": "Valero Alamo Bowl",
     "bowlDate": "Tue, Dec 29",
     "bowlLocation": "San Antonio, TX",
@@ -1878,7 +1878,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Indiana Hoosiers won the Big Ten title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Valero Alamo Bowl vs. Houston Cougars",
-    "bowlDetail": "Tue, Dec 29 · 9:00 p.m. ET, Alamodome · San Antonio, TX, on ESPN. Line: ORE -3.5, over/under 56.5 (DraftKings).",
+    "bowlDetail": "Tue, Dec 29 · 9:00 p.m. ET, Alamodome · San Antonio, TX, on ESPN. Line: ORE -3.5, over/under 57.5 (DraftKings).",
     "bowlName": "Valero Alamo Bowl",
     "bowlDate": "Tue, Dec 29",
     "bowlLocation": "San Antonio, TX",
@@ -2994,7 +2994,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Toledo Rockets won the MAC title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "68 Ventures Bowl vs. Marshall Thundering Herd",
-    "bowlDetail": "Sat, Dec 26 · 5:30 p.m. ET, Hancock Whitney Stadium · Mobile, AL, on ESPN. Line: MRSH -3.5, over/under 46.5 (DraftKings).",
+    "bowlDetail": "Sat, Dec 26 · 5:30 p.m. ET, Hancock Whitney Stadium · Mobile, AL, on ESPN. Line: MRSH -3.5, over/under 45.5 (DraftKings).",
     "bowlName": "68 Ventures Bowl",
     "bowlDate": "Sat, Dec 26",
     "bowlLocation": "Mobile, AL",
@@ -4614,7 +4614,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Georgia Southern Eagles won the Sun Belt title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "68 Ventures Bowl vs. Central Michigan Chippewas",
-    "bowlDetail": "Sat, Dec 26 · 5:30 p.m. ET, Hancock Whitney Stadium · Mobile, AL, on ESPN. Line: MRSH -3.5, over/under 46.5 (DraftKings).",
+    "bowlDetail": "Sat, Dec 26 · 5:30 p.m. ET, Hancock Whitney Stadium · Mobile, AL, on ESPN. Line: MRSH -3.5, over/under 45.5 (DraftKings).",
     "bowlName": "68 Ventures Bowl",
     "bowlDate": "Sat, Dec 26",
     "bowlLocation": "Mobile, AL",
@@ -6289,7 +6289,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-24T14:13:23Z"
+ "updatedAtUtc": "2026-12-24T15:00:37Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,
