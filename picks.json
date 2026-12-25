@@ -388,6 +388,20 @@
    "neutral": true,
    "vegasLineAtLock": "NU -2.5",
    "lockedAtUtc": "2026-12-25T17:48Z"
+  },
+  {
+   "gameId": "401874418",
+   "game": "Wasabi Fenway Bowl",
+   "kickoffUtc": "2026-12-26T19:00Z",
+   "pick": "James Madison Dukes",
+   "pickId": "256",
+   "over": "Pittsburgh Panthers",
+   "overId": "221",
+   "winProb": 70,
+   "projectedMargin": 7,
+   "neutral": true,
+   "vegasLineAtLock": "JMU -5.5",
+   "lockedAtUtc": "2026-12-25T19:52Z"
   }
  ],
  "record": {
@@ -396,6 +410,6 @@
   "wrong": 5,
   "close": 1,
   "avgMarginMiss": 16.3,
-  "updatedAtUtc": "2026-12-25T18:58Z"
+  "updatedAtUtc": "2026-12-25T19:52Z"
  }
 }
