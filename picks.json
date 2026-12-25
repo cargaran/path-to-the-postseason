@@ -416,6 +416,20 @@
    "neutral": true,
    "vegasLineAtLock": "UNC -7",
    "lockedAtUtc": "2026-12-25T20:50Z"
+  },
+  {
+   "gameId": "401874420",
+   "game": "68 Ventures Bowl",
+   "kickoffUtc": "2026-12-26T22:30Z",
+   "pick": "Central Michigan Chippewas",
+   "pickId": "2117",
+   "over": "Marshall Thundering Herd",
+   "overId": "276",
+   "winProb": 60,
+   "projectedMargin": 4,
+   "neutral": true,
+   "vegasLineAtLock": "MRSH -3.5",
+   "lockedAtUtc": "2026-12-25T22:49Z"
   }
  ],
  "record": {
@@ -424,6 +438,6 @@
   "wrong": 5,
   "close": 1,
   "avgMarginMiss": 16.3,
-  "updatedAtUtc": "2026-12-25T21:48Z"
+  "updatedAtUtc": "2026-12-25T22:49Z"
  }
 }
