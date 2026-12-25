@@ -402,6 +402,20 @@
    "neutral": true,
    "vegasLineAtLock": "JMU -5.5",
    "lockedAtUtc": "2026-12-25T19:52Z"
+  },
+  {
+   "gameId": "401874419",
+   "game": "Duke's Mayo Bowl",
+   "kickoffUtc": "2026-12-26T20:30Z",
+   "pick": "North Carolina Tar Heels",
+   "pickId": "153",
+   "over": "Illinois Fighting Illini",
+   "overId": "356",
+   "winProb": 62,
+   "projectedMargin": 5,
+   "neutral": true,
+   "vegasLineAtLock": "UNC -7",
+   "lockedAtUtc": "2026-12-25T20:50Z"
   }
  ],
  "record": {
@@ -410,6 +424,6 @@
   "wrong": 5,
   "close": 1,
   "avgMarginMiss": 16.3,
-  "updatedAtUtc": "2026-12-25T19:52Z"
+  "updatedAtUtc": "2026-12-25T20:50Z"
  }
 }
