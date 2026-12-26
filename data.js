@@ -762,7 +762,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Wake Forest Demon Deacons won the ACC title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Bad Boy Mowers Pinstripe Bowl vs. Northwestern Wildcats",
-    "bowlDetail": "Sat, Dec 26 · 12:00 p.m. ET, Yankee Stadium · Bronx, NY, on ABC. Line: NU -2.5, over/under 42.5 (DraftKings).",
+    "bowlDetail": "Sat, Dec 26 · 12:00 p.m. ET, Yankee Stadium · Bronx, NY, on ABC. Line: NU -3, over/under 42.5 (DraftKings).",
     "bowlName": "Bad Boy Mowers Pinstripe Bowl",
     "bowlDate": "Sat, Dec 26",
     "bowlLocation": "Bronx, NY",
@@ -870,7 +870,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Wake Forest Demon Deacons won the ACC title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Wasabi Fenway Bowl vs. James Madison Dukes",
-    "bowlDetail": "Sat, Dec 26 · 2:00 p.m. ET, Fenway Park · Boston, MA, on ESPN. Line: JMU -6.5, over/under 50.5 (DraftKings).",
+    "bowlDetail": "Sat, Dec 26 · 2:00 p.m. ET, Fenway Park · Boston, MA, on ESPN. Line: JMU -7, over/under 50.5 (DraftKings).",
     "bowlName": "Wasabi Fenway Bowl",
     "bowlDate": "Sat, Dec 26",
     "bowlLocation": "Boston, MA",
@@ -2022,7 +2022,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Indiana Hoosiers won the Big Ten title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Bad Boy Mowers Pinstripe Bowl vs. Virginia Cavaliers",
-    "bowlDetail": "Sat, Dec 26 · 12:00 p.m. ET, Yankee Stadium · Bronx, NY, on ABC. Line: NU -2.5, over/under 42.5 (DraftKings).",
+    "bowlDetail": "Sat, Dec 26 · 12:00 p.m. ET, Yankee Stadium · Bronx, NY, on ABC. Line: NU -3, over/under 42.5 (DraftKings).",
     "bowlName": "Bad Boy Mowers Pinstripe Bowl",
     "bowlDate": "Sat, Dec 26",
     "bowlLocation": "Bronx, NY",
@@ -4506,7 +4506,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Georgia Southern Eagles won the Sun Belt title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Wasabi Fenway Bowl vs. Pittsburgh Panthers",
-    "bowlDetail": "Sat, Dec 26 · 2:00 p.m. ET, Fenway Park · Boston, MA, on ESPN. Line: JMU -6.5, over/under 50.5 (DraftKings).",
+    "bowlDetail": "Sat, Dec 26 · 2:00 p.m. ET, Fenway Park · Boston, MA, on ESPN. Line: JMU -7, over/under 50.5 (DraftKings).",
     "bowlName": "Wasabi Fenway Bowl",
     "bowlDate": "Sat, Dec 26",
     "bowlLocation": "Boston, MA",
@@ -6289,7 +6289,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-26T08:03:38Z"
+ "updatedAtUtc": "2026-12-26T08:54:27Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,
