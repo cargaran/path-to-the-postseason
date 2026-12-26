@@ -798,7 +798,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Wake Forest Demon Deacons won the ACC title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "The Onion Holiday Bowl vs. Arizona Wildcats",
-    "bowlDetail": "Mon, Dec 28 · 5:00 p.m. ET, Snapdragon Stadium · San Diego, CA, on CW. Line: ARIZ -5.5, over/under 51.5 (DraftKings).",
+    "bowlDetail": "Mon, Dec 28 · 5:00 p.m. ET, Snapdragon Stadium · San Diego, CA, on CW. Line: ARIZ -6, over/under 51.5 (DraftKings).",
     "bowlName": "The Onion Holiday Bowl",
     "bowlDate": "Mon, Dec 28",
     "bowlLocation": "San Diego, CA",
@@ -870,7 +870,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Wake Forest Demon Deacons won the ACC title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Wasabi Fenway Bowl vs. James Madison Dukes",
-    "bowlDetail": "Sat, Dec 26 · 2:00 p.m. ET, Fenway Park · Boston, MA, on ESPN. Line: JMU -7.5, over/under 49.5 (DraftKings).",
+    "bowlDetail": "Sat, Dec 26 · 2:00 p.m. ET, Fenway Park · Boston, MA, on ESPN. Line: JMU -8.5, over/under 49.5 (DraftKings).",
     "bowlName": "Wasabi Fenway Bowl",
     "bowlDate": "Sat, Dec 26",
     "bowlLocation": "Boston, MA",
@@ -1266,7 +1266,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Utah Utes won the Big 12 title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "The Onion Holiday Bowl vs. Duke Blue Devils",
-    "bowlDetail": "Mon, Dec 28 · 5:00 p.m. ET, Snapdragon Stadium · San Diego, CA, on CW. Line: ARIZ -5.5, over/under 51.5 (DraftKings).",
+    "bowlDetail": "Mon, Dec 28 · 5:00 p.m. ET, Snapdragon Stadium · San Diego, CA, on CW. Line: ARIZ -6, over/under 51.5 (DraftKings).",
     "bowlName": "The Onion Holiday Bowl",
     "bowlDate": "Mon, Dec 28",
     "bowlLocation": "San Diego, CA",
@@ -4506,7 +4506,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Georgia Southern Eagles won the Sun Belt title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Wasabi Fenway Bowl vs. Pittsburgh Panthers",
-    "bowlDetail": "Sat, Dec 26 · 2:00 p.m. ET, Fenway Park · Boston, MA, on ESPN. Line: JMU -7.5, over/under 49.5 (DraftKings).",
+    "bowlDetail": "Sat, Dec 26 · 2:00 p.m. ET, Fenway Park · Boston, MA, on ESPN. Line: JMU -8.5, over/under 49.5 (DraftKings).",
     "bowlName": "Wasabi Fenway Bowl",
     "bowlDate": "Sat, Dec 26",
     "bowlLocation": "Boston, MA",
@@ -6289,7 +6289,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-26T14:47:37Z"
+ "updatedAtUtc": "2026-12-26T15:45:05Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,
