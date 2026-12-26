@@ -834,7 +834,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Wake Forest Demon Deacons won the ACC title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Duke's Mayo Bowl vs. Illinois Fighting Illini",
-    "bowlDetail": "Sat, Dec 26 · 3:30 p.m. ET, Bank of America Stadium · Charlotte, NC, on ABC. Line: UNC -7.5, over/under 47.5 (Draft Kings).",
+    "bowlDetail": "Sat, Dec 26 · 3:30 p.m. ET, Bank of America Stadium · Charlotte, NC, on ABC. Line: UNC -7.5, over/under 46.5 (Draft Kings).",
     "bowlName": "Duke's Mayo Bowl",
     "bowlDate": "Sat, Dec 26",
     "bowlLocation": "Charlotte, NC",
@@ -2130,7 +2130,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Indiana Hoosiers won the Big Ten title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Duke's Mayo Bowl vs. North Carolina Tar Heels",
-    "bowlDetail": "Sat, Dec 26 · 3:30 p.m. ET, Bank of America Stadium · Charlotte, NC, on ABC. Line: UNC -7.5, over/under 47.5 (Draft Kings).",
+    "bowlDetail": "Sat, Dec 26 · 3:30 p.m. ET, Bank of America Stadium · Charlotte, NC, on ABC. Line: UNC -7.5, over/under 46.5 (Draft Kings).",
     "bowlName": "Duke's Mayo Bowl",
     "bowlDate": "Sat, Dec 26",
     "bowlLocation": "Charlotte, NC",
@@ -6289,7 +6289,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-26T05:52:29Z"
+ "updatedAtUtc": "2026-12-26T07:12:32Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,
