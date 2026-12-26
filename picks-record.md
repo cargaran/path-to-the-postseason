@@ -1,6 +1,6 @@
 # Cargaran locked picks - 2026 bowls and CFP
 
-Record: **12-5 in 17 games** (close calls, winner and margin within 3 points: 1); average miss on the margin 16.3 points.
+Record: **13-5 in 18 games** (close calls, winner and margin within 3 points: 2); average miss on the margin 15.5 points.
 Every pick is locked in the last 24 hours before kickoff and never edited afterward. Picks use the Cargaran Rating only (rerun after every game), no betting lines.
 
 | Kickoff (UTC) | Game | Pick | Win % | Margin | Vegas at lock | Result | Grade |
@@ -22,7 +22,7 @@ Every pick is locked in the last 24 hours before kickoff and never edited afterw
 | 2026-12-24T02:00 | Frisco Bowl | Liberty Flames over New Mexico Lobos | 62% | 4 | LIB -3.5 | Liberty Flames 20-34 | MISS |
 | 2026-12-24T19:30 | Isleta New Mexico Bowl | Wyoming Cowboys over Tulane Green Wave | 62% | 5 | WYO -1.5 | Wyoming Cowboys 34-26 | CLOSE |
 | 2026-12-25T00:00 | Sheraton Hawaiʻi Bowl | UNLV Rebels over San Diego State Aztecs | 65% | 6 | UNLV -3 | UNLV Rebels 47-25 | HIT |
-| 2026-12-26T17:00 | Bad Boy Mowers Pinstripe Bowl | Northwestern Wildcats over Virginia Cavaliers | 63% | 5 | NU -2.5 | pending | - |
+| 2026-12-26T17:00 | Bad Boy Mowers Pinstripe Bowl | Northwestern Wildcats over Virginia Cavaliers | 63% | 5 | NU -2.5 | Northwestern Wildcats 20-14 | CLOSE |
 | 2026-12-26T19:00 | Wasabi Fenway Bowl | James Madison Dukes over Pittsburgh Panthers | 70% | 7 | JMU -5.5 | pending | - |
 | 2026-12-26T20:30 | Duke's Mayo Bowl | North Carolina Tar Heels over Illinois Fighting Illini | 62% | 5 | UNC -7 | pending | - |
 | 2026-12-26T22:30 | 68 Ventures Bowl | Central Michigan Chippewas over Marshall Thundering Herd | 60% | 4 | MRSH -3.5 | pending | - |
