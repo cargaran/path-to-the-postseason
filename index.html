@@ -245,9 +245,65 @@ function renderBowlsHTML(){
     +'<p class="small dim" style="margin-top:4px;line-height:1.6">Our pick and projected score for every bowl — all 35, published before the first kickoff on Dec 15 and graded after every game. Win probabilities are Cargaran model estimates from the Cargaran Ratings.</p>'
     +'<div class="games">'+gs.map(bowlCardHTML).join("")+'</div></section>';
 }
+
+/* predictions-vs-reality-v1: graded locked picks from picks.json (written hourly by the app workflow) */
+var picksData=null;
+function pickDateLabel(iso){ try{ var d=new Date(iso); return d.toLocaleDateString("en-US",{timeZone:"America/Denver",weekday:"short",month:"short",day:"numeric"}); }catch(e){ return ""; } }
+function fmtM(x){ var v=Math.round(x*10)/10; return (v>0?"+":"")+v; }
+function gradePill(g){
+  var bg = g==="HIT" ? "#1d7a3a" : (g==="CLOSE" ? "#9a6a00" : "#a12622");
+  return '<span class="pill" style="background:'+bg+';color:#fff">'+esc(g)+'</span>';
+}
+function pickCardHTML(p){
+  var head='<div class="game-head"><span class="pill pill-bowl">'+esc(p.game)+'</span><span class="dim small">'+esc(pickDateLabel(p.kickoffUtc))+'</span>'+(p.result?gradePill(p.result.grade):'<span class="pill">LOCKED</span>')+'</div>';
+  var rows='';
+  if(p.result){
+    var pw=p.result.actualMargin>0, ow=p.result.actualMargin<0;
+    rows='<div style="margin-top:8px">'
+      +'<div class="trow'+(pw?' win':'')+'"><div class="tname">'+esc(p.pick)+'<span class="rk">Our pick &middot; '+p.winProb+'%</span></div><div class="tscore">'+Math.round(p.result.pickScore)+'</div></div>'
+      +'<div class="trow'+(ow?' win':'')+'"><div class="tname">'+esc(p.over)+'</div><div class="tscore">'+Math.round(p.result.overScore)+'</div></div></div>'
+      +'<p class="xs dim" style="margin:8px 0 0">Projected margin: '+esc(p.pick)+' '+fmtM(p.projectedMargin)+' &middot; Actual margin: '+fmtM(p.result.actualMargin)+' &middot; Off by '+Math.round(Math.abs(p.result.marginMiss)*10)/10+' pts'
+      +(p.vegasLineAtLock?'<br>Vegas line at lock: '+esc(p.vegasLineAtLock):'')+'</p>';
+  } else {
+    rows='<p class="small" style="margin:8px 0 0">Our pick: <strong>'+esc(p.pick)+'</strong> over '+esc(p.over)+' &middot; '+p.winProb+'% &middot; projected margin '+fmtM(p.projectedMargin)+'<br><span class="dim">Locked before kickoff &middot; graded here as soon as the final posts.</span></p>';
+  }
+  return '<article class="card">'+head+rows+'</article>';
+}
+function renderRecordHTML(){
+  if(!picksData||!picksData.picks) return '<section aria-label="Predictions versus reality" class="bowlgames"><h2 class="sec">Predictions vs Reality</h2><p class="small dim" style="margin-top:4px">Loading the graded picks&hellip;</p></section>';
+  var rec=picksData.record||{};
+  var graded=picksData.picks.filter(function(p){return p.result;}).slice().sort(function(a,b){return a.kickoffUtc<b.kickoffUtc?1:-1;});
+  var pending=picksData.picks.filter(function(p){return !p.result;}).slice().sort(function(a,b){return a.kickoffUtc<b.kickoffUtc?-1:1;});
+  var best=null, worst=null;
+  graded.forEach(function(p){ var m=Math.abs(p.result.marginMiss); if(!best||m<Math.abs(best.result.marginMiss)) best=p; if(!worst||m>Math.abs(worst.result.marginMiss)) worst=p; });
+  var h='<section aria-label="Predictions versus reality" class="bowlgames"><h2 class="sec">Predictions vs Reality</h2>'
+    +'<p class="small dim" style="margin-top:4px;line-height:1.6">Every pick below was locked before kickoff and never edited. HIT = right winner. CLOSE = right winner, final margin within 3 of our projection. MISS = wrong winner. This is the whole record &mdash; wins, losses, and the size of every miss.</p>'
+    +'<div class="card" style="margin-top:12px"><p style="margin:0;font-size:17px;font-weight:600">On the record: '+rec.right+'-'+rec.wrong+(rec.close?' &middot; '+rec.close+' close':'')+'</p>'
+    +'<p class="xs dim" style="margin:6px 0 0;line-height:1.6">Average margin miss: '+rec.avgMarginMiss+' pts across '+rec.games+' graded games.'
+    +(best?'<br>Sharpest call: '+esc(best.game)+' &mdash; picked '+esc(best.pick)+' '+fmtM(best.projectedMargin)+', actual '+fmtM(best.result.actualMargin)+' (off by '+Math.round(Math.abs(best.result.marginMiss)*10)/10+').':'')
+    +(worst?'<br>Worst miss: '+esc(worst.game)+' &mdash; picked '+esc(worst.pick)+' '+fmtM(worst.projectedMargin)+', actual '+fmtM(worst.result.actualMargin)+' (off by '+Math.round(Math.abs(worst.result.marginMiss)*10)/10+').':'')
+    +'</p></div>';
+  if(pending.length) h+='<h3 class="font-display" style="margin:20px 0 0;font-size:15px;text-transform:uppercase">Locked &mdash; waiting on the final</h3><div class="games" style="margin-top:12px">'+pending.map(pickCardHTML).join("")+'</div>';
+  h+='<h3 class="font-display" style="margin:20px 0 0;font-size:15px;text-transform:uppercase">Graded</h3><div class="games" style="margin-top:12px">'+graded.map(pickCardHTML).join("")+'</div></section>';
+  return h;
+}
+function teamRecordHTML(t){
+  if(!picksData||!picksData.picks) return "";
+  var mine=picksData.picks.filter(function(p){return p.pickId===t.id||p.overId===t.id;});
+  if(!mine.length) return "";
+  var lines=mine.map(function(p){
+    var base=esc(p.game)+': picked <strong>'+esc(p.pick)+'</strong> ('+p.winProb+'%, by '+fmtM(p.projectedMargin)+') over '+esc(p.over);
+    if(p.result) return '<li class="small" style="margin:6px 0;line-height:1.6">'+base+' &rarr; Final '+Math.round(p.result.pickScore)+'&ndash;'+Math.round(p.result.overScore)+' &middot; '+gradePill(p.result.grade)+'</li>';
+    return '<li class="small" style="margin:6px 0;line-height:1.6">'+base+' &rarr; <span class="dim">locked &middot; kicks off '+esc(pickDateLabel(p.kickoffUtc))+'</span></li>';
+  }).join("");
+  return '<section class="card" aria-label="Our calls on this team" style="margin-top:12px"><h3 class="font-display" style="margin:0;font-size:13px;letter-spacing:.15em;text-transform:uppercase;color:var(--dim)">Our call vs reality &middot; '+esc(t.short)+'</h3><ul style="margin:8px 0 0;padding:0;list-style:none">'+lines+'</ul><p class="xs dim" style="margin:8px 0 0">Every locked pick involving this team, graded against the final. Full record on the Predictions vs Reality tab.</p></section>';
+}
+if(typeof document!=="undefined"&&typeof fetch==="function"){
+  try{ fetch("picks.json",{cache:"no-store"}).then(function(r){ return r.ok?r.json():null; }).then(function(j){ if(j&&j.picks){ picksData=j; render(); } }).catch(function(){}); }catch(e){}
+}
 function tabBarHTML(){
   function tab(id,label){ return '<button type="button" role="tab" id="tab-'+id+'" data-tab="'+id+'" aria-selected="'+(activeTab===id)+'" class="'+(activeTab===id?'on':'')+'">'+label+'</button>'; }
-  return '<nav class="tabs" role="tablist" aria-label="Postseason views">'+tab("picture","Postseason Picture")+tab("bowls","Bowl Game Predictions")+'</nav>';
+  return '<nav class="tabs" role="tablist" aria-label="Postseason views">'+tab("picture","Postseason Picture")+tab("bowls","Bowl Game Predictions")+tab("record","Predictions vs Reality")+'</nav>';
 }
 function pathPanel(label,kind,statusLabel,headline,detail,extra){
   return '<section class="card" style="margin-top:0"><div style="display:flex;justify-content:space-between;gap:8px;align-items:center"><h3 class="font-display" style="margin:0;font-size:13px;letter-spacing:.15em;text-transform:uppercase;color:var(--dim)">'+esc(label)+'</h3><span class="pill pill-'+kind+'">'+esc(statusLabel)+'</span></div><p style="margin:8px 0 0;font-size:17px;font-weight:600;line-height:1.35">'+esc(headline)+'</p><p class="small" style="margin:8px 0 0;line-height:1.6">'+esc(detail)+'</p>'+(extra||"")+'</section>';
@@ -302,6 +358,7 @@ function render(){
   /* Tabs — Postseason Picture (everything below) | Bowl Game Predictions */
   h+=tabBarHTML();
   if(activeTab==="bowls"){ h+=renderBowlsHTML(); }
+  else if(activeTab==="record"){ h+=renderRecordHTML(); }
   else {
 
   /* Team picker — search at TOP */
@@ -330,6 +387,7 @@ function render(){
     h+='<section class="card" aria-label="Cargaran Rating" style="margin-top:12px"><h3 class="font-display" style="margin:0;font-size:13px;letter-spacing:.15em;text-transform:uppercase;color:var(--dim)">Cargaran Rating · ours</h3>'
       +(t.cargaranRating!=null?'<p style="margin:8px 0 0;font-size:14px"><span class="font-display" style="font-size:26px;font-weight:600">'+fmtRating(t.cargaranRating)+'</span> · No. '+t.cargaranRank+' of 138</p><p class="xs dim" style="margin:4px 0 0;line-height:1.6">Our house power rating: points vs. an average FBS team, neutral field. A power rating, not a poll.</p>':'<p class="small dim" style="margin:8px 0 0">No Cargaran Rating stored for this team yet.</p>')
       +'</section>';
+    h+=teamRecordHTML(t);
     if(lad){
       h+='<section class="card" aria-label="Conference bowl ladder" style="margin-top:12px"><h3 class="font-display" style="margin:0;font-size:13px;letter-spacing:.15em;text-transform:uppercase;color:var(--dim)">'+esc(t.conference)+' bowl tie-in ladder</h3><p class="small dim" style="line-height:1.6;margin:8px 0 0">'+esc(lad.howItWorks)+'</p><ul style="margin:10px 0 0;padding:0;list-style:none">'
         +lad.slots.map(function(s){return '<li class="small" style="margin:6px 0"><strong>'+esc(s.bowl)+'</strong><span class="dim"> · '+esc(s.date)+' · '+esc(s.location)+' · vs. '+esc(s.opponent)+'</span>'+(s.note?'<span class="xs dim" style="display:block">'+esc(s.note)+'</span>':"")+'</li>';}).join("")
