@@ -1,4 +1,5 @@
-// cargaran-path-to-the-postseason-v7 — app-shell service worker.
+// cargaran-path-to-the-postseason-v8 — app-shell service worker.
+// v8: predictions-vs-reality-v1 (graded picks tab + per-team call strip).
 // v7 (Dec 17, 2026): page and data.js are NETWORK-FIRST (fresh whenever online, saved copy only offline),
 // so the hourly auto-refresh reaches installed apps (Microsoft Store). Icons/manifest stay cache-first.
 // ESPN cross-origin GETs: network-first, fall back to cache.
@@ -7,7 +8,7 @@
 // team-logos-v1
 // bowl-predictions-v1
 // auto-refresh-v1
-const CACHE = 'cargaran-path-to-the-postseason-v7';
+const CACHE = 'cargaran-path-to-the-postseason-v8';
 const SHELL = ['./', './index.html', './data.js', './manifest.json', './icon-192.png', './icon-512.png', './icon-512-maskable.png'];
 
 self.addEventListener('install', (event) => {
