@@ -475,15 +475,23 @@
    "projectedMargin": 6,
    "neutral": true,
    "vegasLineAtLock": "UCF -3.5",
-   "lockedAtUtc": "2026-12-26T01:16Z"
+   "lockedAtUtc": "2026-12-26T01:16Z",
+   "result": {
+    "pickScore": 24.0,
+    "overScore": 3.0,
+    "actualMargin": 21.0,
+    "marginMiss": 15.0,
+    "grade": "HIT",
+    "gradedAtUtc": "2026-12-27T04:00Z"
+   }
   }
  ],
  "record": {
-  "games": 21,
-  "right": 14,
+  "games": 22,
+  "right": 15,
   "wrong": 7,
   "close": 2,
   "avgMarginMiss": 15.8,
-  "updatedAtUtc": "2026-12-27T02:59Z"
+  "updatedAtUtc": "2026-12-27T04:00Z"
  }
 }
