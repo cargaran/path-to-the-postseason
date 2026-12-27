@@ -114,7 +114,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "UTSA Roadrunners won the American title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "SERVPRO First Responder Bowl vs. Louisiana Tech Bulldogs",
-    "bowlDetail": "Sat, Jan 2 · 3:30 p.m. ET, Gerald J. Ford Stadium · Dallas, TX, on ABC. Line: MEM -8.5, over/under 55.5 (DraftKings).",
+    "bowlDetail": "Sat, Jan 2 · 3:30 p.m. ET, Gerald J. Ford Stadium · Dallas, TX, on ABC. Line: MEM -9.5, over/under 55.5 (DraftKings).",
     "bowlName": "SERVPRO First Responder Bowl",
     "bowlDate": "Sat, Jan 2",
     "bowlLocation": "Dallas, TX",
@@ -2094,7 +2094,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Indiana Hoosiers won the Big Ten title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "ReliaQuest Bowl vs. Florida Gators",
-    "bowlDetail": "Thu, Dec 31 · 12:00 p.m. ET, Raymond James Stadium · Tampa, FL, on ESPN. Line: FLA -2.5, over/under 46.5 (DraftKings).",
+    "bowlDetail": "Thu, Dec 31 · 12:00 p.m. ET, Raymond James Stadium · Tampa, FL, on ESPN. Line: FLA -3, over/under 47.5 (DraftKings).",
     "bowlName": "ReliaQuest Bowl",
     "bowlDate": "Thu, Dec 31",
     "bowlLocation": "Tampa, FL",
@@ -4110,7 +4110,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Georgia Bulldogs won the SEC title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "ReliaQuest Bowl vs. Nebraska Cornhuskers",
-    "bowlDetail": "Thu, Dec 31 · 12:00 p.m. ET, Raymond James Stadium · Tampa, FL, on ESPN. Line: FLA -2.5, over/under 46.5 (DraftKings).",
+    "bowlDetail": "Thu, Dec 31 · 12:00 p.m. ET, Raymond James Stadium · Tampa, FL, on ESPN. Line: FLA -3, over/under 47.5 (DraftKings).",
     "bowlName": "ReliaQuest Bowl",
     "bowlDate": "Thu, Dec 31",
     "bowlLocation": "Tampa, FL",
@@ -4758,7 +4758,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Louisiana Tech lost to Georgia Southern Eagles 17-41 in the Sun Belt Championship on Fri, Dec 4 at Allen E. Paulson Stadium · Statesboro, GA.",
     "bowlStatus": "eligible",
     "bowlHeadline": "SERVPRO First Responder Bowl vs. Memphis Tigers",
-    "bowlDetail": "Sat, Jan 2 · 3:30 p.m. ET, Gerald J. Ford Stadium · Dallas, TX, on ABC. Line: MEM -8.5, over/under 55.5 (DraftKings).",
+    "bowlDetail": "Sat, Jan 2 · 3:30 p.m. ET, Gerald J. Ford Stadium · Dallas, TX, on ABC. Line: MEM -9.5, over/under 55.5 (DraftKings).",
     "bowlName": "SERVPRO First Responder Bowl",
     "bowlDate": "Sat, Jan 2",
     "bowlLocation": "Dallas, TX",
@@ -6289,7 +6289,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-27T19:47:38Z"
+ "updatedAtUtc": "2026-12-27T20:47:26Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,
