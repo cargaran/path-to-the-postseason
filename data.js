@@ -798,7 +798,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Wake Forest Demon Deacons won the ACC title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "The Onion Holiday Bowl vs. Arizona Wildcats",
-    "bowlDetail": "Mon, Dec 28 · 5:00 p.m. ET, Snapdragon Stadium · San Diego, CA, on CW. Line: ARIZ -7.5, over/under 50.5 (DraftKings).",
+    "bowlDetail": "Mon, Dec 28 · 5:00 p.m. ET, Snapdragon Stadium · San Diego, CA, on CW. Line: ARIZ -9.5, over/under 50.5 (DraftKings).",
     "bowlName": "The Onion Holiday Bowl",
     "bowlDate": "Mon, Dec 28",
     "bowlLocation": "San Diego, CA",
@@ -1266,7 +1266,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Utah Utes won the Big 12 title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "The Onion Holiday Bowl vs. Duke Blue Devils",
-    "bowlDetail": "Mon, Dec 28 · 5:00 p.m. ET, Snapdragon Stadium · San Diego, CA, on CW. Line: ARIZ -7.5, over/under 50.5 (DraftKings).",
+    "bowlDetail": "Mon, Dec 28 · 5:00 p.m. ET, Snapdragon Stadium · San Diego, CA, on CW. Line: ARIZ -9.5, over/under 50.5 (DraftKings).",
     "bowlName": "The Onion Holiday Bowl",
     "bowlDate": "Mon, Dec 28",
     "bowlLocation": "San Diego, CA",
@@ -1302,7 +1302,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Utah Utes won the Big 12 title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Valero Alamo Bowl vs. Oregon Ducks",
-    "bowlDetail": "Tue, Dec 29 · 9:00 p.m. ET, Alamodome · San Antonio, TX, on ESPN. Line: ORE -3, over/under 60.5 (DraftKings).",
+    "bowlDetail": "Tue, Dec 29 · 9:00 p.m. ET, Alamodome · San Antonio, TX, on ESPN. Line: ORE -3.5, over/under 59.5 (DraftKings).",
     "bowlName": "Valero Alamo Bowl",
     "bowlDate": "Tue, Dec 29",
     "bowlLocation": "San Antonio, TX",
@@ -1878,7 +1878,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Indiana Hoosiers won the Big Ten title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Valero Alamo Bowl vs. Houston Cougars",
-    "bowlDetail": "Tue, Dec 29 · 9:00 p.m. ET, Alamodome · San Antonio, TX, on ESPN. Line: ORE -3, over/under 60.5 (DraftKings).",
+    "bowlDetail": "Tue, Dec 29 · 9:00 p.m. ET, Alamodome · San Antonio, TX, on ESPN. Line: ORE -3.5, over/under 59.5 (DraftKings).",
     "bowlName": "Valero Alamo Bowl",
     "bowlDate": "Tue, Dec 29",
     "bowlLocation": "San Antonio, TX",
@@ -6289,7 +6289,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-27T18:56:18Z"
+ "updatedAtUtc": "2026-12-27T19:47:38Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,

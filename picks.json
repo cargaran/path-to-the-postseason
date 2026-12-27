@@ -484,6 +484,20 @@
     "grade": "HIT",
     "gradedAtUtc": "2026-12-27T04:00Z"
    }
+  },
+  {
+   "gameId": "401874423",
+   "game": "Freedom Mortgage Military Bowl",
+   "kickoffUtc": "2026-12-28T19:00Z",
+   "pick": "Army Black Knights",
+   "pickId": "349",
+   "over": "Virginia Tech Hokies",
+   "overId": "259",
+   "winProb": 52,
+   "projectedMargin": 1,
+   "neutral": true,
+   "vegasLineAtLock": "ARMY -2.5",
+   "lockedAtUtc": "2026-12-27T19:47Z"
   }
  ],
  "record": {
@@ -492,6 +506,6 @@
   "wrong": 7,
   "close": 2,
   "avgMarginMiss": 15.8,
-  "updatedAtUtc": "2026-12-27T18:56Z"
+  "updatedAtUtc": "2026-12-27T19:47Z"
  }
 }
