@@ -28,12 +28,12 @@ Every pick is locked in the last 24 hours before kickoff and never edited afterw
 | 2026-12-26T22:30 | 68 Ventures Bowl | Central Michigan Chippewas over Marshall Thundering Herd | 60% | 4 | MRSH -3.5 | Central Michigan Chippewas 24-41 | MISS |
 | 2026-12-27T00:30 | Cactus Bowl | UCF Knights over Minnesota Golden Gophers | 67% | 6 | UCF -3.5 | UCF Knights 24-3 | HIT |
 | 2026-12-28T19:00 | Freedom Mortgage Military Bowl | Army Black Knights over Virginia Tech Hokies | 52% | 1 | ARMY -2.5 | pending | - |
+| 2026-12-28T22:00 | The Onion Holiday Bowl | Arizona Wildcats over Duke Blue Devils | 60% | 4 | ARIZ -9.5 | pending | - |
 
 ## Coming up - current projection, NOT locked yet (locks 24 hours before kickoff; may change as ratings update)
 
 | Kickoff (UTC) | Game | Projected winner | Win % | Margin |
 |---|---|---|---|---|
-| 2026-12-28T22:00 | The Onion Holiday Bowl | Arizona Wildcats over Duke Blue Devils | 60% | 4 |
 | 2026-12-29T19:00 | JLab Birmingham Bowl | South Carolina Gamecocks over East Carolina Pirates | 72% | 9 |
 | 2026-12-29T22:30 | Pop-Tarts Bowl | Oklahoma State Cowboys over Clemson Tigers | 67% | 7 |
 | 2026-12-30T02:00 | Valero Alamo Bowl | Oregon Ducks over Houston Cougars | 53% | 1 |

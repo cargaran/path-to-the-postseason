@@ -498,6 +498,20 @@
    "neutral": true,
    "vegasLineAtLock": "ARMY -2.5",
    "lockedAtUtc": "2026-12-27T19:47Z"
+  },
+  {
+   "gameId": "401915453",
+   "game": "The Onion Holiday Bowl",
+   "kickoffUtc": "2026-12-28T22:00Z",
+   "pick": "Arizona Wildcats",
+   "pickId": "12",
+   "over": "Duke Blue Devils",
+   "overId": "150",
+   "winProb": 60,
+   "projectedMargin": 4,
+   "neutral": true,
+   "vegasLineAtLock": "ARIZ -9.5",
+   "lockedAtUtc": "2026-12-27T22:48Z"
   }
  ],
  "record": {
@@ -506,6 +520,6 @@
   "wrong": 7,
   "close": 2,
   "avgMarginMiss": 15.8,
-  "updatedAtUtc": "2026-12-27T21:45Z"
+  "updatedAtUtc": "2026-12-27T22:48Z"
  }
 }
