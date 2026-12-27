@@ -186,7 +186,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "UTSA Roadrunners won the American title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "JLab Birmingham Bowl vs. South Carolina Gamecocks",
-    "bowlDetail": "Tue, Dec 29 · 2:00 p.m. ET, Protective Stadium · Birmingham, AL, on ESPN. Line: SC -15.5, over/under 46.5 (Draft Kings).",
+    "bowlDetail": "Tue, Dec 29 · 2:00 p.m. ET, Protective Stadium · Birmingham, AL, on ESPN. Line: SC -14.5, over/under 46.5 (Draft Kings).",
     "bowlName": "JLab Birmingham Bowl",
     "bowlDate": "Tue, Dec 29",
     "bowlLocation": "Birmingham, AL",
@@ -4326,7 +4326,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Georgia Bulldogs won the SEC title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "JLab Birmingham Bowl vs. East Carolina Pirates",
-    "bowlDetail": "Tue, Dec 29 · 2:00 p.m. ET, Protective Stadium · Birmingham, AL, on ESPN. Line: SC -15.5, over/under 46.5 (Draft Kings).",
+    "bowlDetail": "Tue, Dec 29 · 2:00 p.m. ET, Protective Stadium · Birmingham, AL, on ESPN. Line: SC -14.5, over/under 46.5 (Draft Kings).",
     "bowlName": "JLab Birmingham Bowl",
     "bowlDate": "Tue, Dec 29",
     "bowlLocation": "Birmingham, AL",
@@ -6289,7 +6289,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-27T10:47:29Z"
+ "updatedAtUtc": "2026-12-27T11:49:49Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,
