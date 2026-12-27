@@ -453,7 +453,15 @@
    "projectedMargin": 4,
    "neutral": true,
    "vegasLineAtLock": "MRSH -3.5",
-   "lockedAtUtc": "2026-12-25T22:49Z"
+   "lockedAtUtc": "2026-12-25T22:49Z",
+   "result": {
+    "pickScore": 24.0,
+    "overScore": 41.0,
+    "actualMargin": -17.0,
+    "marginMiss": 21.0,
+    "grade": "MISS",
+    "gradedAtUtc": "2026-12-27T02:10Z"
+   }
   },
   {
    "gameId": "401874422",
@@ -471,11 +479,11 @@
   }
  ],
  "record": {
-  "games": 20,
+  "games": 21,
   "right": 14,
-  "wrong": 6,
+  "wrong": 7,
   "close": 2,
-  "avgMarginMiss": 15.6,
-  "updatedAtUtc": "2026-12-27T01:16Z"
+  "avgMarginMiss": 15.8,
+  "updatedAtUtc": "2026-12-27T02:10Z"
  }
 }
