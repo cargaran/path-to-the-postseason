@@ -798,7 +798,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Wake Forest Demon Deacons won the ACC title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "The Onion Holiday Bowl vs. Arizona Wildcats",
-    "bowlDetail": "Mon, Dec 28 · 5:00 p.m. ET, Snapdragon Stadium · San Diego, CA, on CW. Line: ARIZ -9.5, over/under 50.5 (DraftKings).",
+    "bowlDetail": "Mon, Dec 28 · 5:00 p.m. ET, Snapdragon Stadium · San Diego, CA, on CW. Line: ARIZ -10, over/under 50.5 (DraftKings).",
     "bowlName": "The Onion Holiday Bowl",
     "bowlDate": "Mon, Dec 28",
     "bowlLocation": "San Diego, CA",
@@ -1266,7 +1266,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Utah Utes won the Big 12 title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "The Onion Holiday Bowl vs. Duke Blue Devils",
-    "bowlDetail": "Mon, Dec 28 · 5:00 p.m. ET, Snapdragon Stadium · San Diego, CA, on CW. Line: ARIZ -9.5, over/under 50.5 (DraftKings).",
+    "bowlDetail": "Mon, Dec 28 · 5:00 p.m. ET, Snapdragon Stadium · San Diego, CA, on CW. Line: ARIZ -10, over/under 50.5 (DraftKings).",
     "bowlName": "The Onion Holiday Bowl",
     "bowlDate": "Mon, Dec 28",
     "bowlLocation": "San Diego, CA",
@@ -6289,7 +6289,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-28T05:22:50Z"
+ "updatedAtUtc": "2026-12-28T07:43:24Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,
