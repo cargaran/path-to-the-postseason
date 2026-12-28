@@ -294,7 +294,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "UTSA Roadrunners won the American title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Freedom Mortgage Military Bowl vs. Virginia Tech Hokies",
-    "bowlDetail": "Mon, Dec 28 · 2:00 p.m. ET, Navy-Marine Corps Memorial Stadium · Annapolis, MD, on ESPN. Line: ARMY -6, over/under 41.5 (DraftKings).",
+    "bowlDetail": "Mon, Dec 28 · 2:00 p.m. ET, Navy-Marine Corps Memorial Stadium · Annapolis, MD, on ESPN. Line: ARMY -6.5, over/under 40.5 (DraftKings).",
     "bowlName": "Freedom Mortgage Military Bowl",
     "bowlDate": "Mon, Dec 28",
     "bowlLocation": "Annapolis, MD",
@@ -582,13 +582,13 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Wake Forest beat Miami Hurricanes 34-31 in the ACC Championship on Sat, Dec 5 at Bank of America Stadium · Charlotte, NC.",
     "bowlStatus": "playoff",
     "bowlHeadline": "In the College Football Playoff",
-    "bowlDetail": "Next: Quarterfinal at the Rose Bowl Game Pres. by Prudential vs. No. 5 Texas Longhorns — Fri, Jan 1 · 8:00 p.m. ET, Rose Bowl · Pasadena, CA, on ESPN. Line: TEX -3, over/under 49.5 (DraftKings).",
+    "bowlDetail": "Next: Quarterfinal at the Rose Bowl Game Pres. by Prudential vs. No. 5 Texas Longhorns — Fri, Jan 1 · 8:00 p.m. ET, Rose Bowl · Pasadena, CA, on ESPN. Line: TEX -3, over/under 48.5 (DraftKings).",
     "bowlName": "CFP Quarterfinal at the Rose Bowl Game Pres. by Prudential",
     "bowlDate": "Fri, Jan 1",
     "bowlLocation": "Pasadena, CA",
     "playoffStatus": "in",
     "playoffHeadline": "No. 4 seed in the College Football Playoff · first-round bye",
-    "playoffDetail": "Next: Quarterfinal at the Rose Bowl Game Pres. by Prudential vs. No. 5 Texas Longhorns — Fri, Jan 1 · 8:00 p.m. ET, Rose Bowl · Pasadena, CA, on ESPN. Line: TEX -3, over/under 49.5 (DraftKings).",
+    "playoffDetail": "Next: Quarterfinal at the Rose Bowl Game Pres. by Prudential vs. No. 5 Texas Longhorns — Fri, Jan 1 · 8:00 p.m. ET, Rose Bowl · Pasadena, CA, on ESPN. Line: TEX -3, over/under 48.5 (DraftKings).",
     "playoffSeed": 4
    },
    "apRank": 4,
@@ -618,7 +618,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Wake Forest Demon Deacons won the ACC title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "TaxSlayer Gator Bowl vs. Auburn Tigers",
-    "bowlDetail": "Wed, Dec 30 · 11:30 a.m. ET, EverBank Stadium · Jacksonville, FL, on ESPN. Line: AUB -9.5, over/under 49.5 (DraftKings).",
+    "bowlDetail": "Wed, Dec 30 · 11:30 a.m. ET, EverBank Stadium · Jacksonville, FL, on ESPN. Line: AUB -9.5, over/under 50.5 (DraftKings).",
     "bowlName": "TaxSlayer Gator Bowl",
     "bowlDate": "Wed, Dec 30",
     "bowlLocation": "Jacksonville, FL",
@@ -906,7 +906,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Wake Forest Demon Deacons won the ACC title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Freedom Mortgage Military Bowl vs. Army Black Knights",
-    "bowlDetail": "Mon, Dec 28 · 2:00 p.m. ET, Navy-Marine Corps Memorial Stadium · Annapolis, MD, on ESPN. Line: ARMY -6, over/under 41.5 (DraftKings).",
+    "bowlDetail": "Mon, Dec 28 · 2:00 p.m. ET, Navy-Marine Corps Memorial Stadium · Annapolis, MD, on ESPN. Line: ARMY -6.5, over/under 40.5 (DraftKings).",
     "bowlName": "Freedom Mortgage Military Bowl",
     "bowlDate": "Mon, Dec 28",
     "bowlLocation": "Annapolis, MD",
@@ -3966,13 +3966,13 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Texas lost to Georgia Bulldogs 17-34 in the SEC Championship on Sat, Dec 5 at Mercedes-Benz Stadium · Atlanta, GA.",
     "bowlStatus": "playoff",
     "bowlHeadline": "In the College Football Playoff",
-    "bowlDetail": "Texas beat Boise State Broncos 44-18 (First Round Game). Next: Quarterfinal at the Rose Bowl Game Pres. by Prudential vs. No. 4 Wake Forest Demon Deacons — Fri, Jan 1 · 8:00 p.m. ET, Rose Bowl · Pasadena, CA, on ESPN. Line: TEX -3, over/under 49.5 (DraftKings).",
+    "bowlDetail": "Texas beat Boise State Broncos 44-18 (First Round Game). Next: Quarterfinal at the Rose Bowl Game Pres. by Prudential vs. No. 4 Wake Forest Demon Deacons — Fri, Jan 1 · 8:00 p.m. ET, Rose Bowl · Pasadena, CA, on ESPN. Line: TEX -3, over/under 48.5 (DraftKings).",
     "bowlName": "CFP Quarterfinal at the Rose Bowl Game Pres. by Prudential",
     "bowlDate": "Fri, Jan 1",
     "bowlLocation": "Pasadena, CA",
     "playoffStatus": "in",
     "playoffHeadline": "No. 5 seed in the College Football Playoff",
-    "playoffDetail": "Texas beat Boise State Broncos 44-18 (First Round Game). Next: Quarterfinal at the Rose Bowl Game Pres. by Prudential vs. No. 4 Wake Forest Demon Deacons — Fri, Jan 1 · 8:00 p.m. ET, Rose Bowl · Pasadena, CA, on ESPN. Line: TEX -3, over/under 49.5 (DraftKings).",
+    "playoffDetail": "Texas beat Boise State Broncos 44-18 (First Round Game). Next: Quarterfinal at the Rose Bowl Game Pres. by Prudential vs. No. 4 Wake Forest Demon Deacons — Fri, Jan 1 · 8:00 p.m. ET, Rose Bowl · Pasadena, CA, on ESPN. Line: TEX -3, over/under 48.5 (DraftKings).",
     "playoffSeed": 5
    },
    "apRank": 5,
@@ -4182,7 +4182,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Georgia Bulldogs won the SEC title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "TaxSlayer Gator Bowl vs. Louisville Cardinals",
-    "bowlDetail": "Wed, Dec 30 · 11:30 a.m. ET, EverBank Stadium · Jacksonville, FL, on ESPN. Line: AUB -9.5, over/under 49.5 (DraftKings).",
+    "bowlDetail": "Wed, Dec 30 · 11:30 a.m. ET, EverBank Stadium · Jacksonville, FL, on ESPN. Line: AUB -9.5, over/under 50.5 (DraftKings).",
     "bowlName": "TaxSlayer Gator Bowl",
     "bowlDate": "Wed, Dec 30",
     "bowlLocation": "Jacksonville, FL",
@@ -6289,7 +6289,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-28T17:03:28Z"
+ "updatedAtUtc": "2026-12-28T17:55:57Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,
