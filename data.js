@@ -798,7 +798,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Wake Forest Demon Deacons won the ACC title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "The Onion Holiday Bowl vs. Arizona Wildcats",
-    "bowlDetail": "Mon, Dec 28 · 5:00 p.m. ET, Snapdragon Stadium · San Diego, CA, on CW. Line: ARIZ -12.5, over/under 50.5 (DraftKings).",
+    "bowlDetail": "Mon, Dec 28 · 5:00 p.m. ET, Snapdragon Stadium · San Diego, CA, on CW. Line: ARIZ -13.5, over/under 50.5 (DraftKings).",
     "bowlName": "The Onion Holiday Bowl",
     "bowlDate": "Mon, Dec 28",
     "bowlLocation": "San Diego, CA",
@@ -1266,7 +1266,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Utah Utes won the Big 12 title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "The Onion Holiday Bowl vs. Duke Blue Devils",
-    "bowlDetail": "Mon, Dec 28 · 5:00 p.m. ET, Snapdragon Stadium · San Diego, CA, on CW. Line: ARIZ -12.5, over/under 50.5 (DraftKings).",
+    "bowlDetail": "Mon, Dec 28 · 5:00 p.m. ET, Snapdragon Stadium · San Diego, CA, on CW. Line: ARIZ -13.5, over/under 50.5 (DraftKings).",
     "bowlName": "The Onion Holiday Bowl",
     "bowlDate": "Mon, Dec 28",
     "bowlLocation": "San Diego, CA",
@@ -1842,7 +1842,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Indiana Hoosiers won the Big Ten title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Las Vegas Bowl vs. Ole Miss Rebels",
-    "bowlDetail": "Thu, Dec 31 · 3:45 p.m. ET, Allegiant Stadium · Las Vegas, NV, on ESPN. Line: USC -1.5, over/under 65.5 (DraftKings).",
+    "bowlDetail": "Thu, Dec 31 · 3:45 p.m. ET, Allegiant Stadium · Las Vegas, NV, on ESPN. Line: USC -1.5, over/under 66.5 (DraftKings).",
     "bowlName": "Las Vegas Bowl",
     "bowlDate": "Thu, Dec 31",
     "bowlLocation": "Las Vegas, NV",
@@ -4146,7 +4146,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Georgia Bulldogs won the SEC title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Las Vegas Bowl vs. USC Trojans",
-    "bowlDetail": "Thu, Dec 31 · 3:45 p.m. ET, Allegiant Stadium · Las Vegas, NV, on ESPN. Line: USC -1.5, over/under 65.5 (DraftKings).",
+    "bowlDetail": "Thu, Dec 31 · 3:45 p.m. ET, Allegiant Stadium · Las Vegas, NV, on ESPN. Line: USC -1.5, over/under 66.5 (DraftKings).",
     "bowlName": "Las Vegas Bowl",
     "bowlDate": "Thu, Dec 31",
     "bowlLocation": "Las Vegas, NV",
@@ -6289,7 +6289,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-28T19:56:29Z"
+ "updatedAtUtc": "2026-12-28T20:54:03Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,
