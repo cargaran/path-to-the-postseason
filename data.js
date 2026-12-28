@@ -726,7 +726,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Wake Forest Demon Deacons won the ACC title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Old El Paso Sun Bowl vs. UCLA Bruins",
-    "bowlDetail": "Thu, Dec 31 · 2:00 p.m. ET, Sun Bowl · El Paso, TX, on CBS. Line: UCLA -6.5, over/under 49.5 (DraftKings).",
+    "bowlDetail": "Thu, Dec 31 · 2:00 p.m. ET, Sun Bowl · El Paso, TX, on CBS. Line: UCLA -6.5, over/under 48.5 (DraftKings).",
     "bowlName": "Old El Paso Sun Bowl",
     "bowlDate": "Thu, Dec 31",
     "bowlLocation": "El Paso, TX",
@@ -1806,7 +1806,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "UCLA lost to Indiana Hoosiers 21-31 in the Big Ten Championship on Sat, Dec 5 at Lucas Oil Stadium · Indianapolis, IN.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Old El Paso Sun Bowl vs. SMU Mustangs",
-    "bowlDetail": "Thu, Dec 31 · 2:00 p.m. ET, Sun Bowl · El Paso, TX, on CBS. Line: UCLA -6.5, over/under 49.5 (DraftKings).",
+    "bowlDetail": "Thu, Dec 31 · 2:00 p.m. ET, Sun Bowl · El Paso, TX, on CBS. Line: UCLA -6.5, over/under 48.5 (DraftKings).",
     "bowlName": "Old El Paso Sun Bowl",
     "bowlDate": "Thu, Dec 31",
     "bowlLocation": "El Paso, TX",
@@ -6289,7 +6289,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-28T11:03:38Z"
+ "updatedAtUtc": "2026-12-28T11:57:56Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,
