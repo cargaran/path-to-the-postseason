@@ -497,7 +497,15 @@
    "projectedMargin": 1,
    "neutral": true,
    "vegasLineAtLock": "ARMY -2.5",
-   "lockedAtUtc": "2026-12-27T19:47Z"
+   "lockedAtUtc": "2026-12-27T19:47Z",
+   "result": {
+    "pickScore": 34.0,
+    "overScore": 18.0,
+    "actualMargin": 16.0,
+    "marginMiss": 15.0,
+    "grade": "HIT",
+    "gradedAtUtc": "2026-12-28T22:54Z"
+   }
   },
   {
    "gameId": "401915453",
@@ -526,14 +534,28 @@
    "neutral": true,
    "vegasLineAtLock": "SC -14",
    "lockedAtUtc": "2026-12-28T19:04Z"
+  },
+  {
+   "gameId": "401874425",
+   "game": "Pop-Tarts Bowl",
+   "kickoffUtc": "2026-12-29T22:30Z",
+   "pick": "Oklahoma State Cowboys",
+   "pickId": "197",
+   "over": "Clemson Tigers",
+   "overId": "228",
+   "winProb": 67,
+   "projectedMargin": 7,
+   "neutral": true,
+   "vegasLineAtLock": "CLEM -3",
+   "lockedAtUtc": "2026-12-28T22:54Z"
   }
  ],
  "record": {
-  "games": 22,
-  "right": 15,
+  "games": 23,
+  "right": 16,
   "wrong": 7,
   "close": 2,
-  "avgMarginMiss": 15.8,
-  "updatedAtUtc": "2026-12-28T21:51Z"
+  "avgMarginMiss": 15.7,
+  "updatedAtUtc": "2026-12-28T22:54Z"
  }
 }
