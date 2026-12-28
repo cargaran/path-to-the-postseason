@@ -654,7 +654,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Wake Forest Demon Deacons won the ACC title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Pop-Tarts Bowl vs. Oklahoma State Cowboys",
-    "bowlDetail": "Tue, Dec 29 · 5:30 p.m. ET, Camping World Stadium · Orlando, FL, on ESPN. Line: CLEM -2.5, over/under 50.5 (DraftKings).",
+    "bowlDetail": "Tue, Dec 29 · 5:30 p.m. ET, Camping World Stadium · Orlando, FL, on ESPN. Line: CLEM -3, over/under 50.5 (DraftKings).",
     "bowlName": "Pop-Tarts Bowl",
     "bowlDate": "Tue, Dec 29",
     "bowlLocation": "Orlando, FL",
@@ -1338,7 +1338,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Utah Utes won the Big 12 title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Pop-Tarts Bowl vs. Clemson Tigers",
-    "bowlDetail": "Tue, Dec 29 · 5:30 p.m. ET, Camping World Stadium · Orlando, FL, on ESPN. Line: CLEM -2.5, over/under 50.5 (DraftKings).",
+    "bowlDetail": "Tue, Dec 29 · 5:30 p.m. ET, Camping World Stadium · Orlando, FL, on ESPN. Line: CLEM -3, over/under 50.5 (DraftKings).",
     "bowlName": "Pop-Tarts Bowl",
     "bowlDate": "Tue, Dec 29",
     "bowlLocation": "Orlando, FL",
@@ -6289,7 +6289,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-28T19:04:54Z"
+ "updatedAtUtc": "2026-12-28T19:56:29Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,
