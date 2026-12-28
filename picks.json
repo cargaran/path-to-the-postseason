@@ -512,6 +512,20 @@
    "neutral": true,
    "vegasLineAtLock": "ARIZ -9.5",
    "lockedAtUtc": "2026-12-27T22:48Z"
+  },
+  {
+   "gameId": "401874424",
+   "game": "JLab Birmingham Bowl",
+   "kickoffUtc": "2026-12-29T19:00Z",
+   "pick": "South Carolina Gamecocks",
+   "pickId": "2579",
+   "over": "East Carolina Pirates",
+   "overId": "151",
+   "winProb": 72,
+   "projectedMargin": 9,
+   "neutral": true,
+   "vegasLineAtLock": "SC -14",
+   "lockedAtUtc": "2026-12-28T19:04Z"
   }
  ],
  "record": {
@@ -520,6 +534,6 @@
   "wrong": 7,
   "close": 2,
   "avgMarginMiss": 15.8,
-  "updatedAtUtc": "2026-12-28T17:55Z"
+  "updatedAtUtc": "2026-12-28T19:04Z"
  }
 }
