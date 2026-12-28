@@ -2,7 +2,7 @@
 // (records, CFP/AP/Coaches rankings, CFP seeds, title games, bowls and playoff games, lines, final scores).
 // Cargaran Ratings are rerun by ratings.py on every completed game; they never use polls or Vegas lines.
 window.CARGARAN_SNAPSHOT = {
- "asOf": "Sunday, December 27, 2026",
+ "asOf": "Monday, December 28, 2026",
  "weekLabel": "Postseason · bowls and the College Football Playoff",
  "rankingsLabel": "CFP rankings: CFP Rankings Week 15",
  "conferenceOrder": [
@@ -654,7 +654,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Wake Forest Demon Deacons won the ACC title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Pop-Tarts Bowl vs. Oklahoma State Cowboys",
-    "bowlDetail": "Tue, Dec 29 · 5:30 p.m. ET, Camping World Stadium · Orlando, FL, on ESPN. Line: CLEM -2.5, over/under 51.5 (DraftKings).",
+    "bowlDetail": "Tue, Dec 29 · 5:30 p.m. ET, Camping World Stadium · Orlando, FL, on ESPN. Line: CLEM -2.5, over/under 50.5 (DraftKings).",
     "bowlName": "Pop-Tarts Bowl",
     "bowlDate": "Tue, Dec 29",
     "bowlLocation": "Orlando, FL",
@@ -1338,7 +1338,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Utah Utes won the Big 12 title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Pop-Tarts Bowl vs. Clemson Tigers",
-    "bowlDetail": "Tue, Dec 29 · 5:30 p.m. ET, Camping World Stadium · Orlando, FL, on ESPN. Line: CLEM -2.5, over/under 51.5 (DraftKings).",
+    "bowlDetail": "Tue, Dec 29 · 5:30 p.m. ET, Camping World Stadium · Orlando, FL, on ESPN. Line: CLEM -2.5, over/under 50.5 (DraftKings).",
     "bowlName": "Pop-Tarts Bowl",
     "bowlDate": "Tue, Dec 29",
     "bowlLocation": "Orlando, FL",
@@ -4989,7 +4989,7 @@ window.CARGARAN_SNAPSHOT = {
   }
  ],
  "overview": {
-  "asOf": "Sunday, December 27, 2026",
+  "asOf": "Monday, December 28, 2026",
   "weekLabel": "Postseason · bowls and the College Football Playoff",
   "rankingsLabel": "CFP rankings: CFP Rankings Week 15",
   "titleGames": [
@@ -6289,7 +6289,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-28T04:12:37Z"
+ "updatedAtUtc": "2026-12-28T05:22:50Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,
