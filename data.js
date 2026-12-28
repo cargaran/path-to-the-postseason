@@ -294,7 +294,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "UTSA Roadrunners won the American title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Freedom Mortgage Military Bowl vs. Virginia Tech Hokies",
-    "bowlDetail": "Mon, Dec 28 · 2:00 p.m. ET, Navy-Marine Corps Memorial Stadium · Annapolis, MD, on ESPN. Line: ARMY -3, over/under 43.5 (DraftKings).",
+    "bowlDetail": "Mon, Dec 28 · 2:00 p.m. ET, Navy-Marine Corps Memorial Stadium · Annapolis, MD, on ESPN. Line: ARMY -3.5, over/under 43.5 (DraftKings).",
     "bowlName": "Freedom Mortgage Military Bowl",
     "bowlDate": "Mon, Dec 28",
     "bowlLocation": "Annapolis, MD",
@@ -906,7 +906,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Wake Forest Demon Deacons won the ACC title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Freedom Mortgage Military Bowl vs. Army Black Knights",
-    "bowlDetail": "Mon, Dec 28 · 2:00 p.m. ET, Navy-Marine Corps Memorial Stadium · Annapolis, MD, on ESPN. Line: ARMY -3, over/under 43.5 (DraftKings).",
+    "bowlDetail": "Mon, Dec 28 · 2:00 p.m. ET, Navy-Marine Corps Memorial Stadium · Annapolis, MD, on ESPN. Line: ARMY -3.5, over/under 43.5 (DraftKings).",
     "bowlName": "Freedom Mortgage Military Bowl",
     "bowlDate": "Mon, Dec 28",
     "bowlLocation": "Annapolis, MD",
@@ -6289,7 +6289,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-28T03:00:35Z"
+ "updatedAtUtc": "2026-12-28T04:12:37Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,
