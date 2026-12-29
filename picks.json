@@ -519,7 +519,15 @@
    "projectedMargin": 4,
    "neutral": true,
    "vegasLineAtLock": "ARIZ -9.5",
-   "lockedAtUtc": "2026-12-27T22:48Z"
+   "lockedAtUtc": "2026-12-27T22:48Z",
+   "result": {
+    "pickScore": 24.0,
+    "overScore": 14.0,
+    "actualMargin": 10.0,
+    "marginMiss": 6.0,
+    "grade": "HIT",
+    "gradedAtUtc": "2026-12-29T02:02Z"
+   }
   },
   {
    "gameId": "401874424",
@@ -548,14 +556,28 @@
    "neutral": true,
    "vegasLineAtLock": "CLEM -3",
    "lockedAtUtc": "2026-12-28T22:54Z"
+  },
+  {
+   "gameId": "401874426",
+   "game": "Valero Alamo Bowl",
+   "kickoffUtc": "2026-12-30T02:00Z",
+   "pick": "Oregon Ducks",
+   "pickId": "2483",
+   "over": "Houston Cougars",
+   "overId": "248",
+   "winProb": 53,
+   "projectedMargin": 1,
+   "neutral": true,
+   "vegasLineAtLock": "ORE -3.5",
+   "lockedAtUtc": "2026-12-29T02:02Z"
   }
  ],
  "record": {
-  "games": 23,
-  "right": 16,
+  "games": 24,
+  "right": 17,
   "wrong": 7,
   "close": 2,
-  "avgMarginMiss": 15.7,
-  "updatedAtUtc": "2026-12-28T23:51Z"
+  "avgMarginMiss": 15.3,
+  "updatedAtUtc": "2026-12-29T02:02Z"
  }
 }
