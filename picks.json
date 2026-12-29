@@ -570,6 +570,20 @@
    "neutral": true,
    "vegasLineAtLock": "ORE -3.5",
    "lockedAtUtc": "2026-12-29T02:02Z"
+  },
+  {
+   "gameId": "401874427",
+   "game": "TaxSlayer Gator Bowl",
+   "kickoffUtc": "2026-12-30T16:30Z",
+   "pick": "Louisville Cardinals",
+   "pickId": "97",
+   "over": "Auburn Tigers",
+   "overId": "2",
+   "winProb": 67,
+   "projectedMargin": 7,
+   "neutral": true,
+   "vegasLineAtLock": "AUB -14",
+   "lockedAtUtc": "2026-12-29T17:00Z"
   }
  ],
  "record": {
@@ -578,6 +592,6 @@
   "wrong": 7,
   "close": 2,
   "avgMarginMiss": 15.3,
-  "updatedAtUtc": "2026-12-29T16:00Z"
+  "updatedAtUtc": "2026-12-29T17:00Z"
  }
 }
