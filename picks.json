@@ -584,6 +584,20 @@
    "neutral": true,
    "vegasLineAtLock": "AUB -14",
    "lockedAtUtc": "2026-12-29T17:00Z"
+  },
+  {
+   "gameId": "401874428",
+   "game": "Liberty Mutual Music City Bowl",
+   "kickoffUtc": "2026-12-30T20:00Z",
+   "pick": "Penn State Nittany Lions",
+   "pickId": "213",
+   "over": "Kentucky Wildcats",
+   "overId": "96",
+   "winProb": 55,
+   "projectedMargin": 2,
+   "neutral": true,
+   "vegasLineAtLock": "UK -4",
+   "lockedAtUtc": "2026-12-29T20:56Z"
   }
  ],
  "record": {
@@ -592,6 +606,6 @@
   "wrong": 7,
   "close": 2,
   "avgMarginMiss": 15.3,
-  "updatedAtUtc": "2026-12-29T19:59Z"
+  "updatedAtUtc": "2026-12-29T20:56Z"
  }
 }
