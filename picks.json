@@ -541,7 +541,15 @@
    "projectedMargin": 9,
    "neutral": true,
    "vegasLineAtLock": "SC -14",
-   "lockedAtUtc": "2026-12-28T19:04Z"
+   "lockedAtUtc": "2026-12-28T19:04Z",
+   "result": {
+    "pickScore": 35.0,
+    "overScore": 27.0,
+    "actualMargin": 8.0,
+    "marginMiss": 1.0,
+    "grade": "CLOSE",
+    "gradedAtUtc": "2026-12-30T01:53Z"
+   }
   },
   {
    "gameId": "401874425",
@@ -598,14 +606,28 @@
    "neutral": true,
    "vegasLineAtLock": "UK -4",
    "lockedAtUtc": "2026-12-29T20:56Z"
+  },
+  {
+   "gameId": "401874299",
+   "game": "Quarterfinal at the Vrbo Fiesta Bowl",
+   "kickoffUtc": "2026-12-31T00:30Z",
+   "pick": "Miami Hurricanes",
+   "pickId": "2390",
+   "over": "Utah Utes",
+   "overId": "254",
+   "winProb": 50,
+   "projectedMargin": 0.1,
+   "neutral": true,
+   "vegasLineAtLock": "UTAH -1.5",
+   "lockedAtUtc": "2026-12-30T01:53Z"
   }
  ],
  "record": {
-  "games": 24,
-  "right": 17,
+  "games": 25,
+  "right": 18,
   "wrong": 7,
-  "close": 2,
-  "avgMarginMiss": 15.3,
-  "updatedAtUtc": "2026-12-29T20:56Z"
+  "close": 3,
+  "avgMarginMiss": 14.8,
+  "updatedAtUtc": "2026-12-30T01:53Z"
  }
 }

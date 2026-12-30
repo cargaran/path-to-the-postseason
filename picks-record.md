@@ -1,6 +1,6 @@
 # Cargaran locked picks - 2026 bowls and CFP
 
-Record: **17-7 in 24 games** (close calls, winner and margin within 3 points: 2); average miss on the margin 15.3 points.
+Record: **18-7 in 25 games** (close calls, winner and margin within 3 points: 3); average miss on the margin 14.8 points.
 Every pick is locked in the last 24 hours before kickoff and never edited afterward. Picks use the Cargaran Rating only (rerun after every game), no betting lines.
 
 | Kickoff (UTC) | Game | Pick | Win % | Margin | Vegas at lock | Result | Grade |
@@ -29,17 +29,17 @@ Every pick is locked in the last 24 hours before kickoff and never edited afterw
 | 2026-12-27T00:30 | Cactus Bowl | UCF Knights over Minnesota Golden Gophers | 67% | 6 | UCF -3.5 | UCF Knights 24-3 | HIT |
 | 2026-12-28T19:00 | Freedom Mortgage Military Bowl | Army Black Knights over Virginia Tech Hokies | 52% | 1 | ARMY -2.5 | Army Black Knights 34-18 | HIT |
 | 2026-12-28T22:00 | The Onion Holiday Bowl | Arizona Wildcats over Duke Blue Devils | 60% | 4 | ARIZ -9.5 | Arizona Wildcats 24-14 | HIT |
-| 2026-12-29T19:00 | JLab Birmingham Bowl | South Carolina Gamecocks over East Carolina Pirates | 72% | 9 | SC -14 | pending | - |
+| 2026-12-29T19:00 | JLab Birmingham Bowl | South Carolina Gamecocks over East Carolina Pirates | 72% | 9 | SC -14 | South Carolina Gamecocks 35-27 | CLOSE |
 | 2026-12-29T22:30 | Pop-Tarts Bowl | Oklahoma State Cowboys over Clemson Tigers | 67% | 7 | CLEM -3 | pending | - |
 | 2026-12-30T02:00 | Valero Alamo Bowl | Oregon Ducks over Houston Cougars | 53% | 1 | ORE -3.5 | pending | - |
 | 2026-12-30T16:30 | TaxSlayer Gator Bowl | Louisville Cardinals over Auburn Tigers | 67% | 7 | AUB -14 | pending | - |
 | 2026-12-30T20:00 | Liberty Mutual Music City Bowl | Penn State Nittany Lions over Kentucky Wildcats | 55% | 2 | UK -4 | pending | - |
+| 2026-12-31T00:30 | Quarterfinal at the Vrbo Fiesta Bowl | Miami Hurricanes over Utah Utes | 50% | 0.1 | UTAH -1.5 | pending | - |
 
 ## Coming up - current projection, NOT locked yet (locks 24 hours before kickoff; may change as ratings update)
 
 | Kickoff (UTC) | Game | Projected winner | Win % | Margin |
 |---|---|---|---|---|
-| 2026-12-31T00:30 | Quarterfinal at the Vrbo Fiesta Bowl | Miami Hurricanes over Utah Utes | 50% | 0.1 |
 | 2026-12-31T17:00 | ReliaQuest Bowl | Nebraska Cornhuskers over Florida Gators | 56% | 2 |
 | 2026-12-31T19:00 | Old El Paso Sun Bowl | UCLA Bruins over SMU Mustangs | 71% | 8 |
 | 2026-12-31T20:45 | Las Vegas Bowl | Ole Miss Rebels over USC Trojans | 52% | 1 |
