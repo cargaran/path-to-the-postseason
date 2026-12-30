@@ -607,7 +607,15 @@
    "projectedMargin": 7,
    "neutral": true,
    "vegasLineAtLock": "AUB -14",
-   "lockedAtUtc": "2026-12-29T17:00Z"
+   "lockedAtUtc": "2026-12-29T17:00Z",
+   "result": {
+    "pickScore": 17.0,
+    "overScore": 61.0,
+    "actualMargin": -44.0,
+    "marginMiss": 51.0,
+    "grade": "MISS",
+    "gradedAtUtc": "2026-12-30T23:39Z"
+   }
   },
   {
    "gameId": "401874428",
@@ -650,14 +658,42 @@
    "neutral": true,
    "vegasLineAtLock": "FLA -2.5",
    "lockedAtUtc": "2026-12-30T17:42Z"
+  },
+  {
+   "gameId": "401874396",
+   "game": "Old El Paso Sun Bowl",
+   "kickoffUtc": "2026-12-31T19:00Z",
+   "pick": "UCLA Bruins",
+   "pickId": "26",
+   "over": "SMU Mustangs",
+   "overId": "2567",
+   "winProb": 71,
+   "projectedMargin": 8,
+   "neutral": true,
+   "vegasLineAtLock": "UCLA -8.5",
+   "lockedAtUtc": "2026-12-30T23:39Z"
+  },
+  {
+   "gameId": "401874430",
+   "game": "Las Vegas Bowl Presented by AWM",
+   "kickoffUtc": "2026-12-31T20:45Z",
+   "pick": "Ole Miss Rebels",
+   "pickId": "145",
+   "over": "USC Trojans",
+   "overId": "30",
+   "winProb": 52,
+   "projectedMargin": 1,
+   "neutral": true,
+   "vegasLineAtLock": "MISS -3.5",
+   "lockedAtUtc": "2026-12-30T23:39Z"
   }
  ],
  "record": {
-  "games": 27,
+  "games": 28,
   "right": 20,
-  "wrong": 7,
+  "wrong": 8,
   "close": 3,
-  "avgMarginMiss": 15.0,
-  "updatedAtUtc": "2026-12-30T17:42Z"
+  "avgMarginMiss": 16.3,
+  "updatedAtUtc": "2026-12-30T23:39Z"
  }
 }
