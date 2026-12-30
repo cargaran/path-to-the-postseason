@@ -35,12 +35,12 @@ Every pick is locked in the last 24 hours before kickoff and never edited afterw
 | 2026-12-30T16:30 | TaxSlayer Gator Bowl | Louisville Cardinals over Auburn Tigers | 67% | 7 | AUB -14 | pending | - |
 | 2026-12-30T20:00 | Liberty Mutual Music City Bowl | Penn State Nittany Lions over Kentucky Wildcats | 55% | 2 | UK -4 | pending | - |
 | 2026-12-31T00:30 | Quarterfinal at the Vrbo Fiesta Bowl | Miami Hurricanes over Utah Utes | 50% | 0.1 | UTAH -1.5 | pending | - |
+| 2026-12-31T17:00 | ReliaQuest Bowl | Nebraska Cornhuskers over Florida Gators | 56% | 2 | FLA -2.5 | pending | - |
 
 ## Coming up - current projection, NOT locked yet (locks 24 hours before kickoff; may change as ratings update)
 
 | Kickoff (UTC) | Game | Projected winner | Win % | Margin |
 |---|---|---|---|---|
-| 2026-12-31T17:00 | ReliaQuest Bowl | Nebraska Cornhuskers over Florida Gators | 56% | 2 |
 | 2026-12-31T19:00 | Old El Paso Sun Bowl | UCLA Bruins over SMU Mustangs | 71% | 8 |
 | 2026-12-31T20:45 | Las Vegas Bowl | Ole Miss Rebels over USC Trojans | 52% | 1 |
 | 2027-01-01T00:30 | Kinder's Texas Bowl | Missouri Tigers over Baylor Bears | 55% | 2 |
