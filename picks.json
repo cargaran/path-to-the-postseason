@@ -563,7 +563,15 @@
    "projectedMargin": 7,
    "neutral": true,
    "vegasLineAtLock": "CLEM -3",
-   "lockedAtUtc": "2026-12-28T22:54Z"
+   "lockedAtUtc": "2026-12-28T22:54Z",
+   "result": {
+    "pickScore": 44.0,
+    "overScore": 21.0,
+    "actualMargin": 23.0,
+    "marginMiss": 16.0,
+    "grade": "HIT",
+    "gradedAtUtc": "2026-12-30T09:22Z"
+   }
   },
   {
    "gameId": "401874426",
@@ -577,7 +585,15 @@
    "projectedMargin": 1,
    "neutral": true,
    "vegasLineAtLock": "ORE -3.5",
-   "lockedAtUtc": "2026-12-29T02:02Z"
+   "lockedAtUtc": "2026-12-29T02:02Z",
+   "result": {
+    "pickScore": 38.0,
+    "overScore": 16.0,
+    "actualMargin": 22.0,
+    "marginMiss": 21.0,
+    "grade": "HIT",
+    "gradedAtUtc": "2026-12-30T09:22Z"
+   }
   },
   {
    "gameId": "401874427",
@@ -623,11 +639,11 @@
   }
  ],
  "record": {
-  "games": 25,
-  "right": 18,
+  "games": 27,
+  "right": 20,
   "wrong": 7,
   "close": 3,
-  "avgMarginMiss": 14.8,
-  "updatedAtUtc": "2026-12-30T01:53Z"
+  "avgMarginMiss": 15.0,
+  "updatedAtUtc": "2026-12-30T09:22Z"
  }
 }

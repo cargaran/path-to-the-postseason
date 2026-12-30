@@ -2,7 +2,7 @@
 // (records, CFP/AP/Coaches rankings, CFP seeds, title games, bowls and playoff games, lines, final scores).
 // Cargaran Ratings are rerun by ratings.py on every completed game; they never use polls or Vegas lines.
 window.CARGARAN_SNAPSHOT = {
- "asOf": "Tuesday, December 29, 2026",
+ "asOf": "Wednesday, December 30, 2026",
  "weekLabel": "Postseason · bowls and the College Football Playoff",
  "rankingsLabel": "CFP rankings: CFP Rankings Week 15",
  "conferenceOrder": [
@@ -34,8 +34,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "in",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
-   "cargaranRank": 64,
-   "cargaranRating": 0.49,
+   "cargaranRank": 63,
+   "cargaranRating": 0.5,
    "path": {
     "titleStatus": "in",
     "titleHeadline": "American champion",
@@ -70,8 +70,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
-   "cargaranRank": 44,
-   "cargaranRating": 3.47,
+   "cargaranRank": 43,
+   "cargaranRating": 3.48,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Lost the American title game",
@@ -107,7 +107,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 48,
-   "cargaranRating": 3.09,
+   "cargaranRating": 3.1,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the American title game",
@@ -179,7 +179,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 102,
-   "cargaranRating": -4.83,
+   "cargaranRating": -4.84,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the American title game",
@@ -214,8 +214,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
-   "cargaranRank": 45,
-   "cargaranRating": 3.36,
+   "cargaranRank": 44,
+   "cargaranRating": 3.42,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the American title game",
@@ -287,7 +287,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 60,
-   "cargaranRating": 1.43,
+   "cargaranRating": 1.42,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the American title game",
@@ -323,7 +323,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 98,
-   "cargaranRating": -4.29,
+   "cargaranRating": -4.28,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the American title game",
@@ -467,7 +467,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 124,
-   "cargaranRating": -9.32,
+   "cargaranRating": -9.31,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the American title game",
@@ -539,7 +539,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "playoff",
    "playoffStatus": "in",
    "cargaranRank": 4,
-   "cargaranRating": 14.31,
+   "cargaranRating": 14.19,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Lost the ACC title game",
@@ -575,7 +575,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "playoff",
    "playoffStatus": "in",
    "cargaranRank": 3,
-   "cargaranRating": 15.31,
+   "cargaranRating": 15.25,
    "path": {
     "titleStatus": "in",
     "titleHeadline": "ACC champion",
@@ -610,15 +610,15 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
-   "cargaranRank": 16,
-   "cargaranRating": 9.28,
+   "cargaranRank": 17,
+   "cargaranRating": 9.22,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the ACC title game",
     "titleDetail": "Wake Forest Demon Deacons won the ACC title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "TaxSlayer Gator Bowl vs. Auburn Tigers",
-    "bowlDetail": "Wed, Dec 30 · 11:30 a.m. ET, EverBank Stadium · Jacksonville, FL, on ESPN. Line: AUB -14, over/under 50.5 (DraftKings).",
+    "bowlDetail": "Wed, Dec 30 · 11:30 a.m. ET, EverBank Stadium · Jacksonville, FL, on ESPN. Line: AUB -14.5, over/under 50.5 (DraftKings).",
     "bowlName": "TaxSlayer Gator Bowl",
     "bowlDate": "Wed, Dec 30",
     "bowlLocation": "Jacksonville, FL",
@@ -639,22 +639,22 @@ window.CARGARAN_SNAPSHOT = {
    "conference": "ACC",
    "division": null,
    "wins": 8,
-   "losses": 4,
+   "losses": 5,
    "confWins": 5,
    "confLosses": 3,
    "cfpRank": null,
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
-   "cargaranRank": 61,
-   "cargaranRating": 1.2,
+   "cargaranRank": 66,
+   "cargaranRating": 0.19,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the ACC title game",
     "titleDetail": "Wake Forest Demon Deacons won the ACC title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Pop-Tarts Bowl vs. Oklahoma State Cowboys",
-    "bowlDetail": "Tue, Dec 29 · 5:30 p.m. ET, Camping World Stadium · Orlando, FL, on ESPN.",
+    "bowlDetail": "Clemson lost to Oklahoma State Cowboys 21-44.",
     "bowlName": "Pop-Tarts Bowl",
     "bowlDate": "Tue, Dec 29",
     "bowlLocation": "Orlando, FL",
@@ -683,7 +683,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 83,
-   "cargaranRating": -2.51,
+   "cargaranRating": -2.57,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the ACC title game",
@@ -719,7 +719,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 55,
-   "cargaranRating": 2.31,
+   "cargaranRating": 2.25,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the ACC title game",
@@ -755,7 +755,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 53,
-   "cargaranRating": 2.48,
+   "cargaranRating": 2.43,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the ACC title game",
@@ -791,7 +791,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 35,
-   "cargaranRating": 5.77,
+   "cargaranRating": 5.66,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the ACC title game",
@@ -827,7 +827,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 47,
-   "cargaranRating": 3.26,
+   "cargaranRating": 3.16,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the ACC title game",
@@ -862,8 +862,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
-   "cargaranRank": 72,
-   "cargaranRating": -1.13,
+   "cargaranRank": 74,
+   "cargaranRating": -1.19,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the ACC title game",
@@ -899,7 +899,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 84,
-   "cargaranRating": -2.75,
+   "cargaranRating": -2.86,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the ACC title game",
@@ -934,8 +934,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "out",
    "playoffStatus": "out",
-   "cargaranRank": 68,
-   "cargaranRating": -0.81,
+   "cargaranRank": 69,
+   "cargaranRating": -0.93,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the ACC title game",
@@ -971,7 +971,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 107,
-   "cargaranRating": -5.83,
+   "cargaranRating": -5.89,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the ACC title game",
@@ -1006,8 +1006,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "out",
    "playoffStatus": "out",
-   "cargaranRank": 81,
-   "cargaranRating": -2.21,
+   "cargaranRank": 82,
+   "cargaranRating": -2.32,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the ACC title game",
@@ -1042,8 +1042,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "out",
    "playoffStatus": "out",
-   "cargaranRank": 85,
-   "cargaranRating": -2.9,
+   "cargaranRank": 86,
+   "cargaranRating": -2.96,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the ACC title game",
@@ -1079,7 +1079,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 119,
-   "cargaranRating": -8.32,
+   "cargaranRating": -8.42,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the ACC title game",
@@ -1115,7 +1115,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 114,
-   "cargaranRating": -6.82,
+   "cargaranRating": -6.94,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the ACC title game",
@@ -1151,7 +1151,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "playoff",
    "playoffStatus": "in",
    "cargaranRank": 5,
-   "cargaranRating": 14.22,
+   "cargaranRating": 14.12,
    "path": {
     "titleStatus": "in",
     "titleHeadline": "Big 12 champion",
@@ -1186,8 +1186,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "playoff",
    "playoffStatus": "in",
-   "cargaranRank": 11,
-   "cargaranRating": 11.55,
+   "cargaranRank": 12,
+   "cargaranRating": 11.5,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Lost the Big 12 title game",
@@ -1222,8 +1222,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "playoff",
    "playoffStatus": "in",
-   "cargaranRank": 13,
-   "cargaranRating": 10.48,
+   "cargaranRank": 14,
+   "cargaranRating": 10.47,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big 12 title game",
@@ -1258,8 +1258,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
-   "cargaranRank": 15,
-   "cargaranRating": 9.4,
+   "cargaranRank": 16,
+   "cargaranRating": 9.38,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big 12 title game",
@@ -1287,22 +1287,22 @@ window.CARGARAN_SNAPSHOT = {
    "conference": "Big 12",
    "division": null,
    "wins": 9,
-   "losses": 3,
+   "losses": 4,
    "confWins": 5,
    "confLosses": 3,
    "cfpRank": 18,
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
-   "cargaranRank": 20,
-   "cargaranRating": 8.14,
+   "cargaranRank": 28,
+   "cargaranRating": 6.95,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big 12 title game",
     "titleDetail": "Utah Utes won the Big 12 title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Valero Alamo Bowl vs. Oregon Ducks",
-    "bowlDetail": "Tue, Dec 29 · 9:00 p.m. ET, Alamodome · San Antonio, TX, on ESPN. Line: ORE -6.5, over/under 60.5 (DraftKings).",
+    "bowlDetail": "Houston lost to Oregon Ducks 16-38.",
     "bowlName": "Valero Alamo Bowl",
     "bowlDate": "Tue, Dec 29",
     "bowlLocation": "San Antonio, TX",
@@ -1322,7 +1322,7 @@ window.CARGARAN_SNAPSHOT = {
    "abbr": "OKST",
    "conference": "Big 12",
    "division": null,
-   "wins": 8,
+   "wins": 9,
    "losses": 4,
    "confWins": 6,
    "confLosses": 3,
@@ -1330,15 +1330,15 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
-   "cargaranRank": 24,
-   "cargaranRating": 7.4,
+   "cargaranRank": 19,
+   "cargaranRating": 8.33,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big 12 title game",
     "titleDetail": "Utah Utes won the Big 12 title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Pop-Tarts Bowl vs. Clemson Tigers",
-    "bowlDetail": "Tue, Dec 29 · 5:30 p.m. ET, Camping World Stadium · Orlando, FL, on ESPN.",
+    "bowlDetail": "Oklahoma St beat Clemson Tigers 44-21.",
     "bowlName": "Pop-Tarts Bowl",
     "bowlDate": "Tue, Dec 29",
     "bowlLocation": "Orlando, FL",
@@ -1367,7 +1367,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 26,
-   "cargaranRating": 7.2,
+   "cargaranRating": 7.11,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big 12 title game",
@@ -1402,8 +1402,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
-   "cargaranRank": 69,
-   "cargaranRating": -0.87,
+   "cargaranRank": 67,
+   "cargaranRating": -0.81,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big 12 title game",
@@ -1439,7 +1439,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 58,
-   "cargaranRating": 1.83,
+   "cargaranRating": 1.81,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big 12 title game",
@@ -1474,8 +1474,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
-   "cargaranRank": 57,
-   "cargaranRating": 1.94,
+   "cargaranRank": 56,
+   "cargaranRating": 1.98,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big 12 title game",
@@ -1510,8 +1510,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
-   "cargaranRank": 67,
-   "cargaranRating": -0.72,
+   "cargaranRank": 68,
+   "cargaranRating": -0.82,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big 12 title game",
@@ -1547,7 +1547,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 77,
-   "cargaranRating": -1.51,
+   "cargaranRating": -1.55,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big 12 title game",
@@ -1583,7 +1583,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 54,
-   "cargaranRating": 2.42,
+   "cargaranRating": 2.39,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big 12 title game",
@@ -1619,7 +1619,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 71,
-   "cargaranRating": -1.04,
+   "cargaranRating": -1.07,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big 12 title game",
@@ -1654,8 +1654,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "out",
    "playoffStatus": "out",
-   "cargaranRank": 49,
-   "cargaranRating": 2.8,
+   "cargaranRank": 50,
+   "cargaranRating": 2.85,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big 12 title game",
@@ -1690,8 +1690,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "out",
    "playoffStatus": "out",
-   "cargaranRank": 88,
-   "cargaranRating": -3.0,
+   "cargaranRank": 89,
+   "cargaranRating": -3.02,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big 12 title game",
@@ -1726,8 +1726,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "in",
    "bowlStatus": "playoff",
    "playoffStatus": "in",
-   "cargaranRank": 14,
-   "cargaranRating": 10.35,
+   "cargaranRank": 15,
+   "cargaranRating": 10.44,
    "path": {
     "titleStatus": "in",
     "titleHeadline": "Big Ten champion",
@@ -1762,8 +1762,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "playoff",
    "playoffStatus": "in",
-   "cargaranRank": 12,
-   "cargaranRating": 11.43,
+   "cargaranRank": 11,
+   "cargaranRating": 11.51,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big Ten title game",
@@ -1798,8 +1798,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
-   "cargaranRank": 28,
-   "cargaranRating": 6.82,
+   "cargaranRank": 27,
+   "cargaranRating": 6.98,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Lost the Big Ten title game",
@@ -1834,8 +1834,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
-   "cargaranRank": 21,
-   "cargaranRating": 8.09,
+   "cargaranRank": 20,
+   "cargaranRating": 8.25,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big Ten title game",
@@ -1862,7 +1862,7 @@ window.CARGARAN_SNAPSHOT = {
    "abbr": "ORE",
    "conference": "Big Ten",
    "division": null,
-   "wins": 8,
+   "wins": 9,
    "losses": 4,
    "confWins": 6,
    "confLosses": 3,
@@ -1870,15 +1870,15 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
-   "cargaranRank": 17,
-   "cargaranRating": 9.24,
+   "cargaranRank": 13,
+   "cargaranRating": 10.61,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big Ten title game",
     "titleDetail": "Indiana Hoosiers won the Big Ten title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Valero Alamo Bowl vs. Houston Cougars",
-    "bowlDetail": "Tue, Dec 29 · 9:00 p.m. ET, Alamodome · San Antonio, TX, on ESPN. Line: ORE -6.5, over/under 60.5 (DraftKings).",
+    "bowlDetail": "Oregon beat Houston Cougars 38-16.",
     "bowlName": "Valero Alamo Bowl",
     "bowlDate": "Tue, Dec 29",
     "bowlLocation": "San Antonio, TX",
@@ -1906,8 +1906,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
-   "cargaranRank": 27,
-   "cargaranRating": 7.1,
+   "cargaranRank": 25,
+   "cargaranRating": 7.17,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big Ten title game",
@@ -1943,7 +1943,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 9,
-   "cargaranRating": 12.03,
+   "cargaranRating": 12.2,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big Ten title game",
@@ -1979,7 +1979,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 39,
-   "cargaranRating": 4.67,
+   "cargaranRating": 4.83,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big Ten title game",
@@ -2015,7 +2015,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 30,
-   "cargaranRating": 6.49,
+   "cargaranRating": 6.64,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big Ten title game",
@@ -2051,7 +2051,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 40,
-   "cargaranRating": 4.09,
+   "cargaranRating": 4.16,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big Ten title game",
@@ -2086,8 +2086,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
-   "cargaranRank": 25,
-   "cargaranRating": 7.24,
+   "cargaranRank": 23,
+   "cargaranRating": 7.41,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big Ten title game",
@@ -2122,8 +2122,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
-   "cargaranRank": 51,
-   "cargaranRating": 2.77,
+   "cargaranRank": 49,
+   "cargaranRating": 2.93,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big Ten title game",
@@ -2158,8 +2158,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
-   "cargaranRank": 96,
-   "cargaranRating": -3.73,
+   "cargaranRank": 95,
+   "cargaranRating": -3.66,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big Ten title game",
@@ -2194,8 +2194,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "out",
    "playoffStatus": "out",
-   "cargaranRank": 82,
-   "cargaranRating": -2.26,
+   "cargaranRank": 80,
+   "cargaranRating": -2.09,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big Ten title game",
@@ -2230,8 +2230,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "out",
    "playoffStatus": "out",
-   "cargaranRank": 90,
-   "cargaranRating": -3.19,
+   "cargaranRank": 88,
+   "cargaranRating": -3.01,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big Ten title game",
@@ -2266,8 +2266,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "out",
    "playoffStatus": "out",
-   "cargaranRank": 92,
-   "cargaranRating": -3.22,
+   "cargaranRank": 91,
+   "cargaranRating": -3.15,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big Ten title game",
@@ -2303,7 +2303,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 116,
-   "cargaranRating": -7.62,
+   "cargaranRating": -7.54,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big Ten title game",
@@ -2339,7 +2339,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 93,
-   "cargaranRating": -3.44,
+   "cargaranRating": -3.37,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big Ten title game",
@@ -2410,8 +2410,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "in",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
-   "cargaranRank": 62,
-   "cargaranRating": 1.08,
+   "cargaranRank": 61,
+   "cargaranRating": 1.07,
    "path": {
     "titleStatus": "in",
     "titleHeadline": "Conference USA champion",
@@ -2447,7 +2447,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 115,
-   "cargaranRating": -7.27,
+   "cargaranRating": -7.26,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Conference USA title game",
@@ -2519,7 +2519,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 101,
-   "cargaranRating": -4.63,
+   "cargaranRating": -4.64,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Conference USA title game",
@@ -2627,7 +2627,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 123,
-   "cargaranRating": -9.3,
+   "cargaranRating": -9.31,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Conference USA title game",
@@ -2663,7 +2663,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 129,
-   "cargaranRating": -10.74,
+   "cargaranRating": -10.75,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Conference USA title game",
@@ -2735,7 +2735,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "playoff",
    "playoffStatus": "in",
    "cargaranRank": 2,
-   "cargaranRating": 16.98,
+   "cargaranRating": 16.97,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "No conference title game",
@@ -2770,8 +2770,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
-   "cargaranRank": 50,
-   "cargaranRating": 2.78,
+   "cargaranRank": 51,
+   "cargaranRating": 2.77,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "No conference title game",
@@ -2806,8 +2806,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "in",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
-   "cargaranRank": 65,
-   "cargaranRating": 0.46,
+   "cargaranRank": 64,
+   "cargaranRating": 0.48,
    "path": {
     "titleStatus": "in",
     "titleHeadline": "MAC champion",
@@ -2842,8 +2842,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
-   "cargaranRank": 86,
-   "cargaranRating": -2.9,
+   "cargaranRank": 85,
+   "cargaranRating": -2.89,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Lost the MAC title game",
@@ -2879,7 +2879,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 75,
-   "cargaranRating": -1.28,
+   "cargaranRating": -1.29,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the MAC title game",
@@ -2914,8 +2914,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
-   "cargaranRank": 89,
-   "cargaranRating": -3.05,
+   "cargaranRank": 90,
+   "cargaranRating": -3.04,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the MAC title game",
@@ -2951,7 +2951,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 79,
-   "cargaranRating": -2.05,
+   "cargaranRating": -2.03,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the MAC title game",
@@ -3023,7 +3023,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 109,
-   "cargaranRating": -6.07,
+   "cargaranRating": -6.06,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the MAC title game",
@@ -3059,7 +3059,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 125,
-   "cargaranRating": -9.8,
+   "cargaranRating": -9.77,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the MAC title game",
@@ -3095,7 +3095,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 127,
-   "cargaranRating": -10.43,
+   "cargaranRating": -10.41,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the MAC title game",
@@ -3131,7 +3131,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 133,
-   "cargaranRating": -13.53,
+   "cargaranRating": -13.51,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the MAC title game",
@@ -3167,7 +3167,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 130,
-   "cargaranRating": -11.12,
+   "cargaranRating": -11.09,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the MAC title game",
@@ -3203,7 +3203,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 137,
-   "cargaranRating": -15.67,
+   "cargaranRating": -15.65,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the MAC title game",
@@ -3239,7 +3239,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 135,
-   "cargaranRating": -13.79,
+   "cargaranRating": -13.78,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the MAC title game",
@@ -3274,7 +3274,7 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "in",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
-   "cargaranRank": 19,
+   "cargaranRank": 21,
    "cargaranRating": 8.23,
    "path": {
     "titleStatus": "in",
@@ -3382,7 +3382,7 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
-   "cargaranRank": 66,
+   "cargaranRank": 65,
    "cargaranRating": 0.26,
    "path": {
     "titleStatus": "eliminated",
@@ -3419,7 +3419,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 94,
-   "cargaranRating": -3.45,
+   "cargaranRating": -3.44,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Mountain West title game",
@@ -3455,7 +3455,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 99,
-   "cargaranRating": -4.38,
+   "cargaranRating": -4.36,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Mountain West title game",
@@ -3491,7 +3491,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 108,
-   "cargaranRating": -5.93,
+   "cargaranRating": -5.92,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Mountain West title game",
@@ -3527,7 +3527,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 118,
-   "cargaranRating": -8.09,
+   "cargaranRating": -8.08,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Mountain West title game",
@@ -3599,7 +3599,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 138,
-   "cargaranRating": -16.91,
+   "cargaranRating": -16.9,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Mountain West title game",
@@ -3635,7 +3635,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "playoff",
    "playoffStatus": "in",
    "cargaranRank": 31,
-   "cargaranRating": 6.47,
+   "cargaranRating": 6.57,
    "path": {
     "titleStatus": "in",
     "titleHeadline": "Pac-12 champion",
@@ -3671,7 +3671,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 37,
-   "cargaranRating": 5.33,
+   "cargaranRating": 5.34,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Pac-12 title game",
@@ -3706,8 +3706,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
-   "cargaranRank": 43,
-   "cargaranRating": 3.49,
+   "cargaranRank": 45,
+   "cargaranRating": 3.42,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Pac-12 title game",
@@ -3742,8 +3742,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
-   "cargaranRank": 63,
-   "cargaranRating": 0.86,
+   "cargaranRank": 62,
+   "cargaranRating": 0.87,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Pac-12 title game",
@@ -3779,7 +3779,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 103,
-   "cargaranRating": -5.0,
+   "cargaranRating": -4.96,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Lost the Pac-12 title game",
@@ -3815,7 +3815,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 87,
-   "cargaranRating": -2.98,
+   "cargaranRating": -2.97,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Pac-12 title game",
@@ -3851,7 +3851,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 105,
-   "cargaranRating": -5.66,
+   "cargaranRating": -5.64,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Pac-12 title game",
@@ -3887,7 +3887,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 128,
-   "cargaranRating": -10.73,
+   "cargaranRating": -10.72,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Pac-12 title game",
@@ -3923,7 +3923,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "playoff",
    "playoffStatus": "in",
    "cargaranRank": 1,
-   "cargaranRating": 19.78,
+   "cargaranRating": 19.75,
    "path": {
     "titleStatus": "in",
     "titleHeadline": "SEC champion",
@@ -3958,7 +3958,7 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "playoff",
    "playoffStatus": "in",
-   "cargaranRank": 7,
+   "cargaranRank": 6,
    "cargaranRating": 13.26,
    "path": {
     "titleStatus": "eliminated",
@@ -3995,7 +3995,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "playoff",
    "playoffStatus": "in",
    "cargaranRank": 8,
-   "cargaranRating": 12.41,
+   "cargaranRating": 12.38,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the SEC title game",
@@ -4030,8 +4030,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
-   "cargaranRank": 6,
-   "cargaranRating": 13.27,
+   "cargaranRank": 7,
+   "cargaranRating": 13.23,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the SEC title game",
@@ -4103,7 +4103,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 32,
-   "cargaranRating": 6.1,
+   "cargaranRating": 6.08,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the SEC title game",
@@ -4139,7 +4139,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 18,
-   "cargaranRating": 8.98,
+   "cargaranRating": 8.96,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the SEC title game",
@@ -4175,14 +4175,14 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 34,
-   "cargaranRating": 6.02,
+   "cargaranRating": 5.99,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the SEC title game",
     "titleDetail": "Georgia Bulldogs won the SEC title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "TaxSlayer Gator Bowl vs. Louisville Cardinals",
-    "bowlDetail": "Wed, Dec 30 · 11:30 a.m. ET, EverBank Stadium · Jacksonville, FL, on ESPN. Line: AUB -14, over/under 50.5 (DraftKings).",
+    "bowlDetail": "Wed, Dec 30 · 11:30 a.m. ET, EverBank Stadium · Jacksonville, FL, on ESPN. Line: AUB -14.5, over/under 50.5 (DraftKings).",
     "bowlName": "TaxSlayer Gator Bowl",
     "bowlDate": "Wed, Dec 30",
     "bowlLocation": "Jacksonville, FL",
@@ -4211,7 +4211,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 41,
-   "cargaranRating": 3.63,
+   "cargaranRating": 3.61,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the SEC title game",
@@ -4247,7 +4247,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 10,
-   "cargaranRating": 11.99,
+   "cargaranRating": 11.9,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the SEC title game",
@@ -4283,7 +4283,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 33,
-   "cargaranRating": 6.02,
+   "cargaranRating": 6.01,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the SEC title game",
@@ -4319,7 +4319,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 52,
-   "cargaranRating": 2.73,
+   "cargaranRating": 2.65,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the SEC title game",
@@ -4354,8 +4354,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "out",
    "playoffStatus": "out",
-   "cargaranRank": 80,
-   "cargaranRating": -2.09,
+   "cargaranRank": 81,
+   "cargaranRating": -2.11,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the SEC title game",
@@ -4390,8 +4390,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "out",
    "playoffStatus": "out",
-   "cargaranRank": 73,
-   "cargaranRating": -1.14,
+   "cargaranRank": 72,
+   "cargaranRating": -1.17,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the SEC title game",
@@ -4427,7 +4427,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 59,
-   "cargaranRating": 1.8,
+   "cargaranRating": 1.78,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the SEC title game",
@@ -4462,8 +4462,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "out",
    "playoffStatus": "out",
-   "cargaranRank": 95,
-   "cargaranRating": -3.7,
+   "cargaranRank": 96,
+   "cargaranRating": -3.73,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the SEC title game",
@@ -4499,7 +4499,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 22,
-   "cargaranRating": 7.93,
+   "cargaranRating": 7.9,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Sun Belt title game",
@@ -4534,8 +4534,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "in",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
-   "cargaranRank": 23,
-   "cargaranRating": 7.48,
+   "cargaranRank": 24,
+   "cargaranRating": 7.3,
    "path": {
     "titleStatus": "in",
     "titleHeadline": "Sun Belt champion",
@@ -4570,8 +4570,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
-   "cargaranRank": 91,
-   "cargaranRating": -3.21,
+   "cargaranRank": 92,
+   "cargaranRating": -3.24,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Sun Belt title game",
@@ -4607,7 +4607,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 110,
-   "cargaranRating": -6.08,
+   "cargaranRating": -6.09,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Sun Belt title game",
@@ -4642,8 +4642,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "out",
    "playoffStatus": "out",
-   "cargaranRank": 74,
-   "cargaranRating": -1.16,
+   "cargaranRank": 73,
+   "cargaranRating": -1.19,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Sun Belt title game",
@@ -4679,7 +4679,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 106,
-   "cargaranRating": -5.8,
+   "cargaranRating": -5.83,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Sun Belt title game",
@@ -4715,7 +4715,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 126,
-   "cargaranRating": -9.82,
+   "cargaranRating": -9.86,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Sun Belt title game",
@@ -4751,7 +4751,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 42,
-   "cargaranRating": 3.61,
+   "cargaranRating": 3.57,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Lost the Sun Belt title game",
@@ -4786,7 +4786,7 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
-   "cargaranRank": 56,
+   "cargaranRank": 57,
    "cargaranRating": 1.94,
    "path": {
     "titleStatus": "eliminated",
@@ -4823,7 +4823,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 100,
-   "cargaranRating": -4.44,
+   "cargaranRating": -4.45,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Sun Belt title game",
@@ -4859,7 +4859,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 112,
-   "cargaranRating": -6.4,
+   "cargaranRating": -6.41,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Sun Belt title game",
@@ -4895,7 +4895,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 121,
-   "cargaranRating": -9.2,
+   "cargaranRating": -9.21,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Sun Belt title game",
@@ -4931,7 +4931,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 122,
-   "cargaranRating": -9.24,
+   "cargaranRating": -9.27,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Sun Belt title game",
@@ -4967,7 +4967,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 136,
-   "cargaranRating": -14.12,
+   "cargaranRating": -14.14,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Sun Belt title game",
@@ -4989,7 +4989,7 @@ window.CARGARAN_SNAPSHOT = {
   }
  ],
  "overview": {
-  "asOf": "Tuesday, December 29, 2026",
+  "asOf": "Wednesday, December 30, 2026",
   "weekLabel": "Postseason · bowls and the College Football Playoff",
   "rankingsLabel": "CFP rankings: CFP Rankings Week 15",
   "titleGames": [
@@ -5153,152 +5153,152 @@ window.CARGARAN_SNAPSHOT = {
    {
     "rank": 1,
     "team": "Georgia Bulldogs",
-    "rating": 19.78,
+    "rating": 19.75,
     "record": "12-1"
    },
    {
     "rank": 2,
     "team": "Notre Dame Fighting Irish",
-    "rating": 16.98,
+    "rating": 16.97,
     "record": "11-1"
    },
    {
     "rank": 3,
     "team": "Wake Forest Demon Deacons",
-    "rating": 15.31,
+    "rating": 15.25,
     "record": "12-1"
    },
    {
     "rank": 4,
     "team": "Miami Hurricanes",
-    "rating": 14.31,
+    "rating": 14.19,
     "record": "12-2"
    },
    {
     "rank": 5,
     "team": "Utah Utes",
-    "rating": 14.22,
+    "rating": 14.12,
     "record": "13-0"
    },
    {
     "rank": 6,
-    "team": "Alabama Crimson Tide",
-    "rating": 13.27,
-    "record": "10-3"
-   },
-   {
-    "rank": 7,
     "team": "Texas Longhorns",
     "rating": 13.26,
     "record": "11-3"
    },
    {
+    "rank": 7,
+    "team": "Alabama Crimson Tide",
+    "rating": 13.23,
+    "record": "10-3"
+   },
+   {
     "rank": 8,
     "team": "Tennessee Volunteers",
-    "rating": 12.41,
+    "rating": 12.38,
     "record": "10-3"
    },
    {
     "rank": 9,
     "team": "Ohio State Buckeyes",
-    "rating": 12.03,
+    "rating": 12.2,
     "record": "8-4"
    },
    {
     "rank": 10,
     "team": "LSU Tigers",
-    "rating": 11.99,
+    "rating": 11.9,
     "record": "7-5"
    },
    {
     "rank": 11,
-    "team": "Texas Tech Red Raiders",
-    "rating": 11.55,
-    "record": "11-3"
+    "team": "Iowa Hawkeyes",
+    "rating": 11.51,
+    "record": "11-2"
    },
    {
     "rank": 12,
-    "team": "Iowa Hawkeyes",
-    "rating": 11.43,
-    "record": "11-2"
-   },
-   {
-    "rank": 13,
-    "team": "BYU Cougars",
-    "rating": 10.48,
-    "record": "11-2"
-   },
-   {
-    "rank": 14,
-    "team": "Indiana Hoosiers",
-    "rating": 10.35,
+    "team": "Texas Tech Red Raiders",
+    "rating": 11.5,
     "record": "11-3"
    },
    {
+    "rank": 13,
+    "team": "Oregon Ducks",
+    "rating": 10.61,
+    "record": "9-4"
+   },
+   {
+    "rank": 14,
+    "team": "BYU Cougars",
+    "rating": 10.47,
+    "record": "11-2"
+   },
+   {
     "rank": 15,
-    "team": "Arizona Wildcats",
-    "rating": 9.4,
-    "record": "10-3"
+    "team": "Indiana Hoosiers",
+    "rating": 10.44,
+    "record": "11-3"
    },
    {
     "rank": 16,
-    "team": "Louisville Cardinals",
-    "rating": 9.28,
-    "record": "8-4"
+    "team": "Arizona Wildcats",
+    "rating": 9.38,
+    "record": "10-3"
    },
    {
     "rank": 17,
-    "team": "Oregon Ducks",
-    "rating": 9.24,
+    "team": "Louisville Cardinals",
+    "rating": 9.22,
     "record": "8-4"
    },
    {
     "rank": 18,
     "team": "Ole Miss Rebels",
-    "rating": 8.98,
+    "rating": 8.96,
     "record": "8-4"
    },
    {
     "rank": 19,
+    "team": "Oklahoma State Cowboys",
+    "rating": 8.33,
+    "record": "9-4"
+   },
+   {
+    "rank": 20,
+    "team": "USC Trojans",
+    "rating": 8.25,
+    "record": "9-3"
+   },
+   {
+    "rank": 21,
     "team": "New Mexico Lobos",
     "rating": 8.23,
     "record": "12-2"
    },
    {
-    "rank": 20,
-    "team": "Houston Cougars",
-    "rating": 8.14,
-    "record": "9-3"
-   },
-   {
-    "rank": 21,
-    "team": "USC Trojans",
-    "rating": 8.09,
-    "record": "9-3"
-   },
-   {
     "rank": 22,
     "team": "James Madison Dukes",
-    "rating": 7.93,
+    "rating": 7.9,
     "record": "10-3"
    },
    {
     "rank": 23,
-    "team": "Georgia Southern Eagles",
-    "rating": 7.48,
-    "record": "10-4"
+    "team": "Nebraska Cornhuskers",
+    "rating": 7.41,
+    "record": "7-5"
    },
    {
     "rank": 24,
-    "team": "Oklahoma State Cowboys",
-    "rating": 7.4,
-    "record": "8-4"
+    "team": "Georgia Southern Eagles",
+    "rating": 7.3,
+    "record": "10-4"
    },
    {
     "rank": 25,
-    "team": "Nebraska Cornhuskers",
-    "rating": 7.24,
-    "record": "7-5"
+    "team": "Wisconsin Badgers",
+    "rating": 7.17,
+    "record": "8-4"
    }
   ],
   "rankings": [
@@ -5385,12 +5385,12 @@ window.CARGARAN_SNAPSHOT = {
    {
     "rank": 17,
     "team": "Oregon Ducks",
-    "record": "8-4"
+    "record": "9-4"
    },
    {
     "rank": 18,
     "team": "Houston Cougars",
-    "record": "9-3"
+    "record": "9-4"
    },
    {
     "rank": 19,
@@ -5511,9 +5511,9 @@ window.CARGARAN_SNAPSHOT = {
     "visitorSeed": 9,
     "visitorTeam": "Indiana Hoosiers",
     "cargaranEstimate": {
-     "winProbA": 61,
-     "winProbB": 39,
-     "projectedMargin": 4.3
+     "winProbA": 60,
+     "winProbB": 40,
+     "projectedMargin": 4.2
     },
     "final": "BYU Cougars 31, Indiana Hoosiers 21"
    },
@@ -5523,9 +5523,9 @@ window.CARGARAN_SNAPSHOT = {
     "visitorSeed": 11,
     "visitorTeam": "Iowa Hawkeyes",
     "cargaranEstimate": {
-     "winProbA": 63,
-     "winProbB": 37,
-     "projectedMargin": 5.2
+     "winProbA": 62,
+     "winProbB": 38,
+     "projectedMargin": 5.1
     },
     "final": "Tennessee Volunteers 24, Iowa Hawkeyes 25"
    },
@@ -5537,7 +5537,7 @@ window.CARGARAN_SNAPSHOT = {
     "cargaranEstimate": {
      "winProbA": 75,
      "winProbB": 25,
-     "projectedMargin": 11.0
+     "projectedMargin": 10.9
     },
     "final": "Texas Longhorns 44, Boise State Broncos 18"
    },
@@ -5549,7 +5549,7 @@ window.CARGARAN_SNAPSHOT = {
     "cargaranEstimate": {
      "winProbA": 67,
      "winProbB": 33,
-     "projectedMargin": 7.0
+     "projectedMargin": 6.9
     },
     "final": "Miami Hurricanes 35, Texas Tech Red Raiders 33"
    }
@@ -5633,7 +5633,7 @@ window.CARGARAN_SNAPSHOT = {
    {
     "rank": 16,
     "team": "Houston Cougars",
-    "record": "9-3"
+    "record": "9-4"
    },
    {
     "rank": 17,
@@ -5653,7 +5653,7 @@ window.CARGARAN_SNAPSHOT = {
    {
     "rank": 20,
     "team": "Oregon Ducks",
-    "record": "8-4"
+    "record": "9-4"
    },
    {
     "rank": 21,
@@ -5760,7 +5760,7 @@ window.CARGARAN_SNAPSHOT = {
    {
     "rank": 16,
     "team": "Houston Cougars",
-    "record": "9-3"
+    "record": "9-4"
    },
    {
     "rank": 17,
@@ -5780,7 +5780,7 @@ window.CARGARAN_SNAPSHOT = {
    {
     "rank": 20,
     "team": "Oregon Ducks",
-    "record": "8-4"
+    "record": "9-4"
    },
    {
     "rank": 21,
@@ -5814,8 +5814,8 @@ window.CARGARAN_SNAPSHOT = {
    "firstRound": "First round — Cargaran model estimates from the Cargaran Ratings (home field 4.2 points)."
   },
   "headerNote": "CFP: First round Dec 18–19 · Quarterfinals Dec 30–Jan 1 · Semifinals Jan 14–15 · Title game Jan 25",
-  "ratingsAsOf": "2026-12-29",
-  "ratingsGames": 930
+  "ratingsAsOf": "2026-12-30",
+  "ratingsGames": 932
  },
  "reference": {
   "ladders": [
@@ -6289,7 +6289,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2026-12-30T01:53:14Z"
+ "updatedAtUtc": "2026-12-30T09:22:54Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,
