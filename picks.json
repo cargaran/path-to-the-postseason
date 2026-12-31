@@ -629,7 +629,15 @@
    "projectedMargin": 2,
    "neutral": true,
    "vegasLineAtLock": "UK -4",
-   "lockedAtUtc": "2026-12-29T20:56Z"
+   "lockedAtUtc": "2026-12-29T20:56Z",
+   "result": {
+    "pickScore": 27.0,
+    "overScore": 20.0,
+    "actualMargin": 7.0,
+    "marginMiss": 5.0,
+    "grade": "HIT",
+    "gradedAtUtc": "2026-12-31T06:27Z"
+   }
   },
   {
    "gameId": "401874299",
@@ -643,7 +651,15 @@
    "projectedMargin": 0.1,
    "neutral": true,
    "vegasLineAtLock": "UTAH -1.5",
-   "lockedAtUtc": "2026-12-30T01:53Z"
+   "lockedAtUtc": "2026-12-30T01:53Z",
+   "result": {
+    "pickScore": 18.0,
+    "overScore": 35.0,
+    "actualMargin": -17.0,
+    "marginMiss": 17.1,
+    "grade": "MISS",
+    "gradedAtUtc": "2026-12-31T06:27Z"
+   }
   },
   {
    "gameId": "401874429",
@@ -686,14 +702,28 @@
    "neutral": true,
    "vegasLineAtLock": "MISS -3.5",
    "lockedAtUtc": "2026-12-30T23:39Z"
+  },
+  {
+   "gameId": "401874431",
+   "game": "Kinder's Texas Bowl",
+   "kickoffUtc": "2027-01-01T00:30Z",
+   "pick": "Missouri Tigers",
+   "pickId": "142",
+   "over": "Baylor Bears",
+   "overId": "239",
+   "winProb": 55,
+   "projectedMargin": 2,
+   "neutral": true,
+   "vegasLineAtLock": "MIZ -2.5",
+   "lockedAtUtc": "2026-12-31T06:27Z"
   }
  ],
  "record": {
-  "games": 28,
-  "right": 20,
-  "wrong": 8,
+  "games": 30,
+  "right": 21,
+  "wrong": 9,
   "close": 3,
-  "avgMarginMiss": 16.3,
-  "updatedAtUtc": "2026-12-30T23:39Z"
+  "avgMarginMiss": 16.0,
+  "updatedAtUtc": "2026-12-31T06:27Z"
  }
 }
