@@ -1,6 +1,6 @@
 # Cargaran locked picks - 2026 bowls and CFP
 
-Record: **22-9 in 31 games** (close calls, winner and margin within 3 points: 4); average miss on the margin 15.5 points.
+Record: **24-9 in 33 games** (close calls, winner and margin within 3 points: 4); average miss on the margin 15.6 points.
 Every pick is locked in the last 24 hours before kickoff and never edited afterward. Picks use the Cargaran Rating only (rerun after every game), no betting lines.
 
 | Kickoff (UTC) | Game | Pick | Win % | Margin | Vegas at lock | Result | Grade |
@@ -36,17 +36,17 @@ Every pick is locked in the last 24 hours before kickoff and never edited afterw
 | 2026-12-30T20:00 | Liberty Mutual Music City Bowl | Penn State Nittany Lions over Kentucky Wildcats | 55% | 2 | UK -4 | Penn State Nittany Lions 27-20 | HIT |
 | 2026-12-31T00:30 | Quarterfinal at the Vrbo Fiesta Bowl | Miami Hurricanes over Utah Utes | 50% | 0.1 | UTAH -1.5 | Miami Hurricanes 18-35 | MISS |
 | 2026-12-31T17:00 | ReliaQuest Bowl | Nebraska Cornhuskers over Florida Gators | 56% | 2 | FLA -2.5 | Nebraska Cornhuskers 22-18 | CLOSE |
-| 2026-12-31T19:00 | Old El Paso Sun Bowl | UCLA Bruins over SMU Mustangs | 71% | 8 | UCLA -8.5 | pending | - |
-| 2026-12-31T20:45 | Las Vegas Bowl Presented by AWM | Ole Miss Rebels over USC Trojans | 52% | 1 | MISS -3.5 | pending | - |
+| 2026-12-31T19:00 | Old El Paso Sun Bowl | UCLA Bruins over SMU Mustangs | 71% | 8 | UCLA -8.5 | UCLA Bruins 30-0 | HIT |
+| 2026-12-31T20:45 | Las Vegas Bowl Presented by AWM | Ole Miss Rebels over USC Trojans | 52% | 1 | MISS -3.5 | Ole Miss Rebels 35-24 | HIT |
 | 2027-01-01T00:30 | Kinder's Texas Bowl | Missouri Tigers over Baylor Bears | 55% | 2 | MIZ -2.5 | pending | - |
 | 2027-01-01T17:00 | Quarterfinal at the Goodyear Cotton Bowl Classic | Notre Dame Fighting Irish over Iowa Hawkeyes | 63% | 5.2 | ND -10.5 | pending | - |
 | 2027-01-01T21:00 | Quarterfinal at the Chick-fil-A Peach Bowl | Georgia Bulldogs over BYU Cougars | 72% | 9.4 | UGA -17.5 | pending | - |
+| 2027-01-02T01:00 | Quarterfinal at the Rose Bowl Game Pres. by Prudential | Wake Forest Demon Deacons over Texas Longhorns | 53% | 1.2 | TEX -3.5 | pending | - |
 
 ## Coming up - current projection, NOT locked yet (locks 24 hours before kickoff; may change as ratings update)
 
 | Kickoff (UTC) | Game | Projected winner | Win % | Margin |
 |---|---|---|---|---|
-| 2027-01-02T01:00 | Quarterfinal at the Rose Bowl Game Pres. by Prudential | Wake Forest Demon Deacons over Texas Longhorns | 53% | 1.4 |
 | 2027-01-02T17:00 | Ethos Citrus Bowl | Wisconsin Badgers over Oklahoma Sooners | 64% | 5 |
 | 2027-01-02T20:30 | SERVPRO First Responder Bowl | Memphis Tigers over Louisiana Tech Bulldogs | 51% | 1 |
 | 2027-01-02T21:30 | Snoop Dogg Arizona Bowl | North Dakota State Bison over Ohio Bobcats | 72% | 8 |

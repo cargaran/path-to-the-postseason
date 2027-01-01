@@ -695,7 +695,15 @@
    "projectedMargin": 8,
    "neutral": true,
    "vegasLineAtLock": "UCLA -8.5",
-   "lockedAtUtc": "2026-12-30T23:39Z"
+   "lockedAtUtc": "2026-12-30T23:39Z",
+   "result": {
+    "pickScore": 30.0,
+    "overScore": 0.0,
+    "actualMargin": 30.0,
+    "marginMiss": 22.0,
+    "grade": "HIT",
+    "gradedAtUtc": "2027-01-01T02:45Z"
+   }
   },
   {
    "gameId": "401874430",
@@ -709,7 +717,15 @@
    "projectedMargin": 1,
    "neutral": true,
    "vegasLineAtLock": "MISS -3.5",
-   "lockedAtUtc": "2026-12-30T23:39Z"
+   "lockedAtUtc": "2026-12-30T23:39Z",
+   "result": {
+    "pickScore": 35.0,
+    "overScore": 24.0,
+    "actualMargin": 11.0,
+    "marginMiss": 10.0,
+    "grade": "HIT",
+    "gradedAtUtc": "2027-01-01T02:45Z"
+   }
   },
   {
    "gameId": "401874431",
@@ -752,14 +768,28 @@
    "neutral": true,
    "vegasLineAtLock": "UGA -17.5",
    "lockedAtUtc": "2026-12-31T21:53Z"
+  },
+  {
+   "gameId": "401874321",
+   "game": "Quarterfinal at the Rose Bowl Game Pres. by Prudential",
+   "kickoffUtc": "2027-01-02T01:00Z",
+   "pick": "Wake Forest Demon Deacons",
+   "pickId": "154",
+   "over": "Texas Longhorns",
+   "overId": "251",
+   "winProb": 53,
+   "projectedMargin": 1.2,
+   "neutral": true,
+   "vegasLineAtLock": "TEX -3.5",
+   "lockedAtUtc": "2027-01-01T02:45Z"
   }
  ],
  "record": {
-  "games": 31,
-  "right": 22,
+  "games": 33,
+  "right": 24,
   "wrong": 9,
   "close": 4,
-  "avgMarginMiss": 15.5,
-  "updatedAtUtc": "2026-12-31T21:53Z"
+  "avgMarginMiss": 15.6,
+  "updatedAtUtc": "2027-01-01T02:45Z"
  }
 }
