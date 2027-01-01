@@ -42,12 +42,12 @@ Every pick is locked in the last 24 hours before kickoff and never edited afterw
 | 2027-01-01T17:00 | Quarterfinal at the Goodyear Cotton Bowl Classic | Notre Dame Fighting Irish over Iowa Hawkeyes | 63% | 5.2 | ND -10.5 | pending | - |
 | 2027-01-01T21:00 | Quarterfinal at the Chick-fil-A Peach Bowl | Georgia Bulldogs over BYU Cougars | 72% | 9.4 | UGA -17.5 | pending | - |
 | 2027-01-02T01:00 | Quarterfinal at the Rose Bowl Game Pres. by Prudential | Wake Forest Demon Deacons over Texas Longhorns | 53% | 1.2 | TEX -3.5 | pending | - |
+| 2027-01-02T17:00 | Ethos Citrus Bowl | Wisconsin Badgers over Oklahoma Sooners | 64% | 5 | OU -1.5 | pending | - |
 
 ## Coming up - current projection, NOT locked yet (locks 24 hours before kickoff; may change as ratings update)
 
 | Kickoff (UTC) | Game | Projected winner | Win % | Margin |
 |---|---|---|---|---|
-| 2027-01-02T17:00 | Ethos Citrus Bowl | Wisconsin Badgers over Oklahoma Sooners | 64% | 5 |
 | 2027-01-02T20:30 | SERVPRO First Responder Bowl | Memphis Tigers over Louisiana Tech Bulldogs | 51% | 1 |
 | 2027-01-02T21:30 | Snoop Dogg Arizona Bowl | North Dakota State Bison over Ohio Bobcats | 72% | 8 |
 | 2027-01-03T00:30 | AutoZone Liberty Bowl | LSU Tigers over Iowa State Cyclones | 79% | 12 |

@@ -790,6 +790,20 @@
    "neutral": true,
    "vegasLineAtLock": "TEX -3.5",
    "lockedAtUtc": "2027-01-01T02:45Z"
+  },
+  {
+   "gameId": "401874432",
+   "game": "Ethos Citrus Bowl",
+   "kickoffUtc": "2027-01-02T17:00Z",
+   "pick": "Wisconsin Badgers",
+   "pickId": "275",
+   "over": "Oklahoma Sooners",
+   "overId": "201",
+   "winProb": 64,
+   "projectedMargin": 5,
+   "neutral": true,
+   "vegasLineAtLock": "OU -1.5",
+   "lockedAtUtc": "2027-01-01T18:53Z"
   }
  ],
  "record": {
@@ -798,6 +812,6 @@
   "wrong": 9,
   "close": 5,
   "avgMarginMiss": 15.1,
-  "updatedAtUtc": "2027-01-01T11:10Z"
+  "updatedAtUtc": "2027-01-01T18:53Z"
  }
 }
