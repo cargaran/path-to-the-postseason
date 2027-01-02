@@ -2,7 +2,7 @@
 // (records, CFP/AP/Coaches rankings, CFP seeds, title games, bowls and playoff games, lines, final scores).
 // Cargaran Ratings are rerun by ratings.py on every completed game; they never use polls or Vegas lines.
 window.CARGARAN_SNAPSHOT = {
- "asOf": "Friday, January 1, 2027",
+ "asOf": "Saturday, January 2, 2027",
  "weekLabel": "Postseason · bowls and the College Football Playoff",
  "rankingsLabel": "CFP rankings: CFP Rankings Week 15",
  "conferenceOrder": [
@@ -114,7 +114,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "UTSA Roadrunners won the American title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "SERVPRO First Responder Bowl vs. Louisiana Tech Bulldogs",
-    "bowlDetail": "Sat, Jan 2 · 4:00 p.m. ET, Gerald J. Ford Stadium · Dallas, TX, on ESPN. Line: MEM -12.5, over/under 54.5 (DraftKings).",
+    "bowlDetail": "Sat, Jan 2 · 4:00 p.m. ET, Gerald J. Ford Stadium · Dallas, TX, on ESPN. Line: MEM -13.5, over/under 54.5 (DraftKings).",
     "bowlName": "SERVPRO First Responder Bowl",
     "bowlDate": "Sat, Jan 2",
     "bowlLocation": "Dallas, TX",
@@ -582,13 +582,13 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Wake Forest beat Miami Hurricanes 34-31 in the ACC Championship on Sat, Dec 5 at Bank of America Stadium · Charlotte, NC.",
     "bowlStatus": "playoff",
     "bowlHeadline": "In the College Football Playoff",
-    "bowlDetail": "Next: Quarterfinal at the Rose Bowl Game Pres. by Prudential vs. No. 5 Texas Longhorns — Sat, Jan 2 · 4:00 p.m. ET, Rose Bowl · Pasadena, CA, on ABC. Line: TEX -3, over/under 49.5 (DraftKings).",
+    "bowlDetail": "Next: Quarterfinal at the Rose Bowl Game Pres. by Prudential vs. No. 5 Texas Longhorns — Sat, Jan 2 · 4:00 p.m. ET, Rose Bowl · Pasadena, CA, on ABC. Line: TEX -3.5, over/under 49.5 (DraftKings).",
     "bowlName": "CFP Quarterfinal at the Rose Bowl Game Pres. by Prudential",
     "bowlDate": "Sat, Jan 2",
     "bowlLocation": "Pasadena, CA",
     "playoffStatus": "in",
     "playoffHeadline": "No. 4 seed in the College Football Playoff · first-round bye",
-    "playoffDetail": "Next: Quarterfinal at the Rose Bowl Game Pres. by Prudential vs. No. 5 Texas Longhorns — Sat, Jan 2 · 4:00 p.m. ET, Rose Bowl · Pasadena, CA, on ABC. Line: TEX -3, over/under 49.5 (DraftKings).",
+    "playoffDetail": "Next: Quarterfinal at the Rose Bowl Game Pres. by Prudential vs. No. 5 Texas Longhorns — Sat, Jan 2 · 4:00 p.m. ET, Rose Bowl · Pasadena, CA, on ABC. Line: TEX -3.5, over/under 49.5 (DraftKings).",
     "playoffSeed": 4
    },
    "apRank": 4,
@@ -1230,13 +1230,13 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Utah Utes won the Big 12 title.",
     "bowlStatus": "playoff",
     "bowlHeadline": "In the College Football Playoff",
-    "bowlDetail": "BYU lost to Georgia Bulldogs 15-31 (Quarterfinal at the Chick-fil-A Peach Bowl). BYU beat Indiana Hoosiers 31-21 (First Round Game). ",
-    "bowlName": "CFP First Round",
-    "bowlDate": "Fri, Dec 18",
-    "bowlLocation": "Provo, UT",
+    "bowlDetail": "BYU beat Indiana Hoosiers 31-21 (First Round Game). BYU lost to Georgia Bulldogs 15-31 (Quarterfinal at the Chick-fil-A Peach Bowl).",
+    "bowlName": "CFP Quarterfinal at the Chick-fil-A Peach Bowl",
+    "bowlDate": "Fri, Jan 1",
+    "bowlLocation": "Atlanta, GA",
     "playoffStatus": "in",
-    "playoffHeadline": "No. 8 seed in the College Football Playoff",
-    "playoffDetail": "BYU lost to Georgia Bulldogs 15-31 (Quarterfinal at the Chick-fil-A Peach Bowl). BYU beat Indiana Hoosiers 31-21 (First Round Game). ",
+    "playoffHeadline": "No. 8 seed — season over",
+    "playoffDetail": "BYU beat Indiana Hoosiers 31-21 (First Round Game). BYU lost to Georgia Bulldogs 15-31 (Quarterfinal at the Chick-fil-A Peach Bowl).",
     "playoffSeed": 8
    },
    "apRank": 10,
@@ -1482,7 +1482,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Utah Utes won the Big 12 title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "AutoZone Liberty Bowl vs. LSU Tigers",
-    "bowlDetail": "Sat, Jan 2 · 7:30 p.m. ET, Simmons Bank Liberty Stadium · Memphis, TN, on ABC. Line: LSU -7, over/under 53.5 (DraftKings).",
+    "bowlDetail": "Sat, Jan 2 · 7:30 p.m. ET, Simmons Bank Liberty Stadium · Memphis, TN, on ABC. Line: LSU -6.5, over/under 53.5 (DraftKings).",
     "bowlName": "AutoZone Liberty Bowl",
     "bowlDate": "Sat, Jan 2",
     "bowlLocation": "Memphis, TN",
@@ -1770,13 +1770,13 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Indiana Hoosiers won the Big Ten title.",
     "bowlStatus": "playoff",
     "bowlHeadline": "In the College Football Playoff",
-    "bowlDetail": "Iowa lost to Notre Dame Fighting Irish 21-34 (Quarterfinal at the Goodyear Cotton Bowl Classic). Iowa beat Tennessee Volunteers 25-24 (First Round Game). ",
-    "bowlName": "CFP First Round",
-    "bowlDate": "Sat, Dec 19",
-    "bowlLocation": "Knoxville, TN",
+    "bowlDetail": "Iowa beat Tennessee Volunteers 25-24 (First Round Game). Iowa lost to Notre Dame Fighting Irish 21-34 (Quarterfinal at the Goodyear Cotton Bowl Classic).",
+    "bowlName": "CFP Quarterfinal at the Goodyear Cotton Bowl Classic",
+    "bowlDate": "Fri, Jan 1",
+    "bowlLocation": "Arlington, TX",
     "playoffStatus": "in",
-    "playoffHeadline": "No. 11 seed in the College Football Playoff",
-    "playoffDetail": "Iowa lost to Notre Dame Fighting Irish 21-34 (Quarterfinal at the Goodyear Cotton Bowl Classic). Iowa beat Tennessee Volunteers 25-24 (First Round Game). ",
+    "playoffHeadline": "No. 11 seed — season over",
+    "playoffDetail": "Iowa beat Tennessee Volunteers 25-24 (First Round Game). Iowa lost to Notre Dame Fighting Irish 21-34 (Quarterfinal at the Goodyear Cotton Bowl Classic).",
     "playoffSeed": 11
    },
    "apRank": 11,
@@ -3966,13 +3966,13 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Texas lost to Georgia Bulldogs 17-34 in the SEC Championship on Sat, Dec 5 at Mercedes-Benz Stadium · Atlanta, GA.",
     "bowlStatus": "playoff",
     "bowlHeadline": "In the College Football Playoff",
-    "bowlDetail": "Texas beat Boise State Broncos 44-18 (First Round Game). Next: Quarterfinal at the Rose Bowl Game Pres. by Prudential vs. No. 4 Wake Forest Demon Deacons — Sat, Jan 2 · 4:00 p.m. ET, Rose Bowl · Pasadena, CA, on ABC. Line: TEX -3, over/under 49.5 (DraftKings).",
+    "bowlDetail": "Texas beat Boise State Broncos 44-18 (First Round Game). Next: Quarterfinal at the Rose Bowl Game Pres. by Prudential vs. No. 4 Wake Forest Demon Deacons — Sat, Jan 2 · 4:00 p.m. ET, Rose Bowl · Pasadena, CA, on ABC. Line: TEX -3.5, over/under 49.5 (DraftKings).",
     "bowlName": "CFP Quarterfinal at the Rose Bowl Game Pres. by Prudential",
     "bowlDate": "Sat, Jan 2",
     "bowlLocation": "Pasadena, CA",
     "playoffStatus": "in",
     "playoffHeadline": "No. 5 seed in the College Football Playoff",
-    "playoffDetail": "Texas beat Boise State Broncos 44-18 (First Round Game). Next: Quarterfinal at the Rose Bowl Game Pres. by Prudential vs. No. 4 Wake Forest Demon Deacons — Sat, Jan 2 · 4:00 p.m. ET, Rose Bowl · Pasadena, CA, on ABC. Line: TEX -3, over/under 49.5 (DraftKings).",
+    "playoffDetail": "Texas beat Boise State Broncos 44-18 (First Round Game). Next: Quarterfinal at the Rose Bowl Game Pres. by Prudential vs. No. 4 Wake Forest Demon Deacons — Sat, Jan 2 · 4:00 p.m. ET, Rose Bowl · Pasadena, CA, on ABC. Line: TEX -3.5, over/under 49.5 (DraftKings).",
     "playoffSeed": 5
    },
    "apRank": 5,
@@ -4254,7 +4254,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Georgia Bulldogs won the SEC title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "AutoZone Liberty Bowl vs. Iowa State Cyclones",
-    "bowlDetail": "Sat, Jan 2 · 7:30 p.m. ET, Simmons Bank Liberty Stadium · Memphis, TN, on ABC. Line: LSU -7, over/under 53.5 (DraftKings).",
+    "bowlDetail": "Sat, Jan 2 · 7:30 p.m. ET, Simmons Bank Liberty Stadium · Memphis, TN, on ABC. Line: LSU -6.5, over/under 53.5 (DraftKings).",
     "bowlName": "AutoZone Liberty Bowl",
     "bowlDate": "Sat, Jan 2",
     "bowlLocation": "Memphis, TN",
@@ -4758,7 +4758,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Louisiana Tech lost to Georgia Southern Eagles 17-41 in the Sun Belt Championship on Fri, Dec 4 at Allen E. Paulson Stadium · Statesboro, GA.",
     "bowlStatus": "eligible",
     "bowlHeadline": "SERVPRO First Responder Bowl vs. Memphis Tigers",
-    "bowlDetail": "Sat, Jan 2 · 4:00 p.m. ET, Gerald J. Ford Stadium · Dallas, TX, on ESPN. Line: MEM -12.5, over/under 54.5 (DraftKings).",
+    "bowlDetail": "Sat, Jan 2 · 4:00 p.m. ET, Gerald J. Ford Stadium · Dallas, TX, on ESPN. Line: MEM -13.5, over/under 54.5 (DraftKings).",
     "bowlName": "SERVPRO First Responder Bowl",
     "bowlDate": "Sat, Jan 2",
     "bowlLocation": "Dallas, TX",
@@ -4989,7 +4989,7 @@ window.CARGARAN_SNAPSHOT = {
   }
  ],
  "overview": {
-  "asOf": "Friday, January 1, 2027",
+  "asOf": "Saturday, January 2, 2027",
   "weekLabel": "Postseason · bowls and the College Football Playoff",
   "rankingsLabel": "CFP rankings: CFP Rankings Week 15",
   "titleGames": [
@@ -6289,7 +6289,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2027-01-02T00:44:58Z"
+ "updatedAtUtc": "2027-01-02T07:46:26Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,
