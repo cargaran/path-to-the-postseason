@@ -71,7 +71,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 42,
-   "cargaranRating": 3.51,
+   "cargaranRating": 3.52,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Lost the American title game",
@@ -107,14 +107,14 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 47,
-   "cargaranRating": 3.12,
+   "cargaranRating": 3.13,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the American title game",
     "titleDetail": "UTSA Roadrunners won the American title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "SERVPRO First Responder Bowl vs. Louisiana Tech Bulldogs",
-    "bowlDetail": "Sat, Jan 2 · 3:30 p.m. ET, Gerald J. Ford Stadium · Dallas, TX, on ABC. Line: MEM -11.5, over/under 54.5 (Draft Kings).",
+    "bowlDetail": "Sat, Jan 2 · 4:00 p.m. ET, Gerald J. Ford Stadium · Dallas, TX, on ESPN. Line: MEM -12.5, over/under 54.5 (DraftKings).",
     "bowlName": "SERVPRO First Responder Bowl",
     "bowlDate": "Sat, Jan 2",
     "bowlLocation": "Dallas, TX",
@@ -142,8 +142,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
-   "cargaranRank": 71,
-   "cargaranRating": -0.98,
+   "cargaranRank": 70,
+   "cargaranRating": -0.97,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the American title game",
@@ -179,7 +179,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 102,
-   "cargaranRating": -4.81,
+   "cargaranRating": -4.8,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the American title game",
@@ -215,7 +215,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 43,
-   "cargaranRating": 3.46,
+   "cargaranRating": 3.47,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the American title game",
@@ -287,7 +287,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 59,
-   "cargaranRating": 1.41,
+   "cargaranRating": 1.42,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the American title game",
@@ -323,7 +323,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 98,
-   "cargaranRating": -4.21,
+   "cargaranRating": -4.2,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the American title game",
@@ -359,7 +359,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 113,
-   "cargaranRating": -6.73,
+   "cargaranRating": -6.72,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the American title game",
@@ -395,7 +395,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 79,
-   "cargaranRating": -1.81,
+   "cargaranRating": -1.77,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the American title game",
@@ -431,7 +431,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 117,
-   "cargaranRating": -7.65,
+   "cargaranRating": -7.64,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the American title game",
@@ -467,7 +467,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 123,
-   "cargaranRating": -9.32,
+   "cargaranRating": -9.29,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the American title game",
@@ -503,7 +503,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 131,
-   "cargaranRating": -13.25,
+   "cargaranRating": -13.24,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the American title game",
@@ -539,7 +539,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "playoff",
    "playoffStatus": "in",
    "cargaranRank": 7,
-   "cargaranRating": 12.99,
+   "cargaranRating": 13.03,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Lost the ACC title game",
@@ -575,20 +575,20 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "playoff",
    "playoffStatus": "in",
    "cargaranRank": 4,
-   "cargaranRating": 14.64,
+   "cargaranRating": 14.66,
    "path": {
     "titleStatus": "in",
     "titleHeadline": "ACC champion",
     "titleDetail": "Wake Forest beat Miami Hurricanes 34-31 in the ACC Championship on Sat, Dec 5 at Bank of America Stadium · Charlotte, NC.",
     "bowlStatus": "playoff",
     "bowlHeadline": "In the College Football Playoff",
-    "bowlDetail": "Next: Quarterfinal at the Rose Bowl Game Pres. by Prudential vs. No. 5 Texas Longhorns — Fri, Jan 1 · 8:00 p.m. ET, Rose Bowl · Pasadena, CA, on ESPN. Line: TEX -3.5, over/under 47.5 (Draft Kings).",
+    "bowlDetail": "Next: Quarterfinal at the Rose Bowl Game Pres. by Prudential vs. No. 5 Texas Longhorns — Sat, Jan 2 · 4:00 p.m. ET, Rose Bowl · Pasadena, CA, on ABC. Line: TEX -3, over/under 49.5 (DraftKings).",
     "bowlName": "CFP Quarterfinal at the Rose Bowl Game Pres. by Prudential",
-    "bowlDate": "Fri, Jan 1",
+    "bowlDate": "Sat, Jan 2",
     "bowlLocation": "Pasadena, CA",
     "playoffStatus": "in",
     "playoffHeadline": "No. 4 seed in the College Football Playoff · first-round bye",
-    "playoffDetail": "Next: Quarterfinal at the Rose Bowl Game Pres. by Prudential vs. No. 5 Texas Longhorns — Fri, Jan 1 · 8:00 p.m. ET, Rose Bowl · Pasadena, CA, on ESPN. Line: TEX -3.5, over/under 47.5 (Draft Kings).",
+    "playoffDetail": "Next: Quarterfinal at the Rose Bowl Game Pres. by Prudential vs. No. 5 Texas Longhorns — Sat, Jan 2 · 4:00 p.m. ET, Rose Bowl · Pasadena, CA, on ABC. Line: TEX -3, over/under 49.5 (DraftKings).",
     "playoffSeed": 4
    },
    "apRank": 4,
@@ -610,8 +610,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
-   "cargaranRank": 32,
-   "cargaranRating": 6.61,
+   "cargaranRank": 31,
+   "cargaranRating": 6.64,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the ACC title game",
@@ -647,7 +647,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 66,
-   "cargaranRating": -0.06,
+   "cargaranRating": -0.04,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the ACC title game",
@@ -683,7 +683,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 89,
-   "cargaranRating": -3.14,
+   "cargaranRating": -3.09,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the ACC title game",
@@ -718,8 +718,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
-   "cargaranRank": 64,
-   "cargaranRating": 0.46,
+   "cargaranRank": 63,
+   "cargaranRating": 0.51,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the ACC title game",
@@ -754,8 +754,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
-   "cargaranRank": 55,
-   "cargaranRating": 2.08,
+   "cargaranRank": 54,
+   "cargaranRating": 2.09,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the ACC title game",
@@ -791,7 +791,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 37,
-   "cargaranRating": 5.36,
+   "cargaranRating": 5.37,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the ACC title game",
@@ -827,7 +827,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 51,
-   "cargaranRating": 2.72,
+   "cargaranRating": 2.76,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the ACC title game",
@@ -863,7 +863,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 77,
-   "cargaranRating": -1.66,
+   "cargaranRating": -1.64,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the ACC title game",
@@ -899,7 +899,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 90,
-   "cargaranRating": -3.24,
+   "cargaranRating": -3.22,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the ACC title game",
@@ -935,7 +935,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 75,
-   "cargaranRating": -1.46,
+   "cargaranRating": -1.43,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the ACC title game",
@@ -971,7 +971,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 110,
-   "cargaranRating": -6.31,
+   "cargaranRating": -6.26,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the ACC title game",
@@ -1006,8 +1006,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "out",
    "playoffStatus": "out",
-   "cargaranRank": 84,
-   "cargaranRating": -2.87,
+   "cargaranRank": 82,
+   "cargaranRating": -2.82,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the ACC title game",
@@ -1043,7 +1043,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 93,
-   "cargaranRating": -3.4,
+   "cargaranRating": -3.38,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the ACC title game",
@@ -1079,7 +1079,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 119,
-   "cargaranRating": -8.73,
+   "cargaranRating": -8.71,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the ACC title game",
@@ -1115,7 +1115,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 115,
-   "cargaranRating": -7.31,
+   "cargaranRating": -7.27,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the ACC title game",
@@ -1151,20 +1151,20 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "playoff",
    "playoffStatus": "in",
    "cargaranRank": 3,
-   "cargaranRating": 15.17,
+   "cargaranRating": 15.13,
    "path": {
     "titleStatus": "in",
     "titleHeadline": "Big 12 champion",
     "titleDetail": "Utah beat Texas Tech Red Raiders 34-33 in the Edward Jones Big 12 Championship on Fri, Dec 4 at AT&T Stadium · Arlington, TX.",
     "bowlStatus": "playoff",
     "bowlHeadline": "In the College Football Playoff",
-    "bowlDetail": "Utah beat Miami Hurricanes 35-18 (Quarterfinal at the Vrbo Fiesta Bowl). Next: Semifinal at the Allstate Sugar Bowl vs. the first-round winner — Fri, Jan 15 · 7:30 p.m. ET, Caesars Superdome · New Orleans, LA, on ABC, ESPN.",
+    "bowlDetail": "Utah beat Miami Hurricanes 35-18 (Quarterfinal at the Vrbo Fiesta Bowl). Next: Semifinal at the Allstate Sugar Bowl vs. No. 3 Notre Dame Fighting Irish — Fri, Jan 15 · 7:30 p.m. ET, Caesars Superdome · New Orleans, LA, on ABC, ESPN. Line: ND -6, over/under 56.5 (DraftKings).",
     "bowlName": "CFP Semifinal at the Allstate Sugar Bowl",
     "bowlDate": "Fri, Jan 15",
     "bowlLocation": "New Orleans, LA",
     "playoffStatus": "in",
     "playoffHeadline": "No. 2 seed in the College Football Playoff · first-round bye",
-    "playoffDetail": "Utah beat Miami Hurricanes 35-18 (Quarterfinal at the Vrbo Fiesta Bowl). Next: Semifinal at the Allstate Sugar Bowl vs. the first-round winner — Fri, Jan 15 · 7:30 p.m. ET, Caesars Superdome · New Orleans, LA, on ABC, ESPN.",
+    "playoffDetail": "Utah beat Miami Hurricanes 35-18 (Quarterfinal at the Vrbo Fiesta Bowl). Next: Semifinal at the Allstate Sugar Bowl vs. No. 3 Notre Dame Fighting Irish — Fri, Jan 15 · 7:30 p.m. ET, Caesars Superdome · New Orleans, LA, on ABC, ESPN. Line: ND -6, over/under 56.5 (DraftKings).",
     "playoffSeed": 2
    },
    "apRank": 2,
@@ -1186,8 +1186,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "playoff",
    "playoffStatus": "in",
-   "cargaranRank": 12,
-   "cargaranRating": 11.52,
+   "cargaranRank": 11,
+   "cargaranRating": 11.51,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Lost the Big 12 title game",
@@ -1215,28 +1215,28 @@ window.CARGARAN_SNAPSHOT = {
    "conference": "Big 12",
    "division": null,
    "wins": 11,
-   "losses": 2,
+   "losses": 3,
    "confWins": 7,
    "confLosses": 2,
    "cfpRank": 8,
    "titleStatus": "eliminated",
    "bowlStatus": "playoff",
    "playoffStatus": "in",
-   "cargaranRank": 14,
-   "cargaranRating": 10.57,
+   "cargaranRank": 15,
+   "cargaranRating": 10.23,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big 12 title game",
     "titleDetail": "Utah Utes won the Big 12 title.",
     "bowlStatus": "playoff",
     "bowlHeadline": "In the College Football Playoff",
-    "bowlDetail": "BYU beat Indiana Hoosiers 31-21 (First Round Game). Next: Quarterfinal at the Chick-fil-A Peach Bowl vs. No. 1 Georgia Bulldogs — Fri, Jan 1 · 4:00 p.m. ET, Mercedes-Benz Stadium · Atlanta, GA, on ABC, ESPN. Line: UGA -17.5, over/under 49.5 (Draft Kings).",
-    "bowlName": "CFP Quarterfinal at the Chick-fil-A Peach Bowl",
-    "bowlDate": "Fri, Jan 1",
-    "bowlLocation": "Atlanta, GA",
+    "bowlDetail": "BYU lost to Georgia Bulldogs 15-31 (Quarterfinal at the Chick-fil-A Peach Bowl). BYU beat Indiana Hoosiers 31-21 (First Round Game). ",
+    "bowlName": "CFP First Round",
+    "bowlDate": "Fri, Dec 18",
+    "bowlLocation": "Provo, UT",
     "playoffStatus": "in",
     "playoffHeadline": "No. 8 seed in the College Football Playoff",
-    "playoffDetail": "BYU beat Indiana Hoosiers 31-21 (First Round Game). Next: Quarterfinal at the Chick-fil-A Peach Bowl vs. No. 1 Georgia Bulldogs — Fri, Jan 1 · 4:00 p.m. ET, Mercedes-Benz Stadium · Atlanta, GA, on ABC, ESPN. Line: UGA -17.5, over/under 49.5 (Draft Kings).",
+    "playoffDetail": "BYU lost to Georgia Bulldogs 15-31 (Quarterfinal at the Chick-fil-A Peach Bowl). BYU beat Indiana Hoosiers 31-21 (First Round Game). ",
     "playoffSeed": 8
    },
    "apRank": 10,
@@ -1259,7 +1259,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 17,
-   "cargaranRating": 9.48,
+   "cargaranRating": 9.43,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big 12 title game",
@@ -1294,8 +1294,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
-   "cargaranRank": 28,
-   "cargaranRating": 7.06,
+   "cargaranRank": 27,
+   "cargaranRating": 7.04,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big 12 title game",
@@ -1331,7 +1331,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 19,
-   "cargaranRating": 8.37,
+   "cargaranRating": 8.35,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big 12 title game",
@@ -1366,8 +1366,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
-   "cargaranRank": 27,
-   "cargaranRating": 7.08,
+   "cargaranRank": 28,
+   "cargaranRating": 7.04,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big 12 title game",
@@ -1402,8 +1402,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
-   "cargaranRank": 68,
-   "cargaranRating": -0.76,
+   "cargaranRank": 69,
+   "cargaranRating": -0.81,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big 12 title game",
@@ -1439,7 +1439,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 58,
-   "cargaranRating": 1.84,
+   "cargaranRating": 1.79,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big 12 title game",
@@ -1474,15 +1474,15 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
-   "cargaranRank": 54,
-   "cargaranRating": 2.11,
+   "cargaranRank": 55,
+   "cargaranRating": 2.03,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big 12 title game",
     "titleDetail": "Utah Utes won the Big 12 title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "AutoZone Liberty Bowl vs. LSU Tigers",
-    "bowlDetail": "Sat, Jan 2 · 7:30 p.m. ET, Simmons Bank Liberty Stadium · Memphis, TN, on ABC. Line: LSU -7, over/under 52.5 (Draft Kings).",
+    "bowlDetail": "Sat, Jan 2 · 7:30 p.m. ET, Simmons Bank Liberty Stadium · Memphis, TN, on ABC. Line: LSU -7, over/under 53.5 (DraftKings).",
     "bowlName": "AutoZone Liberty Bowl",
     "bowlDate": "Sat, Jan 2",
     "bowlLocation": "Memphis, TN",
@@ -1510,8 +1510,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
-   "cargaranRank": 67,
-   "cargaranRating": -0.72,
+   "cargaranRank": 68,
+   "cargaranRating": -0.75,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big 12 title game",
@@ -1547,7 +1547,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 76,
-   "cargaranRating": -1.47,
+   "cargaranRating": -1.49,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big 12 title game",
@@ -1583,7 +1583,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 53,
-   "cargaranRating": 2.48,
+   "cargaranRating": 2.44,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big 12 title game",
@@ -1618,8 +1618,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "out",
    "playoffStatus": "out",
-   "cargaranRank": 70,
-   "cargaranRating": -0.97,
+   "cargaranRank": 71,
+   "cargaranRating": -0.99,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big 12 title game",
@@ -1655,7 +1655,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 49,
-   "cargaranRating": 2.99,
+   "cargaranRating": 2.95,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big 12 title game",
@@ -1691,7 +1691,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 86,
-   "cargaranRating": -2.95,
+   "cargaranRating": -2.98,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big 12 title game",
@@ -1726,8 +1726,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "in",
    "bowlStatus": "playoff",
    "playoffStatus": "in",
-   "cargaranRank": 15,
-   "cargaranRating": 10.56,
+   "cargaranRank": 14,
+   "cargaranRating": 10.52,
    "path": {
     "titleStatus": "in",
     "titleHeadline": "Big Ten champion",
@@ -1755,28 +1755,28 @@ window.CARGARAN_SNAPSHOT = {
    "conference": "Big Ten",
    "division": null,
    "wins": 11,
-   "losses": 2,
+   "losses": 3,
    "confWins": 7,
    "confLosses": 2,
    "cfpRank": 11,
    "titleStatus": "eliminated",
    "bowlStatus": "playoff",
    "playoffStatus": "in",
-   "cargaranRank": 11,
-   "cargaranRating": 11.62,
+   "cargaranRank": 12,
+   "cargaranRating": 11.13,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big Ten title game",
     "titleDetail": "Indiana Hoosiers won the Big Ten title.",
     "bowlStatus": "playoff",
     "bowlHeadline": "In the College Football Playoff",
-    "bowlDetail": "Iowa beat Tennessee Volunteers 25-24 (First Round Game). Next: Quarterfinal at the Goodyear Cotton Bowl Classic vs. No. 3 Notre Dame Fighting Irish — Fri, Jan 1 · 12:00 p.m. ET, AT&T Stadium · Arlington, TX, on TNT.",
-    "bowlName": "CFP Quarterfinal at the Goodyear Cotton Bowl Classic",
-    "bowlDate": "Fri, Jan 1",
-    "bowlLocation": "Arlington, TX",
+    "bowlDetail": "Iowa lost to Notre Dame Fighting Irish 21-34 (Quarterfinal at the Goodyear Cotton Bowl Classic). Iowa beat Tennessee Volunteers 25-24 (First Round Game). ",
+    "bowlName": "CFP First Round",
+    "bowlDate": "Sat, Dec 19",
+    "bowlLocation": "Knoxville, TN",
     "playoffStatus": "in",
     "playoffHeadline": "No. 11 seed in the College Football Playoff",
-    "playoffDetail": "Iowa beat Tennessee Volunteers 25-24 (First Round Game). Next: Quarterfinal at the Goodyear Cotton Bowl Classic vs. No. 3 Notre Dame Fighting Irish — Fri, Jan 1 · 12:00 p.m. ET, AT&T Stadium · Arlington, TX, on TNT.",
+    "playoffDetail": "Iowa lost to Notre Dame Fighting Irish 21-34 (Quarterfinal at the Goodyear Cotton Bowl Classic). Iowa beat Tennessee Volunteers 25-24 (First Round Game). ",
     "playoffSeed": 11
    },
    "apRank": 11,
@@ -1799,7 +1799,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 21,
-   "cargaranRating": 8.2,
+   "cargaranRating": 8.18,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Lost the Big Ten title game",
@@ -1835,7 +1835,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 23,
-   "cargaranRating": 7.79,
+   "cargaranRating": 7.77,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big Ten title game",
@@ -1871,7 +1871,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 13,
-   "cargaranRating": 10.74,
+   "cargaranRating": 10.71,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big Ten title game",
@@ -1907,14 +1907,14 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 26,
-   "cargaranRating": 7.28,
+   "cargaranRating": 7.27,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big Ten title game",
     "titleDetail": "Indiana Hoosiers won the Big Ten title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Ethos Citrus Bowl vs. Oklahoma Sooners",
-    "bowlDetail": "Sat, Jan 2 · 12:00 p.m. ET, Camping World Stadium · Orlando, FL, on ABC. Line: OU -1.5, over/under 37.5 (Draft Kings).",
+    "bowlDetail": "Sat, Jan 2 · 12:00 p.m. ET, Camping World Stadium · Orlando, FL, on ABC. Line: OU -1.5, over/under 38.5 (DraftKings).",
     "bowlName": "Ethos Citrus Bowl",
     "bowlDate": "Sat, Jan 2",
     "bowlLocation": "Orlando, FL",
@@ -1942,8 +1942,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "out",
    "playoffStatus": "out",
-   "cargaranRank": 9,
-   "cargaranRating": 12.26,
+   "cargaranRank": 10,
+   "cargaranRating": 12.21,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big Ten title game",
@@ -1979,7 +1979,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 39,
-   "cargaranRating": 4.92,
+   "cargaranRating": 4.86,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big Ten title game",
@@ -2014,8 +2014,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
-   "cargaranRank": 29,
-   "cargaranRating": 6.71,
+   "cargaranRank": 30,
+   "cargaranRating": 6.66,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big Ten title game",
@@ -2051,7 +2051,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 40,
-   "cargaranRating": 4.59,
+   "cargaranRating": 4.58,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big Ten title game",
@@ -2087,7 +2087,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 24,
-   "cargaranRating": 7.66,
+   "cargaranRating": 7.61,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big Ten title game",
@@ -2123,7 +2123,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 48,
-   "cargaranRating": 3.03,
+   "cargaranRating": 2.99,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big Ten title game",
@@ -2159,7 +2159,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 96,
-   "cargaranRating": -3.47,
+   "cargaranRating": -3.52,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big Ten title game",
@@ -2195,7 +2195,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 80,
-   "cargaranRating": -1.9,
+   "cargaranRating": -1.95,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big Ten title game",
@@ -2230,8 +2230,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "out",
    "playoffStatus": "out",
-   "cargaranRank": 85,
-   "cargaranRating": -2.88,
+   "cargaranRank": 83,
+   "cargaranRating": -2.86,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big Ten title game",
@@ -2267,7 +2267,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 88,
-   "cargaranRating": -3.04,
+   "cargaranRating": -3.06,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big Ten title game",
@@ -2303,7 +2303,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 116,
-   "cargaranRating": -7.5,
+   "cargaranRating": -7.51,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big Ten title game",
@@ -2338,8 +2338,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "out",
    "playoffStatus": "out",
-   "cargaranRank": 91,
-   "cargaranRating": -3.26,
+   "cargaranRank": 92,
+   "cargaranRating": -3.28,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Big Ten title game",
@@ -2374,8 +2374,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
-   "cargaranRank": 30,
-   "cargaranRating": 6.7,
+   "cargaranRank": 29,
+   "cargaranRating": 6.71,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Lost the Conference USA title game",
@@ -2483,7 +2483,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 97,
-   "cargaranRating": -3.74,
+   "cargaranRating": -3.73,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Conference USA title game",
@@ -2519,7 +2519,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 101,
-   "cargaranRating": -4.67,
+   "cargaranRating": -4.66,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Conference USA title game",
@@ -2591,7 +2591,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 120,
-   "cargaranRating": -8.9,
+   "cargaranRating": -8.88,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Conference USA title game",
@@ -2627,7 +2627,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 124,
-   "cargaranRating": -9.44,
+   "cargaranRating": -9.43,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Conference USA title game",
@@ -2663,7 +2663,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 129,
-   "cargaranRating": -10.81,
+   "cargaranRating": -10.8,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Conference USA title game",
@@ -2726,7 +2726,7 @@ window.CARGARAN_SNAPSHOT = {
    "abbr": "ND",
    "conference": "Independent",
    "division": null,
-   "wins": 11,
+   "wins": 12,
    "losses": 1,
    "confWins": 0,
    "confLosses": 0,
@@ -2735,20 +2735,20 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "playoff",
    "playoffStatus": "in",
    "cargaranRank": 2,
-   "cargaranRating": 16.64,
+   "cargaranRating": 17.11,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "No conference title game",
     "titleDetail": "Independents do not play for a conference title.",
     "bowlStatus": "playoff",
     "bowlHeadline": "In the College Football Playoff",
-    "bowlDetail": "Next: Quarterfinal at the Goodyear Cotton Bowl Classic vs. No. 11 Iowa Hawkeyes — Fri, Jan 1 · 12:00 p.m. ET, AT&T Stadium · Arlington, TX, on TNT.",
-    "bowlName": "CFP Quarterfinal at the Goodyear Cotton Bowl Classic",
-    "bowlDate": "Fri, Jan 1",
-    "bowlLocation": "Arlington, TX",
+    "bowlDetail": "Notre Dame beat Iowa Hawkeyes 34-21 (Quarterfinal at the Goodyear Cotton Bowl Classic). Next: Semifinal at the Allstate Sugar Bowl vs. No. 2 Utah Utes — Fri, Jan 15 · 7:30 p.m. ET, Caesars Superdome · New Orleans, LA, on ABC, ESPN. Line: ND -6, over/under 56.5 (DraftKings).",
+    "bowlName": "CFP Semifinal at the Allstate Sugar Bowl",
+    "bowlDate": "Fri, Jan 15",
+    "bowlLocation": "New Orleans, LA",
     "playoffStatus": "in",
     "playoffHeadline": "No. 3 seed in the College Football Playoff · first-round bye",
-    "playoffDetail": "Next: Quarterfinal at the Goodyear Cotton Bowl Classic vs. No. 11 Iowa Hawkeyes — Fri, Jan 1 · 12:00 p.m. ET, AT&T Stadium · Arlington, TX, on TNT.",
+    "playoffDetail": "Notre Dame beat Iowa Hawkeyes 34-21 (Quarterfinal at the Goodyear Cotton Bowl Classic). Next: Semifinal at the Allstate Sugar Bowl vs. No. 2 Utah Utes — Fri, Jan 15 · 7:30 p.m. ET, Caesars Superdome · New Orleans, LA, on ABC, ESPN. Line: ND -6, over/under 56.5 (DraftKings).",
     "playoffSeed": 3
    },
    "apRank": 3,
@@ -2806,7 +2806,7 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "in",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
-   "cargaranRank": 63,
+   "cargaranRank": 64,
    "cargaranRating": 0.5,
    "path": {
     "titleStatus": "in",
@@ -2842,7 +2842,7 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
-   "cargaranRank": 83,
+   "cargaranRank": 84,
    "cargaranRating": -2.87,
    "path": {
     "titleStatus": "eliminated",
@@ -2922,7 +2922,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Toledo Rockets won the MAC title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Snoop Dogg Arizona Bowl vs. North Dakota State Bison",
-    "bowlDetail": "Sat, Jan 2 · 4:30 p.m. ET, Casino Del Sol Stadium · Tucson, AZ, on CW. Line: NDSU -10, over/under 44.5 (Draft Kings).",
+    "bowlDetail": "Sat, Jan 2 · 4:30 p.m. ET, Casino Del Sol Stadium · Tucson, AZ, on CW. Line: NDSU -10, over/under 43.5 (DraftKings).",
     "bowlName": "Snoop Dogg Arizona Bowl",
     "bowlDate": "Sat, Jan 2",
     "bowlLocation": "Tucson, AZ",
@@ -2951,7 +2951,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 81,
-   "cargaranRating": -2.01,
+   "cargaranRating": -2.02,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the MAC title game",
@@ -3059,7 +3059,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 125,
-   "cargaranRating": -9.76,
+   "cargaranRating": -9.77,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the MAC title game",
@@ -3095,7 +3095,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 127,
-   "cargaranRating": -10.37,
+   "cargaranRating": -10.39,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the MAC title game",
@@ -3167,7 +3167,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 130,
-   "cargaranRating": -11.08,
+   "cargaranRating": -11.09,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the MAC title game",
@@ -3318,7 +3318,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "N Dakota St lost to New Mexico Lobos 27-30 in the Mountain West Championship on Fri, Dec 4 at University Stadium (NM) · Albuquerque, NM.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Snoop Dogg Arizona Bowl vs. Ohio Bobcats",
-    "bowlDetail": "Sat, Jan 2 · 4:30 p.m. ET, Casino Del Sol Stadium · Tucson, AZ, on CW. Line: NDSU -10, over/under 44.5 (Draft Kings).",
+    "bowlDetail": "Sat, Jan 2 · 4:30 p.m. ET, Casino Del Sol Stadium · Tucson, AZ, on CW. Line: NDSU -10, over/under 43.5 (DraftKings).",
     "bowlName": "Snoop Dogg Arizona Bowl",
     "bowlDate": "Sat, Jan 2",
     "bowlLocation": "Tucson, AZ",
@@ -3347,7 +3347,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 45,
-   "cargaranRating": 3.27,
+   "cargaranRating": 3.26,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Mountain West title game",
@@ -3419,7 +3419,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 95,
-   "cargaranRating": -3.45,
+   "cargaranRating": -3.46,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Mountain West title game",
@@ -3491,7 +3491,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 107,
-   "cargaranRating": -5.94,
+   "cargaranRating": -5.95,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Mountain West title game",
@@ -3563,7 +3563,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 134,
-   "cargaranRating": -13.58,
+   "cargaranRating": -13.62,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Mountain West title game",
@@ -3599,7 +3599,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 138,
-   "cargaranRating": -16.87,
+   "cargaranRating": -16.88,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Mountain West title game",
@@ -3634,7 +3634,7 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "in",
    "bowlStatus": "playoff",
    "playoffStatus": "in",
-   "cargaranRank": 31,
+   "cargaranRank": 32,
    "cargaranRating": 6.62,
    "path": {
     "titleStatus": "in",
@@ -3707,7 +3707,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 44,
-   "cargaranRating": 3.42,
+   "cargaranRating": 3.41,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Pac-12 title game",
@@ -3814,8 +3814,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "out",
    "playoffStatus": "out",
-   "cargaranRank": 82,
-   "cargaranRating": -2.86,
+   "cargaranRank": 85,
+   "cargaranRating": -2.87,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Pac-12 title game",
@@ -3851,7 +3851,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 105,
-   "cargaranRating": -5.59,
+   "cargaranRating": -5.61,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Pac-12 title game",
@@ -3887,7 +3887,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 128,
-   "cargaranRating": -10.68,
+   "cargaranRating": -10.71,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Pac-12 title game",
@@ -3914,7 +3914,7 @@ window.CARGARAN_SNAPSHOT = {
    "abbr": "UGA",
    "conference": "SEC",
    "division": null,
-   "wins": 12,
+   "wins": 13,
    "losses": 1,
    "confWins": 8,
    "confLosses": 1,
@@ -3923,20 +3923,20 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "playoff",
    "playoffStatus": "in",
    "cargaranRank": 1,
-   "cargaranRating": 20.08,
+   "cargaranRating": 20.45,
    "path": {
     "titleStatus": "in",
     "titleHeadline": "SEC champion",
     "titleDetail": "Georgia beat Texas Longhorns 34-17 in the SEC Championship on Sat, Dec 5 at Mercedes-Benz Stadium · Atlanta, GA.",
     "bowlStatus": "playoff",
     "bowlHeadline": "In the College Football Playoff",
-    "bowlDetail": "Next: Quarterfinal at the Chick-fil-A Peach Bowl vs. No. 8 BYU Cougars — Fri, Jan 1 · 4:00 p.m. ET, Mercedes-Benz Stadium · Atlanta, GA, on ABC, ESPN. Line: UGA -17.5, over/under 49.5 (Draft Kings).",
-    "bowlName": "CFP Quarterfinal at the Chick-fil-A Peach Bowl",
-    "bowlDate": "Fri, Jan 1",
-    "bowlLocation": "Atlanta, GA",
+    "bowlDetail": "Georgia beat BYU Cougars 31-15 (Quarterfinal at the Chick-fil-A Peach Bowl). Next: Semifinal at the Capital One Orange Bowl vs. the first-round winner — Thu, Jan 14 · 7:30 p.m. ET, Hard Rock Stadium · Miami Gardens, FL, on TNT.",
+    "bowlName": "CFP Semifinal at the Capital One Orange Bowl",
+    "bowlDate": "Thu, Jan 14",
+    "bowlLocation": "Miami Gardens, FL",
     "playoffStatus": "in",
     "playoffHeadline": "No. 1 seed in the College Football Playoff · first-round bye",
-    "playoffDetail": "Next: Quarterfinal at the Chick-fil-A Peach Bowl vs. No. 8 BYU Cougars — Fri, Jan 1 · 4:00 p.m. ET, Mercedes-Benz Stadium · Atlanta, GA, on ABC, ESPN. Line: UGA -17.5, over/under 49.5 (Draft Kings).",
+    "playoffDetail": "Georgia beat BYU Cougars 31-15 (Quarterfinal at the Chick-fil-A Peach Bowl). Next: Semifinal at the Capital One Orange Bowl vs. the first-round winner — Thu, Jan 14 · 7:30 p.m. ET, Hard Rock Stadium · Miami Gardens, FL, on TNT.",
     "playoffSeed": 1
    },
    "apRank": 1,
@@ -3959,20 +3959,20 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "playoff",
    "playoffStatus": "in",
    "cargaranRank": 5,
-   "cargaranRating": 13.47,
+   "cargaranRating": 13.51,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Lost the SEC title game",
     "titleDetail": "Texas lost to Georgia Bulldogs 17-34 in the SEC Championship on Sat, Dec 5 at Mercedes-Benz Stadium · Atlanta, GA.",
     "bowlStatus": "playoff",
     "bowlHeadline": "In the College Football Playoff",
-    "bowlDetail": "Texas beat Boise State Broncos 44-18 (First Round Game). Next: Quarterfinal at the Rose Bowl Game Pres. by Prudential vs. No. 4 Wake Forest Demon Deacons — Fri, Jan 1 · 8:00 p.m. ET, Rose Bowl · Pasadena, CA, on ESPN. Line: TEX -3.5, over/under 47.5 (Draft Kings).",
+    "bowlDetail": "Texas beat Boise State Broncos 44-18 (First Round Game). Next: Quarterfinal at the Rose Bowl Game Pres. by Prudential vs. No. 4 Wake Forest Demon Deacons — Sat, Jan 2 · 4:00 p.m. ET, Rose Bowl · Pasadena, CA, on ABC. Line: TEX -3, over/under 49.5 (DraftKings).",
     "bowlName": "CFP Quarterfinal at the Rose Bowl Game Pres. by Prudential",
-    "bowlDate": "Fri, Jan 1",
+    "bowlDate": "Sat, Jan 2",
     "bowlLocation": "Pasadena, CA",
     "playoffStatus": "in",
     "playoffHeadline": "No. 5 seed in the College Football Playoff",
-    "playoffDetail": "Texas beat Boise State Broncos 44-18 (First Round Game). Next: Quarterfinal at the Rose Bowl Game Pres. by Prudential vs. No. 4 Wake Forest Demon Deacons — Fri, Jan 1 · 8:00 p.m. ET, Rose Bowl · Pasadena, CA, on ESPN. Line: TEX -3.5, over/under 47.5 (Draft Kings).",
+    "playoffDetail": "Texas beat Boise State Broncos 44-18 (First Round Game). Next: Quarterfinal at the Rose Bowl Game Pres. by Prudential vs. No. 4 Wake Forest Demon Deacons — Sat, Jan 2 · 4:00 p.m. ET, Rose Bowl · Pasadena, CA, on ABC. Line: TEX -3, over/under 49.5 (DraftKings).",
     "playoffSeed": 5
    },
    "apRank": 5,
@@ -3995,7 +3995,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "playoff",
    "playoffStatus": "in",
    "cargaranRank": 8,
-   "cargaranRating": 12.61,
+   "cargaranRating": 12.6,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the SEC title game",
@@ -4031,7 +4031,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 6,
-   "cargaranRating": 13.46,
+   "cargaranRating": 13.5,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the SEC title game",
@@ -4067,14 +4067,14 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 35,
-   "cargaranRating": 5.68,
+   "cargaranRating": 5.73,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the SEC title game",
     "titleDetail": "Georgia Bulldogs won the SEC title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "Ethos Citrus Bowl vs. Wisconsin Badgers",
-    "bowlDetail": "Sat, Jan 2 · 12:00 p.m. ET, Camping World Stadium · Orlando, FL, on ABC. Line: OU -1.5, over/under 37.5 (Draft Kings).",
+    "bowlDetail": "Sat, Jan 2 · 12:00 p.m. ET, Camping World Stadium · Orlando, FL, on ABC. Line: OU -1.5, over/under 38.5 (DraftKings).",
     "bowlName": "Ethos Citrus Bowl",
     "bowlDate": "Sat, Jan 2",
     "bowlLocation": "Orlando, FL",
@@ -4103,7 +4103,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 34,
-   "cargaranRating": 6.17,
+   "cargaranRating": 6.22,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the SEC title game",
@@ -4139,7 +4139,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 16,
-   "cargaranRating": 9.75,
+   "cargaranRating": 9.79,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the SEC title game",
@@ -4175,7 +4175,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 18,
-   "cargaranRating": 8.42,
+   "cargaranRating": 8.46,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the SEC title game",
@@ -4211,7 +4211,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 46,
-   "cargaranRating": 3.15,
+   "cargaranRating": 3.17,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the SEC title game",
@@ -4246,15 +4246,15 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
-   "cargaranRank": 10,
-   "cargaranRating": 12.2,
+   "cargaranRank": 9,
+   "cargaranRating": 12.22,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the SEC title game",
     "titleDetail": "Georgia Bulldogs won the SEC title.",
     "bowlStatus": "eligible",
     "bowlHeadline": "AutoZone Liberty Bowl vs. Iowa State Cyclones",
-    "bowlDetail": "Sat, Jan 2 · 7:30 p.m. ET, Simmons Bank Liberty Stadium · Memphis, TN, on ABC. Line: LSU -7, over/under 52.5 (Draft Kings).",
+    "bowlDetail": "Sat, Jan 2 · 7:30 p.m. ET, Simmons Bank Liberty Stadium · Memphis, TN, on ABC. Line: LSU -7, over/under 53.5 (DraftKings).",
     "bowlName": "AutoZone Liberty Bowl",
     "bowlDate": "Sat, Jan 2",
     "bowlLocation": "Memphis, TN",
@@ -4283,7 +4283,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 33,
-   "cargaranRating": 6.44,
+   "cargaranRating": 6.48,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the SEC title game",
@@ -4319,7 +4319,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "eligible",
    "playoffStatus": "out",
    "cargaranRank": 50,
-   "cargaranRating": 2.73,
+   "cargaranRating": 2.77,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the SEC title game",
@@ -4355,7 +4355,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 78,
-   "cargaranRating": -1.73,
+   "cargaranRating": -1.71,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the SEC title game",
@@ -4390,8 +4390,8 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "out",
    "playoffStatus": "out",
-   "cargaranRank": 69,
-   "cargaranRating": -0.77,
+   "cargaranRank": 67,
+   "cargaranRating": -0.72,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the SEC title game",
@@ -4427,7 +4427,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 57,
-   "cargaranRating": 1.89,
+   "cargaranRating": 1.91,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the SEC title game",
@@ -4463,7 +4463,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 94,
-   "cargaranRating": -3.44,
+   "cargaranRating": -3.39,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the SEC title game",
@@ -4570,7 +4570,7 @@ window.CARGARAN_SNAPSHOT = {
    "titleStatus": "eliminated",
    "bowlStatus": "eligible",
    "playoffStatus": "out",
-   "cargaranRank": 92,
+   "cargaranRank": 91,
    "cargaranRating": -3.27,
    "path": {
     "titleStatus": "eliminated",
@@ -4643,7 +4643,7 @@ window.CARGARAN_SNAPSHOT = {
    "bowlStatus": "out",
    "playoffStatus": "out",
    "cargaranRank": 72,
-   "cargaranRating": -1.19,
+   "cargaranRating": -1.2,
    "path": {
     "titleStatus": "eliminated",
     "titleHeadline": "Not in the Sun Belt title game",
@@ -4758,7 +4758,7 @@ window.CARGARAN_SNAPSHOT = {
     "titleDetail": "Louisiana Tech lost to Georgia Southern Eagles 17-41 in the Sun Belt Championship on Fri, Dec 4 at Allen E. Paulson Stadium · Statesboro, GA.",
     "bowlStatus": "eligible",
     "bowlHeadline": "SERVPRO First Responder Bowl vs. Memphis Tigers",
-    "bowlDetail": "Sat, Jan 2 · 3:30 p.m. ET, Gerald J. Ford Stadium · Dallas, TX, on ABC. Line: MEM -11.5, over/under 54.5 (Draft Kings).",
+    "bowlDetail": "Sat, Jan 2 · 4:00 p.m. ET, Gerald J. Ford Stadium · Dallas, TX, on ESPN. Line: MEM -12.5, over/under 54.5 (DraftKings).",
     "bowlName": "SERVPRO First Responder Bowl",
     "bowlDate": "Sat, Jan 2",
     "bowlLocation": "Dallas, TX",
@@ -5153,115 +5153,115 @@ window.CARGARAN_SNAPSHOT = {
    {
     "rank": 1,
     "team": "Georgia Bulldogs",
-    "rating": 20.08,
-    "record": "12-1"
+    "rating": 20.45,
+    "record": "13-1"
    },
    {
     "rank": 2,
     "team": "Notre Dame Fighting Irish",
-    "rating": 16.64,
-    "record": "11-1"
+    "rating": 17.11,
+    "record": "12-1"
    },
    {
     "rank": 3,
     "team": "Utah Utes",
-    "rating": 15.17,
+    "rating": 15.13,
     "record": "14-0"
    },
    {
     "rank": 4,
     "team": "Wake Forest Demon Deacons",
-    "rating": 14.64,
+    "rating": 14.66,
     "record": "12-1"
    },
    {
     "rank": 5,
     "team": "Texas Longhorns",
-    "rating": 13.47,
+    "rating": 13.51,
     "record": "11-3"
    },
    {
     "rank": 6,
     "team": "Alabama Crimson Tide",
-    "rating": 13.46,
+    "rating": 13.5,
     "record": "10-3"
    },
    {
     "rank": 7,
     "team": "Miami Hurricanes",
-    "rating": 12.99,
+    "rating": 13.03,
     "record": "12-3"
    },
    {
     "rank": 8,
     "team": "Tennessee Volunteers",
-    "rating": 12.61,
+    "rating": 12.6,
     "record": "10-3"
    },
    {
     "rank": 9,
-    "team": "Ohio State Buckeyes",
-    "rating": 12.26,
-    "record": "8-4"
-   },
-   {
-    "rank": 10,
     "team": "LSU Tigers",
-    "rating": 12.2,
+    "rating": 12.22,
     "record": "7-5"
    },
    {
+    "rank": 10,
+    "team": "Ohio State Buckeyes",
+    "rating": 12.21,
+    "record": "8-4"
+   },
+   {
     "rank": 11,
-    "team": "Iowa Hawkeyes",
-    "rating": 11.62,
-    "record": "11-2"
+    "team": "Texas Tech Red Raiders",
+    "rating": 11.51,
+    "record": "11-3"
    },
    {
     "rank": 12,
-    "team": "Texas Tech Red Raiders",
-    "rating": 11.52,
+    "team": "Iowa Hawkeyes",
+    "rating": 11.13,
     "record": "11-3"
    },
    {
     "rank": 13,
     "team": "Oregon Ducks",
-    "rating": 10.74,
+    "rating": 10.71,
     "record": "9-4"
    },
    {
     "rank": 14,
-    "team": "BYU Cougars",
-    "rating": 10.57,
-    "record": "11-2"
+    "team": "Indiana Hoosiers",
+    "rating": 10.52,
+    "record": "11-3"
    },
    {
     "rank": 15,
-    "team": "Indiana Hoosiers",
-    "rating": 10.56,
+    "team": "BYU Cougars",
+    "rating": 10.23,
     "record": "11-3"
    },
    {
     "rank": 16,
     "team": "Ole Miss Rebels",
-    "rating": 9.75,
+    "rating": 9.79,
     "record": "9-4"
    },
    {
     "rank": 17,
     "team": "Arizona Wildcats",
-    "rating": 9.48,
+    "rating": 9.43,
     "record": "10-3"
    },
    {
     "rank": 18,
     "team": "Auburn Tigers",
-    "rating": 8.42,
+    "rating": 8.46,
     "record": "9-4"
    },
    {
     "rank": 19,
     "team": "Oklahoma State Cowboys",
-    "rating": 8.37,
+    "rating": 8.35,
     "record": "9-4"
    },
    {
@@ -5273,7 +5273,7 @@ window.CARGARAN_SNAPSHOT = {
    {
     "rank": 21,
     "team": "UCLA Bruins",
-    "rating": 8.2,
+    "rating": 8.18,
     "record": "11-3"
    },
    {
@@ -5285,13 +5285,13 @@ window.CARGARAN_SNAPSHOT = {
    {
     "rank": 23,
     "team": "USC Trojans",
-    "rating": 7.79,
+    "rating": 7.77,
     "record": "9-4"
    },
    {
     "rank": 24,
     "team": "Nebraska Cornhuskers",
-    "rating": 7.66,
+    "rating": 7.61,
     "record": "8-5"
    },
    {
@@ -5305,7 +5305,7 @@ window.CARGARAN_SNAPSHOT = {
    {
     "rank": 1,
     "team": "Georgia Bulldogs",
-    "record": "12-1"
+    "record": "13-1"
    },
    {
     "rank": 2,
@@ -5315,7 +5315,7 @@ window.CARGARAN_SNAPSHOT = {
    {
     "rank": 3,
     "team": "Notre Dame Fighting Irish",
-    "record": "11-1"
+    "record": "12-1"
    },
    {
     "rank": 4,
@@ -5340,7 +5340,7 @@ window.CARGARAN_SNAPSHOT = {
    {
     "rank": 8,
     "team": "BYU Cougars",
-    "record": "11-2"
+    "record": "11-3"
    },
    {
     "rank": 9,
@@ -5355,7 +5355,7 @@ window.CARGARAN_SNAPSHOT = {
    {
     "rank": 11,
     "team": "Iowa Hawkeyes",
-    "record": "11-2"
+    "record": "11-3"
    },
    {
     "rank": 12,
@@ -5432,7 +5432,7 @@ window.CARGARAN_SNAPSHOT = {
    {
     "seed": 1,
     "team": "Georgia Bulldogs",
-    "note": "12-1 · SEC champion"
+    "note": "13-1 · SEC champion"
    },
    {
     "seed": 2,
@@ -5442,7 +5442,7 @@ window.CARGARAN_SNAPSHOT = {
    {
     "seed": 3,
     "team": "Notre Dame Fighting Irish",
-    "note": "11-1"
+    "note": "12-1"
    },
    {
     "seed": 4,
@@ -5467,7 +5467,7 @@ window.CARGARAN_SNAPSHOT = {
    {
     "seed": 8,
     "team": "BYU Cougars",
-    "note": "11-2"
+    "note": "11-3"
    },
    {
     "seed": 9,
@@ -5482,7 +5482,7 @@ window.CARGARAN_SNAPSHOT = {
    {
     "seed": 11,
     "team": "Iowa Hawkeyes",
-    "note": "11-2"
+    "note": "11-3"
    },
    {
     "seed": 12,
@@ -5513,7 +5513,7 @@ window.CARGARAN_SNAPSHOT = {
     "cargaranEstimate": {
      "winProbA": 60,
      "winProbB": 40,
-     "projectedMargin": 4.2
+     "projectedMargin": 3.9
     },
     "final": "BYU Cougars 31, Indiana Hoosiers 21"
    },
@@ -5523,9 +5523,9 @@ window.CARGARAN_SNAPSHOT = {
     "visitorSeed": 11,
     "visitorTeam": "Iowa Hawkeyes",
     "cargaranEstimate": {
-     "winProbA": 63,
-     "winProbB": 37,
-     "projectedMargin": 5.2
+     "winProbA": 64,
+     "winProbB": 36,
+     "projectedMargin": 5.7
     },
     "final": "Tennessee Volunteers 24, Iowa Hawkeyes 25"
    },
@@ -5558,7 +5558,7 @@ window.CARGARAN_SNAPSHOT = {
    {
     "rank": 1,
     "team": "Georgia Bulldogs",
-    "record": "12-1"
+    "record": "13-1"
    },
    {
     "rank": 2,
@@ -5568,7 +5568,7 @@ window.CARGARAN_SNAPSHOT = {
    {
     "rank": 3,
     "team": "Notre Dame Fighting Irish",
-    "record": "11-1"
+    "record": "12-1"
    },
    {
     "rank": 4,
@@ -5603,12 +5603,12 @@ window.CARGARAN_SNAPSHOT = {
    {
     "rank": 10,
     "team": "BYU Cougars",
-    "record": "11-2"
+    "record": "11-3"
    },
    {
     "rank": 11,
     "team": "Iowa Hawkeyes",
-    "record": "11-2"
+    "record": "11-3"
    },
    {
     "rank": 12,
@@ -5685,7 +5685,7 @@ window.CARGARAN_SNAPSHOT = {
    {
     "rank": 1,
     "team": "Georgia Bulldogs",
-    "record": "12-1"
+    "record": "13-1"
    },
    {
     "rank": 2,
@@ -5695,7 +5695,7 @@ window.CARGARAN_SNAPSHOT = {
    {
     "rank": 3,
     "team": "Notre Dame Fighting Irish",
-    "record": "11-1"
+    "record": "12-1"
    },
    {
     "rank": 4,
@@ -5730,12 +5730,12 @@ window.CARGARAN_SNAPSHOT = {
    {
     "rank": 10,
     "team": "BYU Cougars",
-    "record": "11-2"
+    "record": "11-3"
    },
    {
     "rank": 11,
     "team": "Iowa Hawkeyes",
-    "record": "11-2"
+    "record": "11-3"
    },
    {
     "rank": 12,
@@ -5813,9 +5813,9 @@ window.CARGARAN_SNAPSHOT = {
    "field": "The 12-team field from the committee's seeding — seeds 1-4 get first-round byes; seeds 5-8 host first-round games.",
    "firstRound": "First round — Cargaran model estimates from the Cargaran Ratings (home field 4.2 points)."
   },
-  "headerNote": "CFP: First round Dec 18–19 · Quarterfinals Dec 30–Jan 1 · Semifinals Jan 14–15 · Title game Jan 25",
+  "headerNote": "CFP: First round Dec 18–19 · Quarterfinals Dec 30–Jan 2 · Semifinals Jan 14–15 · Title game Jan 25",
   "ratingsAsOf": "2027-01-01",
-  "ratingsGames": 939
+  "ratingsGames": 941
  },
  "reference": {
   "ladders": [
@@ -6289,7 +6289,7 @@ window.CARGARAN_SNAPSHOT = {
    ]
   }
  },
- "updatedAtUtc": "2027-01-01T18:53:08Z"
+ "updatedAtUtc": "2027-01-02T00:44:58Z"
 };
 
 // Bowl Game Predictions — Cargaran engine v0.2 predictions for all 35 bowls,

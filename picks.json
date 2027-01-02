@@ -761,7 +761,15 @@
    "projectedMargin": 5.2,
    "neutral": true,
    "vegasLineAtLock": "ND -10.5",
-   "lockedAtUtc": "2026-12-31T21:53Z"
+   "lockedAtUtc": "2026-12-31T21:53Z",
+   "result": {
+    "pickScore": 34.0,
+    "overScore": 21.0,
+    "actualMargin": 13.0,
+    "marginMiss": 7.8,
+    "grade": "HIT",
+    "gradedAtUtc": "2027-01-02T00:44Z"
+   }
   },
   {
    "gameId": "401874342",
@@ -775,7 +783,15 @@
    "projectedMargin": 9.4,
    "neutral": true,
    "vegasLineAtLock": "UGA -17.5",
-   "lockedAtUtc": "2026-12-31T21:53Z"
+   "lockedAtUtc": "2026-12-31T21:53Z",
+   "result": {
+    "pickScore": 31.0,
+    "overScore": 15.0,
+    "actualMargin": 16.0,
+    "marginMiss": 6.6,
+    "grade": "HIT",
+    "gradedAtUtc": "2027-01-02T00:44Z"
+   }
   },
   {
    "gameId": "401874321",
@@ -804,14 +820,56 @@
    "neutral": true,
    "vegasLineAtLock": "OU -1.5",
    "lockedAtUtc": "2027-01-01T18:53Z"
+  },
+  {
+   "gameId": "401874433",
+   "game": "SERVPRO First Responder Bowl",
+   "kickoffUtc": "2027-01-02T21:00Z",
+   "pick": "Memphis Tigers",
+   "pickId": "235",
+   "over": "Louisiana Tech Bulldogs",
+   "overId": "2348",
+   "winProb": 51,
+   "projectedMargin": 1,
+   "neutral": true,
+   "vegasLineAtLock": "MEM -12.5",
+   "lockedAtUtc": "2027-01-02T00:44Z"
+  },
+  {
+   "gameId": "401923399",
+   "game": "Snoop Dogg Arizona Bowl",
+   "kickoffUtc": "2027-01-02T21:30Z",
+   "pick": "North Dakota State Bison",
+   "pickId": "2449",
+   "over": "Ohio Bobcats",
+   "overId": "195",
+   "winProb": 72,
+   "projectedMargin": 8,
+   "neutral": true,
+   "vegasLineAtLock": "NDSU -10",
+   "lockedAtUtc": "2027-01-02T00:44Z"
+  },
+  {
+   "gameId": "401874395",
+   "game": "AutoZone Liberty Bowl",
+   "kickoffUtc": "2027-01-03T00:30Z",
+   "pick": "LSU Tigers",
+   "pickId": "99",
+   "over": "Iowa State Cyclones",
+   "overId": "66",
+   "winProb": 79,
+   "projectedMargin": 12,
+   "neutral": true,
+   "vegasLineAtLock": "LSU -7",
+   "lockedAtUtc": "2027-01-02T00:44Z"
   }
  ],
  "record": {
-  "games": 34,
-  "right": 25,
+  "games": 36,
+  "right": 27,
   "wrong": 9,
   "close": 5,
-  "avgMarginMiss": 15.1,
-  "updatedAtUtc": "2027-01-01T18:53Z"
+  "avgMarginMiss": 14.7,
+  "updatedAtUtc": "2027-01-02T00:44Z"
  }
 }

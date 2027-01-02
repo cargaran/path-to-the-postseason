@@ -1,6 +1,6 @@
 # Cargaran locked picks - 2026 bowls and CFP
 
-Record: **25-9 in 34 games** (close calls, winner and margin within 3 points: 5); average miss on the margin 15.1 points.
+Record: **27-9 in 36 games** (close calls, winner and margin within 3 points: 5); average miss on the margin 14.7 points.
 Every pick is locked in the last 24 hours before kickoff and never edited afterward. Picks use the Cargaran Rating only (rerun after every game), no betting lines.
 
 | Kickoff (UTC) | Game | Pick | Win % | Margin | Vegas at lock | Result | Grade |
@@ -39,15 +39,16 @@ Every pick is locked in the last 24 hours before kickoff and never edited afterw
 | 2026-12-31T19:00 | Old El Paso Sun Bowl | UCLA Bruins over SMU Mustangs | 71% | 8 | UCLA -8.5 | UCLA Bruins 30-0 | HIT |
 | 2026-12-31T20:45 | Las Vegas Bowl Presented by AWM | Ole Miss Rebels over USC Trojans | 52% | 1 | MISS -3.5 | Ole Miss Rebels 35-24 | HIT |
 | 2027-01-01T00:30 | Kinder's Texas Bowl | Missouri Tigers over Baylor Bears | 55% | 2 | MIZ -2.5 | Missouri Tigers 31-28 | CLOSE |
-| 2027-01-01T17:00 | Quarterfinal at the Goodyear Cotton Bowl Classic | Notre Dame Fighting Irish over Iowa Hawkeyes | 63% | 5.2 | ND -10.5 | pending | - |
-| 2027-01-01T21:00 | Quarterfinal at the Chick-fil-A Peach Bowl | Georgia Bulldogs over BYU Cougars | 72% | 9.4 | UGA -17.5 | pending | - |
+| 2027-01-01T17:00 | Quarterfinal at the Goodyear Cotton Bowl Classic | Notre Dame Fighting Irish over Iowa Hawkeyes | 63% | 5.2 | ND -10.5 | Notre Dame Fighting Irish 34-21 | HIT |
+| 2027-01-01T21:00 | Quarterfinal at the Chick-fil-A Peach Bowl | Georgia Bulldogs over BYU Cougars | 72% | 9.4 | UGA -17.5 | Georgia Bulldogs 31-15 | HIT |
 | 2027-01-02T01:00 | Quarterfinal at the Rose Bowl Game Pres. by Prudential | Wake Forest Demon Deacons over Texas Longhorns | 53% | 1.2 | TEX -3.5 | pending | - |
 | 2027-01-02T17:00 | Ethos Citrus Bowl | Wisconsin Badgers over Oklahoma Sooners | 64% | 5 | OU -1.5 | pending | - |
+| 2027-01-02T21:00 | SERVPRO First Responder Bowl | Memphis Tigers over Louisiana Tech Bulldogs | 51% | 1 | MEM -12.5 | pending | - |
+| 2027-01-02T21:30 | Snoop Dogg Arizona Bowl | North Dakota State Bison over Ohio Bobcats | 72% | 8 | NDSU -10 | pending | - |
+| 2027-01-03T00:30 | AutoZone Liberty Bowl | LSU Tigers over Iowa State Cyclones | 79% | 12 | LSU -7 | pending | - |
 
 ## Coming up - current projection, NOT locked yet (locks 24 hours before kickoff; may change as ratings update)
 
 | Kickoff (UTC) | Game | Projected winner | Win % | Margin |
 |---|---|---|---|---|
-| 2027-01-02T20:30 | SERVPRO First Responder Bowl | Memphis Tigers over Louisiana Tech Bulldogs | 51% | 1 |
-| 2027-01-02T21:30 | Snoop Dogg Arizona Bowl | North Dakota State Bison over Ohio Bobcats | 72% | 8 |
-| 2027-01-03T00:30 | AutoZone Liberty Bowl | LSU Tigers over Iowa State Cyclones | 79% | 12 |
+| 2027-01-16T00:30 | Semifinal at the Allstate Sugar Bowl | Notre Dame Fighting Irish over Utah Utes | 55% | 2 |
